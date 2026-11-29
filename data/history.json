@@ -1,206 +1,6 @@
 {
-  "last_updated": "2026-11-28T12:48:40Z",
+  "last_updated": "2026-11-29T13:05:28Z",
   "items": [
-    {
-      "title": "Security researchers show how cheap AI inference providers steal keys and snoop on users",
-      "url": "https://the-decoder.com/security-researchers-show-how-cheap-ai-inference-providers-steal-keys-and-snoop-on-users/",
-      "summary": "Security researchers at Dragos used two million fake AI requests to uncover serious vulnerabilities in the AI supply chain, finding at least three compromised providers, hundreds of stolen AWS keys, and marketplace resellers who were simply reading customer requests. OpenRouter responded by removing…",
-      "published": "2026-11-22T12:07:56+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "be2721eef93582e6",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Lean and Mathlib community officially confirms Levent Alpöge&#x27;s proof of the Riemann hypothesis is correct",
-      "url": "https://the-decoder.com/lean-and-mathlib-community-officially-confirms-levent-alpoges-proof-of-the-riemann-hypothesis-is-correct/",
-      "summary": "The Lean and Mathlib community has officially confirmed Levent Alpöge&#x27;s proof of the Riemann hypothesis as correct. Dozens of independent verifiers checked the 17 million lines of computer code. The solution arrived years earlier than expected: Terence Tao had predicted it wouldn&#x27;t happen until arou…",
-      "published": "2026-11-22T11:08:31+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "90b5b151d6473634",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "GPT-6.2 Astra and Sol get to the point faster but score lower on transparency than Claude",
-      "url": "https://the-decoder.com/gpt-6-2-astra-and-sol-get-to-the-point-faster-but-score-lower-on-transparency-than-claude/",
-      "summary": "OpenAI&#x27;s GPT-6.2 Astra and Sol give much shorter, more direct answers than their predecessors, but they are also less willing to admit uncertainty. Anthropic&#x27;s Claude models score well ahead on transparency. The article GPT-6.2 Astra and Sol get to the point faster but score lower on transparency th…",
-      "published": "2026-11-22T09:41:37+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "7f95ea087cae71a3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Nvidia researchers argue huge AI context windows are a dead end",
-      "url": "https://the-decoder.com/nvidia-researchers-argue-huge-ai-context-windows-are-a-dead-end/",
-      "summary": "Nvidia researchers argue that language models often don&#x27;t need their full context windows—which are slow, expensive, and prone to errors—and propose an alternative. In tests, periodic summaries and targeted keyword search usually matched full-context results at a fraction of the cost. The team even…",
-      "published": "2026-11-21T16:23:45+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "0a04003cba71b6ac",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Silicon Valley&#x27;s growing obsession with AI doomsday is turning parts of the tech industry toward cult-like devotion",
-      "url": "https://the-decoder.com/silicon-valleys-growing-obsession-with-ai-doomsday-is-turning-parts-of-the-tech-industry-toward-cult-like-devotion/",
-      "summary": "A Buddhist monastery in Vermont called Maple wants to establish itself as Silicon Valley&#x27;s spiritual authority while creating its own AI god. According to a New Yorker report, leader Soryu Forall&#x27;s group records every breath its members take to train an AI in his image. Former members report manipul…",
-      "published": "2026-11-21T16:04:29+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "c08177968139f00b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI shares new prompting tips for GPT-6.2 Astra and Sol to fix brief answers and unnecessary questions",
-      "url": "https://the-decoder.com/openai-shares-new-prompting-tips-for-gpt-6-2-astra-and-sol-to-fix-brief-answers-and-unnecessary-questions/",
-      "summary": "OpenAI has released new prompt templates for GPT-6.2 Astra and Sol meant to fix common model behaviors such as overly brief answers, unnecessary follow-up questions, and excessive testing when coding. The API is changing as well, since editing a conversation&#x27;s history can discard reasoning content a…",
-      "published": "2026-11-21T13:32:35+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "864f2f5a6c2bda06",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Toyota, Nissan, and Honda to standardize parts to lower costs",
-      "url": "https://www.caranddriver.com/news/a74490092/toyota-nissan-honda-standardize-parts-lower-costs/",
-      "summary": "Comments",
-      "published": "2026-11-22T04:04:56+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "e2495912c5fa2d7d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Lean verification of the Riemann Hypothesis",
-      "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/",
-      "summary": "Comments",
-      "published": "2026-11-21T14:36:45+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "bf485886c9d7da81",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Harsher on Male? Evaluating LLMs on Gender-Asymmetric Moral Framing in Conflicts",
-      "url": "https://arxiv.org/abs/2606.14068",
-      "summary": "Comments",
-      "published": "2026-11-22T09:18:36+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "48435cfc749a851e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Sandwich Simulator",
-      "url": "https://stulle.app/",
-      "summary": "Comments",
-      "published": "2026-11-22T00:07:59+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "e87c04860704351e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Inkling-2-Mini in 5.4 GB Memory",
-      "url": "https://github.com/ShinMegamiBoson/lookatmyquant",
-      "summary": "Comments",
-      "published": "2026-11-21T18:02:19+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "6c69e97c5257c80c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Show HN: The Riemann Proof Handbook",
-      "url": "https://github.com/tamnd/riemann-handbook",
-      "summary": "Comments",
-      "published": "2026-11-22T05:46:30+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "212b109585530bd2",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Detonating a pile of lead azide",
-      "url": "https://www.science.org/content/blog-post/detonating-huge-pile-lead-azide-really",
-      "summary": "Comments",
-      "published": "2026-11-21T13:23:14+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "cf85127411206c4e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Data Processing Incidents on Inference Providers",
-      "url": "https://openrouter.ai/blog/announcements/data-processing-incidents-on-inference-providers/",
-      "summary": "Comments",
-      "published": "2026-11-22T02:14:14+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "b9d1c9e9c4cc8c6b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Notes on the discrete Fourier transform (DFT)",
-      "url": "https://eli.thegreenplace.net/2026/notes-on-the-discrete-fourier-transform-dft/",
-      "summary": "Comments",
-      "published": "2026-11-22T06:52:25+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "e0e6f4639044a70b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Fast-Anything: Don&#x27;t rewrite it in Rust. Rewrite the 5% that&#x27;s slow",
-      "url": "https://github.com/EL4CTEO/fast-anything",
-      "summary": "Comments",
-      "published": "2026-11-22T04:10:09+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "2a3dc20019c6a4be",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Signal restricts mobile screenshots as it confronts ‘existential threat’ of AI surveillance",
-      "url": "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/",
-      "summary": "Signal is limiting users&#x27; ability to take screenshots in both its Android and iOS apps.",
-      "published": "2026-11-21T21:37:10+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "7289e21f33e265e9",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "A tale of two Nvidias",
-      "url": "https://techcrunch.com/2026/11/21/a-tale-of-two-nvidias/",
-      "summary": "We got two very different pictures of Nvidia — the company’s latest earnings report vs. the tech executives loudly calling for Jensen Huang’s return.",
-      "published": "2026-11-21T21:07:42+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "8ed913cfa76c678b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Here are the top AI agents that can live in your text messages",
-      "url": "https://techcrunch.com/2026/11/21/all-the-ai-agents-that-can-live-in-your-text-messages/",
-      "summary": "We created a list of the most notable AI agents that can live in your text messages, from general assistants to agents designed for families, travel, and work.",
-      "published": "2026-11-21T17:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "d15566b2aef3b460",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Is selling an AI version of your face to this microdrama startup the future of Hollywood?",
-      "url": "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/",
-      "summary": "An actor has licensed his face to a microdrama startup — in a trend that&#x27;s already popular in China. Experts question the long-term consequences if this becomes a trend in Hollywood, too.",
-      "published": "2026-11-21T16:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "53e893a48ca02ab2",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "Adding One More Agent: How AI Team Size and Formation Shape Productivity and Diversity in Human-AI Brainstorming Teams",
       "url": "https://arxiv.org/abs/2611.26663",
@@ -2078,6 +1878,206 @@
       "published": "2026-11-27T15:01:50+00:00",
       "source_name": "Hacker News",
       "url_hash": "ff46556d3568b911",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+      "summary": "Several users accused Anthropic&#x27;s Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behav…",
+      "published": "2026-11-29T12:37:38+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "4f5bb76ab736ae1f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+      "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend m…",
+      "published": "2026-11-29T11:12:57+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2cf79d319a627e88",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI&#x27;s 22-minute archive find has historians wondering whether their math moment has arrived",
+      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
+      "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their…",
+      "published": "2026-11-29T10:14:12+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "5bf0901f209771d7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
+      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "summary": "Two amateur astronomers use OpenAI&#x27;s AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it&#x27;s still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets…",
+      "published": "2026-11-29T09:35:23+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "5569293c3a030252",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimize…",
+      "published": "2026-11-28T18:46:09+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2cbfebfd6b488916",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Terence Tao sees AI ushering in &quot;Big Math,&quot; but calls major tech firms&#x27; proofs &quot;toxic waste&quot;",
+      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
+      "summary": "Terence Tao outlines his vision of &quot;Big Math&quot; on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies &quot;toxic waste,&quot; saying the models solve problems but can&#x27;t explain their results. Tao hopes fo…",
+      "published": "2026-11-28T14:45:01+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "0c9bfc98aeed54f3",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+      "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting &quot;most informative&quot; evidence before publication. The episode raises broader questions about the…",
+      "published": "2026-11-28T13:42:00+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "fa4573ef24825fd0",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+      "summary": "Comments",
+      "published": "2026-11-29T10:46:31+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "5e3b6c9f20fc1150",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
+      "url": "https://arxiv.org/abs/2609.37693",
+      "summary": "Comments",
+      "published": "2026-11-29T06:58:25+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "370eb9b882ae75ed",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Attention Kmart shoppers – music played over the store PA",
+      "url": "https://www.attentionshoppers.net/",
+      "summary": "Comments",
+      "published": "2026-11-29T02:24:23+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "d170094a463a0b70",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "&#x27;Enormous fear&#x27;: Scientist shares arrest by ICE despite pristine paper trail",
+      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
+      "summary": "Comments",
+      "published": "2026-11-29T08:41:43+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "50b874d594ace585",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Get a Cable Modem Go to Jail (1999)",
+      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
+      "summary": "Comments",
+      "published": "2026-11-29T08:37:49+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "8dcc9e9f44f4dd88",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That&#x27;s EOL by Jan",
+      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+      "summary": "Comments",
+      "published": "2026-11-29T01:14:32+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "8434007ea830c4c0",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Domes",
+      "url": "https://www.shelterpub.com/domes",
+      "summary": "Comments",
+      "published": "2026-11-29T10:27:46+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "50f4a0be612c14e3",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "PocketBase has moved off GitHub",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+      "summary": "Comments",
+      "published": "2026-11-28T22:12:15+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "76cb8a6d545b0cd1",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Show HN: I made a tiny live replica of SFO",
+      "url": "https://tinysfo.com/",
+      "summary": "Comments",
+      "published": "2026-11-28T20:19:37+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "e03d97fc25a0e7e7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Gmail &quot;Send as&quot; ends January 2027",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+      "summary": "Comments",
+      "published": "2026-11-28T20:07:37+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "e85bddad496113ad",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
+      "published": "2026-11-28T20:45:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "61ee60a9181a882f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
+      "published": "2026-11-28T17:46:47+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "c4b167f7f806b55c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
+      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
+      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
+      "published": "2026-11-28T14:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "86dc88a31c8f86ee",
       "category": "Genel",
       "tr_summary": ""
     }
