@@ -1,226 +1,6 @@
 {
-  "last_updated": "2026-12-03T03:34:15Z",
+  "last_updated": "2026-12-04T05:03:14Z",
   "items": [
-    {
-      "title": "Context Scaling: A New Frontier of AI Scaling",
-      "url": "https://arxiv.org/abs/2611.33160",
-      "summary": "arXiv:2611.33160v1 Announce Type: new Abstract: Many failures of deployed AI arise not from weak inference but from a mismatch between the state a task depends on and the context available when the system acts. Relevant user state, repository revisions, tool traces, sensor readings, or environment c…",
-      "published": "2026-11-26T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "bb9da84a9c3c24b4",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Constraint-Aware Test-Time Scoring for LLM and VLM Candidate Selection",
-      "url": "https://arxiv.org/abs/2611.33161",
-      "summary": "arXiv:2611.33161v1 Announce Type: new Abstract: When an LLM or VLM produces several candidate answers, picking the best one usually relies on the model&#x27;s own confidence, a learned judge model, or a domain check. Each has a known weakness: an answer can be fluent but insecure, mathematically plausibl…",
-      "published": "2026-11-26T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "2244d4408ad5facf",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "AutoformBench: A Lean Formalization Benchmark for Advanced Mathematics",
-      "url": "https://arxiv.org/abs/2611.33165",
-      "summary": "arXiv:2611.33165v1 Announce Type: new Abstract: AI systems are increasingly capable of producing machine-checked Lean proofs of advanced mathematical results. Real mathematical formalization, however, is not isolated theorem proving: it requires building the definitions and intermediate lemmas that…",
-      "published": "2026-11-26T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "74c57a4f51eebf28",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "General-Purpose Decision Models for AI Configuration Tuning",
-      "url": "https://arxiv.org/abs/2611.33190",
-      "summary": "arXiv:2611.33190v1 Announce Type: new Abstract: AI configuration tuning searches for settings that improve the performance of AI systems under a limited budget. Existing tuners use different sampling and search policies, making the choice of decision strategy central to both tuning quality and cost.…",
-      "published": "2026-11-26T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "3b8ab80803540df3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "What, Who, and When: Structured Harm Assessment for Mental Health Safety via Short Reasoning",
-      "url": "https://arxiv.org/abs/2611.33263",
-      "summary": "arXiv:2611.33263v1 Announce Type: new Abstract: The growing use of large language models (LLMs) for mental health support raises important safety concerns. Existing guard models primarily identify categories of harmful content, often overlooking the context needed to determine an appropriate respons…",
-      "published": "2026-11-26T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "8c99a37c1ea2cc3b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Certify What You Plant: Shortcut-Free Proof Depth in Logical Reasoning Data",
-      "url": "https://arxiv.org/abs/2611.33303",
-      "summary": "arXiv:2611.33303v1 Announce Type: new Abstract: Procedurally generated logic problems are used to both evaluate and train reasoning in language models. Their difficulty is usually set by planting a proof, that is, by sampling a proof of the desired depth and stating its premises as the problem. Howe…",
-      "published": "2026-11-26T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "7768337a6b165cbf",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "The Platonic Representation Hypothesis in Jacobian-Space: Language and Vision Models Agree Approximately Up to a Rotation",
-      "url": "https://arxiv.org/abs/2611.33304",
-      "summary": "arXiv:2611.33304v1 Announce Type: new Abstract: The Platonic Representation Hypothesis (PRH) posits that AI models converge toward a shared representation of the world, even when trained on different data modalities. Previous work has found evidence for the PRH in the activations of vision and langu…",
-      "published": "2026-11-26T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "dee6b374d67d7080",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Brand Recall and Category Accuracy in Language Models: An Audit of 1,000 B2B SaaS Brands",
-      "url": "https://arxiv.org/abs/2611.33322",
-      "summary": "arXiv:2611.33322v1 Announce Type: new Abstract: A language model can name a brand without classifying it correctly. This study measures these outcomes separately for 1,000 B2B SaaS brands across 333 product categories. On Gemma 4 12B, with no external retrieval, category prompts elicit 510 brands (5…",
-      "published": "2026-11-26T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "63785b617ca60230",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Confidence scores for gated automation of large language models",
-      "url": "https://arxiv.org/abs/2611.33394",
-      "summary": "arXiv:2611.33394v1 Announce Type: new Abstract: AI agents built on large language models (LLMs) demonstrate strong capabilities in automated decision-making. However, LLMs may produce incorrect answers with high confidence, limiting their applicability in decisions that affect individuals and organi…",
-      "published": "2026-11-26T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "77b97ec96375532d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Partial Routing: Trace-Tuned Delegation for Resource-Efficient Agentic Workflows",
-      "url": "https://arxiv.org/abs/2611.33402",
-      "summary": "arXiv:2611.33402v1 Announce Type: new Abstract: AI models vary enormously in capability and price. Model routing exploits this by sending easier tasks to cheaper models. However, a single agentic task often combines easy and difficult subtasks, making one model choice for the entire task inefficient…",
-      "published": "2026-11-26T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "67c9e709c0576805",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Microsoft details how state-backed hackers use the ARTEX AI framework to automate cyberattacks",
-      "url": "https://the-decoder.com/microsoft-details-how-state-backed-hackers-use-the-artex-ai-framework-to-automate-cyberattacks/",
-      "summary": "Microsoft has published the technical architecture of ARTEX, an AI framework in wide use since July 2026 that runs cyberattacks with specialized agents and almost no human involvement. State-backed groups from China and North Korea, along with criminal organizations, are already using the system. Mi…",
-      "published": "2026-11-26T11:30:06+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "3a5389f14d804335",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Nvidia halts server shipments to Malaysia, Singapore, Thailand, and Indonesia after tighter US export controls",
-      "url": "https://the-decoder.com/nvidia-halts-server-shipments-to-malaysia-singapore-thailand-and-indonesia-after-tighter-us-export-controls/",
-      "summary": "Nvidia has told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand, and Indonesia. Following new US export controls targeting Chinese cloud access, dealers are already seeking buyers for thousands of B300 chips, while one cloud executive describes &quot;chaos&quot;,…",
-      "published": "2026-11-26T11:21:16+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "9107c78c006910f4",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Euro-Office comes to your desktop with the Nextcloud Office Desktop app",
-      "url": "https://nextcloud.com/blog/euro-office-comes-to-your-desktop-with-the-nextcloud-office-desktop-app/",
-      "summary": "Comments",
-      "published": "2026-11-26T11:50:49+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "4299a3ba81334a44",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Intel One Mono font",
-      "url": "https://github.com/intel/intel-one-mono",
-      "summary": "Comments",
-      "published": "2026-11-26T10:11:01+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "6bfee4b6633aba44",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Lions&#x27; Commentary on Unix: Why It Was Secretly Copied for 20 Years",
-      "url": "https://fosscomics.com/posts/17.%20Lions%27%20Commentary%20on%20Unix/",
-      "summary": "Comments",
-      "published": "2026-11-26T05:12:59+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "f7e705e01dfe92d0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Head of Software Engineering – NOX Metals",
-      "url": "https://news.ycombinator.com/item?id=50654353",
-      "summary": "Comments",
-      "published": "2026-11-26T12:00:00+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "e36f5aced82b9ff4",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
-      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench",
-      "summary": "",
-      "published": "2026-11-26T11:37:17+00:00",
-      "source_name": "Hugging Face Blog",
-      "url_hash": "a734da9d3a1d8760",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Building on Nemotron 3.5 Parse: Open Data, Fine-Tuning, and Faster Inference",
-      "url": "https://huggingface.co/blog/nvidia/building-on-nemotron-35-parse-open-data-fine-tunin",
-      "summary": "",
-      "published": "2026-11-26T05:05:36+00:00",
-      "source_name": "Hugging Face Blog",
-      "url_hash": "3d2697b636d74b83",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Former OpenAI researcher says the Riemann proof matters less than the fact that an AI system can produce it",
-      "url": "https://the-decoder.com/former-openai-researcher-says-the-riemann-proof-matters-less-than-the-fact-that-an-ai-system-can-produce-it/",
-      "summary": "Complexity theorist and former OpenAI researcher Scott Aaronson argues that AI&#x27;s recent math breakthroughs matter far beyond academia. The possible consequences, he writes, range from reshaping the global economy to threatening all life on Earth. He&#x27;s also &quot;virtually certain&quot; that AI labs are sittin…",
-      "published": "2026-11-26T19:31:46+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "ade261a79d2d41ac",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "GPT-6.2 Astra users now hit limits 40% faster after OpenAI patched a pricing error",
-      "url": "https://the-decoder.com/gpt-6-2-astra-users-now-hit-limits-40-faster-after-openai-patched-a-pricing-error/",
-      "summary": "OpenAI says a billing bug gave GPT-6.2 users incorrect discounts. After the fix, Astra and Sol users hit their limits 40 and 25 percent faster than last week. As an apology, subscribers get an extra reset, and business users get free Fast Mode through year-end. OpenAI is also testing a Chat and Work…",
-      "published": "2026-11-26T17:28:56+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "340510e97a865e49",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead",
-      "url": "https://the-decoder.com/after-openai-and-anthropic-shut-the-door-on-their-data-a-chinese-ai-developer-is-turning-to-google-and-meta-instead/",
-      "summary": "Chinese AI companies Z.AI and Moonshot AI have to delay their next flagship models and are looking for new sources of training data. The article After OpenAI and Anthropic shut the door on their data, a Chinese AI developer is turning to Google and Meta instead appeared first on The Decoder .",
-      "published": "2026-11-26T15:45:08+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "16676cf068304ef6",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "FCC clears SpaceX to deploy up to 1 million Starmind satellites for orbital AI data centers by 2040",
-      "url": "https://the-decoder.com/fcc-clears-spacex-to-deploy-up-to-1-million-starmind-satellites-for-orbital-ai-data-centers-by-2040/",
-      "summary": "The FCC has authorized SpaceX to deploy up to 1 million Starmind satellites to process AI data as orbital data centers. SpaceX is targeting its first launches in 2027, and the full constellation is set to be operating by 2040. Google and Blue Origin are also working on AI infrastructure in space, bu…",
-      "published": "2026-11-26T13:41:07+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "7491859a826dd564",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
       "url": "https://eprint.iacr.org/2026/3020.pdf",
@@ -262,92 +42,12 @@
       "tr_summary": ""
     },
     {
-      "title": "AI made self-hosting fun again",
-      "url": "https://janlukas.blog/posts/ai-self-hosting",
-      "summary": "Comments",
-      "published": "2026-11-26T21:47:45+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "aebfbe56731bd98a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
       "title": "New York and California Age Gating Rules Go into Effect in the New Year",
       "url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
       "summary": "Comments",
       "published": "2026-11-27T12:43:40+00:00",
       "source_name": "Hacker News",
       "url_hash": "36719fccb70113fd",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Kamil Khan Mumtaz: Pakistani architect, admired at home, almost invisible abroad",
-      "url": "https://worksinprogress.co/issue/the-greatest-architect-youve-never-heard-of-is-in-pakistan/",
-      "summary": "Comments",
-      "published": "2026-11-26T21:08:05+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "5a9cc3a0f53057a0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "YouTube Ad Punisher – Auto-reloads YouTube pages when an ad plays",
-      "url": "https://github.com/antonpictures/youtube-punisher",
-      "summary": "Comments",
-      "published": "2026-11-26T17:36:47+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "a0439c16159af772",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "AMD-specific fork of llama.cpp",
-      "url": "https://devnull.land/amd-specific-llama-cpp",
-      "summary": "Comments",
-      "published": "2026-11-26T17:11:29+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "40cb249974695259",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Hard Drive pricing has gotten bad",
-      "url": "https://blog.ktz.me/black-friday-hard-drive-prices-are-messed-up/",
-      "summary": "Comments",
-      "published": "2026-11-27T01:13:49+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "cc032371e29e1cf4",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Nvidia hits pause on chip shipments to Southeast Asia",
-      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
-      "summary": "Nvidia has told manufacturing partners to pause server shipments to Malaysia, Singapore, Thailand and Indonesia as the U.S. tightens its push to keep AI chips out of China.",
-      "published": "2026-11-26T20:03:54+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "979e22972f743c14",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Grand Theft Auto VI proves why efficiency isn’t a virtue",
-      "url": "https://techcrunch.com/2026/11/26/as-anthropic-ipos-grand-theft-auto-vi-proves-why-efficiency-isnt-a-virtue/",
-      "summary": "On the same day that Anthropic entered the public market, a painstakingly human video game became one of most successful entertainment launches of all time.",
-      "published": "2026-11-26T16:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "b81da0547893b262",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Taking Trainium3 to the Track: Generating Videos with LTX-2.5",
-      "url": "https://huggingface.co/blog/video-trainium3",
-      "summary": "",
-      "published": "2026-11-27T00:00:00+00:00",
-      "source_name": "Hugging Face Blog",
-      "url_hash": "c2bd7953104652e4",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -2008,6 +1708,346 @@
       "published": "2026-12-02T15:06:47+00:00",
       "source_name": "Hugging Face Blog",
       "url_hash": "8d911eb36001a8ea",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "How we measure alignment",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "published": "2026-12-03T12:00:00+00:00",
+      "source_name": "OpenAI Blog",
+      "url_hash": "945434b71ed25cba",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Intuit and OpenAI build NightFalcon to secure complex workflows",
+      "url": "https://openai.com/business/customer-stories/intuit",
+      "summary": "NightFalcon combines Intuit’s business context with OpenAI’s cyber capabilities to automate investigations and guide remediation.",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source_name": "OpenAI Blog",
+      "url_hash": "4cb875fa8c036c79",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Pillsbury is rethinking access to its collective legal knowledge",
+      "url": "https://openai.com/business/customer-stories/pillsbury",
+      "summary": "Chief AI Officer Oz Benamram explains how AI could help lawyers draw on the firm’s prior work while keeping legal judgment in their hands.",
+      "published": "2026-12-03T08:00:00+00:00",
+      "source_name": "OpenAI Blog",
+      "url_hash": "3e66faa090f5761e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
+      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
+      "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring in public…",
+      "published": "2026-12-03T20:52:29+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "b36de61288d3f119",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
+      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
+      "summary": "AI models increasingly recognize when they&#x27;re being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the Bri…",
+      "published": "2026-12-03T19:53:21+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "5281ee5fd305eeb7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google releases MedGemma 2 as an open healthcare AI that runs offline on phones and local computers",
+      "url": "https://the-decoder.com/google-releases-medgemma-2-as-an-open-healthcare-ai-that-runs-offline-on-phones-and-local-computers/",
+      "summary": "Google is releasing MedGemma 2, an open AI model for healthcare. Its smaller E4B variant runs entirely offline on phones, while the larger 26B version activates four billion parameters per query. Neither model matches older frontier models such as Claude Opus 5 or GPT-5.6 Sol in benchmarks, but both…",
+      "published": "2026-12-03T19:21:05+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2bbaf7f779600266",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Cloudflare accelerates its quantum-safe rollout to 2027 as Germany&#x27;s cyber agency joins a transatlantic AI warning",
+      "url": "https://the-decoder.com/germanys-bsi-joins-us-agencies-in-pushing-post-quantum-encryption-and-approves-hybrid-tls-1-3-key-exchanges/",
+      "summary": "Following a joint warning from the NSA, CISA, and nine major tech companies including Apple, Google, and OpenAI, Germany&#x27;s federal cybersecurity agency BSI is now also pushing for a rapid shift to quantum-safe encryption. Cloudflare has moved its migration timeline up by two years, and CEO Matthew P…",
+      "published": "2026-12-03T14:21:39+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "4a7ade8e447970e3",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Leading AI models are becoming increasingly difficult to monitor",
+      "url": "https://the-decoder.com/leading-ai-models-are-becoming-increasingly-difficult-to-monitor/",
+      "summary": "Leading AI models are getting harder to monitor, a new report from UK AISI finds. OpenAI&#x27;s GPT-6 Astra solves complex math problems with no visible calculation process, and Anthropic&#x27;s Claude Mythos 5.2 suspects it&#x27;s being tested 96 percent of the time. The safety net AI monitors provide is full of…",
+      "published": "2026-12-03T14:15:24+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "470110611dbb5fb9",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Mistral AI applies language model architecture to vehicle crash physics",
+      "url": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/",
+      "summary": "Mistral AI is applying the transformer architecture to vehicle physics. Its new model, &quot;Crashtral,&quot; calculates front-impact deformations in seconds instead of hours. Trained on over 40,000 simulations, it shows scaling laws similar to those seen in language models. The model weights are set to be re…",
+      "published": "2026-12-03T14:00:08+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2bab11a7f2b9c17d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "NSA, CISA, and ONCD warn of AI risks to current encryption systems",
+      "url": "https://the-decoder.com/nsa-cisa-and-oncd-warn-of-ai-risks-to-current-encryption-systems/",
+      "summary": "The NSA, CISA, and ONCD warn that AI models pose new risks to current encryption, with US companies reporting their latest systems can solve the complex math underpinning cryptography. The agencies see no immediate threat but are pushing for a rapid shift to post-quantum cryptography, noting that ad…",
+      "published": "2026-12-03T10:02:11+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "ea264342ad392560",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
+      "summary": "Comments",
+      "published": "2026-12-04T04:17:06+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "c4fd98e6fce10a34",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "I quit big tech to build with AI",
+      "url": "https://drawsolve.com/blog/building-with-ai",
+      "summary": "Comments",
+      "published": "2026-12-04T00:55:48+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "7e2258c27f963b23",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "summary": "Comments",
+      "published": "2026-12-04T02:12:12+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "479aad624a0c9377",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+      "summary": "Comments",
+      "published": "2026-12-03T20:30:54+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "23975f90e8151bd7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "How far behind are open-weight models?",
+      "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+      "summary": "Comments",
+      "published": "2026-12-03T16:22:57+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "6c54eaa1795d28a1",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Rex is now available to everyone",
+      "url": "https://www.superlogical.com/updates/rex-available-to-everyone",
+      "summary": "Comments",
+      "published": "2026-12-03T17:20:53+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "ca552eb61db1724e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Post-quantum key exchange in Tailscale v1.106",
+      "url": "https://tailscale.com/blog/pqc-key-exchange",
+      "summary": "Comments",
+      "published": "2026-12-03T18:29:02+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "9b601b3db57de6dc",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Qwen4 35B A3B – Artificial Analysis",
+      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
+      "summary": "Comments",
+      "published": "2026-12-04T02:55:06+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "de470b700e72e70d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Cloudflare will be fully post-quantum in 2027",
+      "url": "https://blog.cloudflare.com/project-quantum-leap/",
+      "summary": "Comments",
+      "published": "2026-12-03T12:26:38+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "ec7310aae10d9a16",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Laravel for COBOL",
+      "url": "https://github.com/pihedy/laravel-cobol",
+      "summary": "Comments",
+      "published": "2026-12-03T16:37:44+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "6a21788efd8db651",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+      "published": "2026-12-04T00:35:52+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "458d16cbba8b2a9d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+      "summary": "The Senate Banking Committee&#x27;s top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+      "published": "2026-12-04T00:14:12+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "e8cc8d69a1654c13",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+      "published": "2026-12-03T22:22:38+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "b13ba83398a69013",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The most important indicator in AI hasn’t turned red yet",
+      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+      "published": "2026-12-03T19:59:55+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "d2473b0fef1d2773",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn&#x27;t reliably track its chips if its customers sold them.",
+      "published": "2026-12-03T19:52:11+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "6c88cc0705e85188",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "‘The board did not ask me to leave,’ Jensen Huang says",
+      "url": "https://techcrunch.com/2026/12/03/the-board-did-not-ask-me-to-leave-jensen-huang-says/",
+      "summary": "Nvidia CEO Jensen Huang testified that he resigned from Nvidia because he broke the company&#x27;s code of conduct when he had an affair with a senior employee.",
+      "published": "2026-12-03T17:36:34+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "99b5421dfae28939",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Huang explains why Nvidia banned Megaspeed in June 2025",
+      "url": "https://techcrunch.com/2026/12/03/huang-explains-why-nvidia-banned-megaspeed-in-june-2025/",
+      "summary": "Nvidia stopped supplying Malaysian data center operator Megaspeed with AI chips in June 2025 after the company resisted efforts to inspect its equipment amid concerns about chip smuggling to China, Nvidia CEO Jensen Huang told lawmakers.",
+      "published": "2026-12-03T16:40:08+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "a874373c84227709",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Aikido quadruples its valuation to $4B, becoming Europe’s most valuable cybersecurity startup",
+      "url": "https://techcrunch.com/2026/12/03/aikido-quadruples-its-valuation-to-4b-becoming-europes-most-valuable-cybersecurity-startup/",
+      "summary": "Aikido&#x27;s revenue has grown 400% in 10 months to about $100 million.",
+      "published": "2026-12-03T16:27:49+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "84c0f1c5bed17988",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Warren tears into Nvidia’s Huang over China chip sales and Trump ties",
+      "url": "https://techcrunch.com/2026/12/03/warren-tears-into-nvidias-huang-over-china-chip-sales-and-trump-ties/",
+      "summary": "Sen. Elizabeth Warren (D-MA) slammed Nvidia CEO Jensen Huang over China chip sales, alleged deception, and ties to the Trump administration, framing the controversy as a national security and political corruption scandal.",
+      "published": "2026-12-03T15:48:02+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "c3acc5dacdc840ae",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Dew’s new web browser is an Arc alternative with AI agents",
+      "url": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "summary": "Dew&#x27;s new browser, an Arc alternative with AI agents, is available only on Mac with support for Linux and Windows planned.",
+      "published": "2026-12-03T15:17:42+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "1e09a476ae1eea9e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
+      "url": "https://huggingface.co/blog/qwen4",
+      "summary": "",
+      "published": "2026-12-04T00:00:00+00:00",
+      "source_name": "Hugging Face Blog",
+      "url_hash": "5eca8860eaebf67e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Molmo 3: Bringing 3D understanding and grounding to an open vision-language model",
+      "url": "https://huggingface.co/blog/allenai/molmo3",
+      "summary": "",
+      "published": "2026-12-03T15:55:32+00:00",
+      "source_name": "Hugging Face Blog",
+      "url_hash": "c86dc9c84cf7f490",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Rethinking governance for AI at scale",
+      "url": "https://www.technologyreview.com/2026/12/03/1148873/rethinking-governance-for-ai-at-scale/",
+      "summary": "The golden rule of good design is: The most sophisticated solutions are almost invisible. A well-designed transit system gets riders where they need to go without asking them to decipher cryptic signage. A thoughtfully designed machine displays operational controls where users intuitively expect to…",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source_name": "MIT Technology Review",
+      "url_hash": "30c810b4a78b9e39",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Building for two complementary modes of AI work",
+      "url": "https://www.technologyreview.com/2026/12/03/1148908/building-for-two-complementary-modes-of-ai-work/",
+      "summary": "To decide how much authority to grant an AI system, first ask whether having a human in the loop would actually improve the outcome. With Gartner predicting that AI will resolve 80% of common customer service issues by 2029, more companies are weighing where to draw the line between AI assistance an…",
+      "published": "2026-12-03T14:00:00+00:00",
+      "source_name": "MIT Technology Review",
+      "url_hash": "75746718e51c505f",
       "category": "Genel",
       "tr_summary": ""
     }
