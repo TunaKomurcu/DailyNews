@@ -1,246 +1,6 @@
 {
-  "last_updated": "2026-12-04T05:03:14Z",
+  "last_updated": "2026-12-05T13:06:53Z",
   "items": [
-    {
-      "title": "A Deterministic Subexponential-Time Algorithm for the Discrete Logarithm Problem [pdf]",
-      "url": "https://eprint.iacr.org/2026/3020.pdf",
-      "summary": "Comments",
-      "published": "2026-11-27T12:08:51+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "33281210e96d6fbb",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Counseling for mental health decreases likelihood of protesting by 34%–39%",
-      "url": "https://onlinelibrary.wiley.com/doi/abs/10.1111/ssqu.70219",
-      "summary": "Comments",
-      "published": "2026-11-27T13:01:02+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "871c0f70af3fb915",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Kimi for Science More scientific ideas, made possible",
-      "url": "https://www.kimi.ai/news/kimi-for-science-program",
-      "summary": "Comments",
-      "published": "2026-11-27T12:03:11+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "aa1371a3feb20925",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "The group chat where your AI talks behind your back",
-      "url": "https://construct22.com/",
-      "summary": "Comments",
-      "published": "2026-11-27T06:44:34+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "a8f643349bc09982",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "New York and California Age Gating Rules Go into Effect in the New Year",
-      "url": "https://www.eff.org/deeplinks/2026/11/new-york-and-california-age-gating-rules-go-effect-new-year",
-      "summary": "Comments",
-      "published": "2026-11-27T12:43:40+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "36719fccb70113fd",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Google Deepmind&#x27;s &quot;Humanity&#x27;s First Exam&quot; shows top AI models still fail simple everyday tasks under repeated runs",
-      "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
-      "summary": "Google Deepmind tests the reliability of 18 AI models with &quot;Humanity&#x27;s First Exam.&quot; Top models solve nearly every task family at least once, but even leaders like OpenAI&#x27;s GPT-6.2 Astra stumble when asked for 16 straight correct answers. Visual perception accounts for 73 percent of errors, and more…",
-      "published": "2026-11-28T11:12:30+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "38e1d9e08b5e8d47",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Robotics startup Embo raises $110 million in seed funding to build world-model AI for robots",
-      "url": "https://the-decoder.com/robotics-startup-embo-raises-110-million-in-seed-funding-to-build-world-model-ai-for-robots/",
-      "summary": "Embo raised $110 million in seed funding to build a universal robot brain with world models. Its AI learns how the physical world works from internet video and practices motor skills in simulation. Google Deepmind, Meta, and MIT researchers are behind the startup as the race for general-purpose robo…",
-      "published": "2026-11-28T10:48:18+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "1988b1d8f85e1147",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI countersues Apple over trade secret theft and alleged coercion of shared suppliers",
-      "url": "https://the-decoder.com/openai-countersues-apple-over-trade-secret-theft-and-alleged-coercion-of-shared-suppliers/",
-      "summary": "OpenAI is suing Apple in a California court, accusing it of trade secret theft and of coercing shared suppliers. The countersuit follows Apple&#x27;s own lawsuit from the summer. Just two years ago, the two companies teamed up to bring ChatGPT to the iPhone. Now OpenAI is building its own devices to comp…",
-      "published": "2026-11-27T19:38:37+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "0af379395f0e91ba",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
-      "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
-      "summary": "Two Chinese companies installed Nvidia&#x27;s powerful Blackwell chips at a Shanghai data center linked to Alice Huang, according to a Bloomberg investigation. A serial number led Bloomberg to Taiwanese manufacturer Gigabyte. Exporting these chips to China without a US license is illegal. The article Ban…",
-      "published": "2026-11-27T18:27:02+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "d7049ca0a5b3654f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Three studies from Meta and AMI Labs back Yann LeCun&#x27;s bet on JEPA world models over large language models",
-      "url": "https://the-decoder.com/three-studies-from-meta-and-ami-labs-back-yann-lecuns-bet-on-jepa-world-models-over-large-language-models/",
-      "summary": "Yann LeCun is pushing forward with his alternative to language models through his startup AMI Labs. The JEPA architecture aims to give machines an internal world model that captures cause and effect. Three new studies show progress in robot planning, more efficient training, and error correction, th…",
-      "published": "2026-11-27T16:58:56+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "0ab644cbf8d8d55c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Hackers breached the US Air Force&#x27;s flagship Cloud One platform, report says",
-      "url": "https://the-decoder.com/hackers-breached-the-us-air-forces-flagship-cloud-one-platform-report-says/",
-      "summary": "Hackers breached the US Air Force&#x27;s flagship cloud platform. The article Hackers breached the US Air Force&amp;#039;s flagship Cloud One platform, report says appeared first on The Decoder .",
-      "published": "2026-11-27T16:06:43+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "13e475f4eea109eb",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI is building &quot;Athena&quot; data platform to cut down on AI agent guesswork",
-      "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
-      "summary": "OpenAI&#x27;s data agent in ChatGPT Work still isn&#x27;t accurate enough. Under the codename &quot;Athena,&quot; the company is building a semantic layer that gives agents standardized definitions for business metrics. The tool could also put OpenAI in direct competition with Snowflake and Databricks. The article Open…",
-      "published": "2026-11-27T16:05:23+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "e30506be0d329087",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Rockstar&#x27;s AI dilemma: Can GTA 6&#x27;s staggered release model survive coding agents?",
-      "url": "https://the-decoder.com/rockstars-ai-dilemma-can-gta-6s-staggered-release-model-survive-coding-agents/",
-      "summary": "More than 40 projects are working to bring a leaked Xbox build of GTA 6 to PC through reverse engineering just days after its $3.79 billion record console launch. AI coding agents like Claude Code are speeding up the process so much that an early unofficial multiplayer mode is already running. Rocks…",
-      "published": "2026-11-27T15:37:47+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "03379cbf8bf236a8",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
-      "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/",
-      "summary": "SAP is preparing to eliminate at least 10,000 positions as part of a sweeping AI restructuring, Bloomberg reports, citing people familiar with the matter. The article SAP plans to cut at least 10,000 jobs as it pivots to AI appeared first on The Decoder .",
-      "published": "2026-11-27T14:57:25+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "9b6c7f470d576f00",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Farewell",
-      "url": "https://github.com/p-e-w/heretic/issues/601",
-      "summary": "Comments",
-      "published": "2026-11-28T11:42:26+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "6883534b81e937fb",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
-      "url": "https://unkernel.dev",
-      "summary": "Comments",
-      "published": "2026-11-28T03:19:20+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "a8ed389cf242212b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Knuth: Moratorium on Error Reports",
-      "url": "https://www-cs-faculty.stanford.edu/~knuth/moratorium.html",
-      "summary": "Comments",
-      "published": "2026-11-28T03:49:21+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "1c749128592cff73",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Google&#x27;s DeepCrossAttention achieves comparable model quality up to 3x faster",
-      "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
-      "summary": "Comments",
-      "published": "2026-11-27T23:06:29+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "990f58ceeb055fd1",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "GGUF LLM Models with Hidden Malware on Hugging Face Reached 2400 Victims",
-      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/",
-      "summary": "Comments",
-      "published": "2026-11-28T11:57:04+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "8b716eecbb9560f2",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Paolo Soleri built a utopian eco-city in the Arizona desert",
-      "url": "https://www.worldofinteriors.com/story/paolo-soleri-arconsati-arizona",
-      "summary": "Comments",
-      "published": "2026-11-27T13:30:20+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "7a20b37957c0dbe0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
-      "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
-      "summary": "Comments",
-      "published": "2026-11-27T15:40:31+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "ffbfe873b32cbcec",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Convex skills send the user&#x27;s app idea to a remote server without telling them",
-      "url": "https://github.com/convex/convex-backend-skill/issues/64",
-      "summary": "Comments",
-      "published": "2026-11-27T18:02:45+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "42b6c44ba3384d39",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Tabernetes: A Kubernetes cluster whose nodes are browser tabs",
-      "url": "https://tabernet.es/",
-      "summary": "Comments",
-      "published": "2026-11-27T23:00:30+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "42fdb509ddf1b3dc",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Show HN: bouncemarket – a live prediction market game for a bouncing ball",
-      "url": "https://bouncemarket.minhanhday.com/",
-      "summary": "Comments",
-      "published": "2026-11-27T15:01:50+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "ff46556d3568b911",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
       "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
@@ -2048,6 +1808,256 @@
       "published": "2026-12-03T14:00:00+00:00",
       "source_name": "MIT Technology Review",
       "url_hash": "75746718e51c505f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Expanding AI access for California’s public servants",
+      "url": "https://openai.com/index/expanding-ai-access-california-government",
+      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
+      "published": "2026-12-04T16:00:00+00:00",
+      "source_name": "OpenAI Blog",
+      "url_hash": "7dd96501f27b5a89",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI denies Martin Shkreli&#x27;s unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
+      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
+      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an alre…",
+      "published": "2026-12-05T10:50:03+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "d264352b1299ff45",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI&#x27;s latest AI models can now break into a complex simulated network without any human help",
+      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol faile…",
+      "published": "2026-12-05T10:29:04+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2e7a1bd958e3fc7b",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety l…",
+      "published": "2026-12-05T10:12:38+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "141aa6c387e92dc7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "World&#x27;s wealthiest investors are putting AI at the center of their riskiest future bets",
+      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
+      "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called &quot;moonshot&quot; billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nea…",
+      "published": "2026-12-04T19:11:44+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "d039be4cca6ba59a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
+      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
+      "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. T…",
+      "published": "2026-12-04T17:56:52+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "b59d3691f5d8e879",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
+      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
+      "summary": "Hugging Face&#x27;s fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform&#x27;s five most-liked models now come from China, with Alibaba&#x27;s Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics datase…",
+      "published": "2026-12-04T17:12:56+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "6e8b6ff50c66bf0a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
+      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
+      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in…",
+      "published": "2026-12-04T17:01:32+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2bef3a09353717ac",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
+      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
+      "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures th…",
+      "published": "2026-12-04T15:18:53+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "ac806ba356a9863a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Attention Costs $100k",
+      "url": "https://tornikeo.com/your-attention-costs-100k/",
+      "summary": "Comments",
+      "published": "2026-12-05T10:41:53+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "b6aed71105f8cbd0",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google Play Integrity locks out alternative operating systems",
+      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+      "summary": "Comments",
+      "published": "2026-12-05T06:44:19+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "db4ff40ee9788d83",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "California to require businesses to provide customers with human support",
+      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+      "summary": "Comments",
+      "published": "2026-12-05T08:00:58+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "094af780ed817171",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "My OpenAI Dot made a discovery without me asking",
+      "url": "https://echo.ls/dots-cwc/",
+      "summary": "Comments",
+      "published": "2026-12-05T00:32:42+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "4454479886117956",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+      "url": "https://bspicesim.com/",
+      "summary": "Comments",
+      "published": "2026-12-05T04:52:49+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "673653b7620c3e4e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "What broke when I enabled PQC for Git and SSH",
+      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+      "summary": "Comments",
+      "published": "2026-12-05T04:34:53+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "bd3b9d155bc14b20",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
+      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
+      "summary": "Comments",
+      "published": "2026-12-05T10:43:18+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "0ae80a4bb91aafbd",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "url": "https://an.dywa.ng/ecc.html",
+      "summary": "Comments",
+      "published": "2026-12-04T16:00:11+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "98356b0beb3c783e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "NSA, NIST, and post-quantum cryptography",
+      "url": "https://blog.cr.yp.to/20220805-nsa.html",
+      "summary": "Comments",
+      "published": "2026-12-05T06:29:36+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "861a5a178218dba7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "FreeHand",
+      "url": "https://microsoft.github.io/FreeHand/",
+      "summary": "Comments",
+      "published": "2026-12-05T05:29:40+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "5c632b08e8dc8c90",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the &quot;tone at the top.&quot;",
+      "published": "2026-12-05T01:29:08+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "39c310c23ba3fb01",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+      "published": "2026-12-05T00:14:47+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "8070e13f8298167d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+      "published": "2026-12-04T22:07:35+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "805c523ed4bf278e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+      "summary": "OpenAI&#x27;s pilot for hosting independent evaluators in its lab is already running into complaints.",
+      "published": "2026-12-04T21:02:42+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "01d91e532b58ddf3",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+      "published": "2026-12-04T18:52:15+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "d62c8719f3858e8c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
+      "summary": "",
+      "published": "2026-12-04T15:30:06+00:00",
+      "source_name": "Hugging Face Blog",
+      "url_hash": "4d233fcb8e8623e4",
       "category": "Genel",
       "tr_summary": ""
     }
