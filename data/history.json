@@ -1,206 +1,6 @@
 {
-  "last_updated": "2026-12-05T13:06:53Z",
+  "last_updated": "2026-12-06T13:03:27Z",
   "items": [
-    {
-      "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
-      "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
-      "summary": "Several users accused Anthropic&#x27;s Claude of intentionally sabotaging AI coding tasks. An independent study across 295 test sessions found no evidence of that, and Claude did more work when given AI context. Anthropic acknowledged that earlier hidden safeguards were a mistake and blamed the odd behav…",
-      "published": "2026-11-29T12:37:38+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "4f5bb76ab736ae1f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
-      "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
-      "summary": "Black Friday was the busiest day yet for AI shopping agents, according to Stripe data. Transaction volume rose 36 percent from the previous record, while spending nearly doubled week over week. One-third of shoppers used an AI agent for the first time. The article Some shoppers let AI agents spend m…",
-      "published": "2026-11-29T11:12:57+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "2cf79d319a627e88",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "AI&#x27;s 22-minute archive find has historians wondering whether their math moment has arrived",
-      "url": "https://the-decoder.com/ais-22-minute-archive-find-has-historians-wondering-whether-their-math-moment-has-arrived/",
-      "summary": "GPT-6.2 Astra took 22 minutes to solve a historical puzzle that had stumped a Canadian historian for years. The AI model identified the artist behind an anonymous 1808 sketchbook and turned up a previously unknown travel diary along the way. Historians are now debating whether AI could reshape their…",
-      "published": "2026-11-29T10:14:12+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "5bf0901f209771d7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Amateur astronomers use OpenAI Codex to spot possible new exoplanets in old NASA data",
-      "url": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
-      "summary": "Two amateur astronomers use OpenAI&#x27;s AI tools to search old NASA space telescope data for new planets. An expert independently confirms two of their finds, but it&#x27;s still unclear whether any planets are actually there. The article Amateur astronomers use OpenAI Codex to spot possible new exoplanets…",
-      "published": "2026-11-29T09:35:23+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "5569293c3a030252",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
-      "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
-      "summary": "The UK AI Security Institute is questioning whether simulated sabotage tests for AI monitors actually prove anything. In a new study, a former OpenAI monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks but nearly 23 percent when researchers used optimize…",
-      "published": "2026-11-28T18:46:09+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "2cbfebfd6b488916",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Terence Tao sees AI ushering in &quot;Big Math,&quot; but calls major tech firms&#x27; proofs &quot;toxic waste&quot;",
-      "url": "https://the-decoder.com/terence-tao-sees-ai-ushering-in-big-math-but-calls-major-tech-firms-proofs-toxic-waste/",
-      "summary": "Terence Tao outlines his vision of &quot;Big Math&quot; on the Hard Fork podcast. Instead of solo work, human-AI teams would systematically map thousands of problems. He also calls AI proofs from major tech companies &quot;toxic waste,&quot; saying the models solve problems but can&#x27;t explain their results. Tao hopes fo…",
-      "published": "2026-11-28T14:45:01+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "0c9bfc98aeed54f3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
-      "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
-      "summary": "The UK Parliament is turning up the pressure on Anthropic. Committee chair Liam Byrne is demanding the unredacted METR safety report on AI acceleration by December 4. METR criticized Anthropic for cutting &quot;most informative&quot; evidence before publication. The episode raises broader questions about the…",
-      "published": "2026-11-28T13:42:00+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "fa4573ef24825fd0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Google Antigravity ACP using &quot;custom-agent&quot; consumes 4x quota per token",
-      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
-      "summary": "Comments",
-      "published": "2026-11-29T10:46:31+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "5e3b6c9f20fc1150",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have",
-      "url": "https://arxiv.org/abs/2609.37693",
-      "summary": "Comments",
-      "published": "2026-11-29T06:58:25+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "370eb9b882ae75ed",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Attention Kmart shoppers – music played over the store PA",
-      "url": "https://www.attentionshoppers.net/",
-      "summary": "Comments",
-      "published": "2026-11-29T02:24:23+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "d170094a463a0b70",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "&#x27;Enormous fear&#x27;: Scientist shares arrest by ICE despite pristine paper trail",
-      "url": "https://www.science.org/content/article/enormous-fear-scientist-shares-arrest-ice-despite-pristine-paper-trail",
-      "summary": "Comments",
-      "published": "2026-11-29T08:41:43+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "50b874d594ace585",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Get a Cable Modem Go to Jail (1999)",
-      "url": "http://telecom.csail.mit.edu/judy-sammel.html",
-      "summary": "Comments",
-      "published": "2026-11-29T08:37:49+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "8dcc9e9f44f4dd88",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Elephant in the Server Room: &gt;50% of WordPress Sites Run PHP That&#x27;s EOL by Jan",
-      "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
-      "summary": "Comments",
-      "published": "2026-11-29T01:14:32+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "8434007ea830c4c0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Domes",
-      "url": "https://www.shelterpub.com/domes",
-      "summary": "Comments",
-      "published": "2026-11-29T10:27:46+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "50f4a0be612c14e3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "PocketBase has moved off GitHub",
-      "url": "https://github.com/pocketbase/pocketbase/issues/7872",
-      "summary": "Comments",
-      "published": "2026-11-28T22:12:15+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "76cb8a6d545b0cd1",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Show HN: I made a tiny live replica of SFO",
-      "url": "https://tinysfo.com/",
-      "summary": "Comments",
-      "published": "2026-11-28T20:19:37+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "e03d97fc25a0e7e7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Gmail &quot;Send as&quot; ends January 2027",
-      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
-      "summary": "Comments",
-      "published": "2026-11-28T20:07:37+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "e85bddad496113ad",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
-      "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
-      "summary": "Anthropic has been trying to address accusations that the company’s chatbot Claude is sabotaging certain types of work.",
-      "published": "2026-11-28T20:45:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "61ee60a9181a882f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
-      "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
-      "summary": "After Apple sued OpenAI this summer, OpenAI has fired back with a countersuit of its own.",
-      "published": "2026-11-28T17:46:47+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "c4b167f7f806b55c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Sakana AI’s CEO says its homegrown models are about more than Japan’s national security",
-      "url": "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/",
-      "summary": "Sakana AI aims to strengthen Japan’s industrial competitiveness with homegrown AI models.",
-      "published": "2026-11-28T14:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "86dc88a31c8f86ee",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "Toward Social World Models: Emergent Stories and Playable Cinematic Worlds",
       "url": "https://arxiv.org/abs/2611.35062",
@@ -2058,6 +1858,236 @@
       "published": "2026-12-04T15:30:06+00:00",
       "source_name": "Hugging Face Blog",
       "url_hash": "4d233fcb8e8623e4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Clay Mathematics Institute calls the Riemann proof &quot;a moment of enormous historic significance&quot; but won&#x27;t pay until humans understand it",
+      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as ha…",
+      "published": "2026-12-06T13:00:23+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "cf2b1bc09bebf124",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Pangram&#x27;s own CEO says people trust the AI detector more than they should",
+      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
+      "summary": "Even Pangram CEO Max Spero says the detector isn&#x27;t perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company&#x27;s own tests. That&#x27;s a problem, because mixed writing is likely how most people use AI. The article Pangr…",
+      "published": "2026-12-06T11:44:43+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "27c39af346a168e8",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI models may be building Plato&#x27;s vision of one shared factual world",
+      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+      "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another&#x27;s lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the model…",
+      "published": "2026-12-06T11:10:17+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "5f9917b93a1b7d53",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+      "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close…",
+      "published": "2026-12-06T09:57:43+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "f087e7a1b3883ec7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
+      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
+      "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The artic…",
+      "published": "2026-12-06T09:47:05+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "d054344946dc9b0b",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+      "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What&#x27;s new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which a…",
+      "published": "2026-12-05T20:04:56+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "3092cde4127a4356",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The &quot;Bitter Lesson&quot; lesson now applies to the software that runs AI agents",
+      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+      "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. T…",
+      "published": "2026-12-05T20:00:14+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "bdc38530b81ab605",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Chinese AI developers target Google&#x27;s Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google&amp;#039;s Gemini 4 for distillation af…",
+      "published": "2026-12-05T16:07:52+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "f6be26d8a26e0543",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+      "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerabil…",
+      "published": "2026-12-05T15:36:48+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "7c306951c16ecf8b",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "YouTube cuts &quot;fully AI&quot; songs from music subscription payouts and adds voice-mimicry detection for artists",
+      "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+      "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists&#x27; singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for th…",
+      "published": "2026-12-05T14:01:59+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "65da37fe7f233d6c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+      "summary": "Comments",
+      "published": "2026-12-06T05:37:18+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "8716eaf93dc3ca3a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+      "summary": "Comments",
+      "published": "2026-12-06T07:53:47+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "2b62da49872c716e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+      "summary": "Comments",
+      "published": "2026-12-06T04:03:56+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "6f962f2646f30c06",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+      "summary": "Comments",
+      "published": "2026-12-05T17:22:31+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "4dc1b7a8c0508de0",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Minisign 2 Is Here",
+      "url": "https://00f.net/2026/12/04/minisign2/",
+      "summary": "Comments",
+      "published": "2026-12-06T06:49:14+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "2b02c0a5b70fda38",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
+      "summary": "Comments",
+      "published": "2026-12-06T02:14:12+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "0125f82617943e2f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The bitter lesson for agent memory",
+      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+      "summary": "Comments",
+      "published": "2026-12-06T00:06:28+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "9d0b38f897316284",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenBridge, a modern standard for industrial UIs",
+      "url": "https://www.openbridge.no",
+      "summary": "Comments",
+      "published": "2026-12-05T21:31:51+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "3b7e52c6250a3ce2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "I gave Claude a $100 drone and some instructions",
+      "url": "https://oleksgorpynich.com/blog/claude-drone",
+      "summary": "Comments",
+      "published": "2026-12-05T23:13:03+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "dcdb472b1120b108",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The need for at least a third mobile OS option",
+      "url": "https://blog.ovalerio.net/archives/3359",
+      "summary": "Comments",
+      "published": "2026-12-05T19:30:07+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "e78807b5697078d3",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
+      "published": "2026-12-05T20:22:40+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "30dcb36e482c6904",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
+      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
+      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
+      "published": "2026-12-05T18:51:03+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "5b5935909a686805",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Jensen Huang does not recall",
+      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
+      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
+      "published": "2026-12-05T16:45:11+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "d713d88d2fef15b8",
       "category": "Genel",
       "tr_summary": ""
     }
