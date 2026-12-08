@@ -1,126 +1,6 @@
 {
-  "last_updated": "2026-12-07T14:54:34Z",
+  "last_updated": "2026-12-08T15:17:34Z",
   "items": [
-    {
-      "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
-      "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
-      "summary": "Anthropic is delaying pretraining of its next generation of models by at least six weeks and reassigning more than 100 employees to safety teams. At the same time, CEO Dario Amodei is pushing for a binding AI law that would give the government the power to block model releases and impose a mandatory…",
-      "published": "2026-11-30T14:55:18+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "c0a6e1ddfb378ec4",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Granite Embedding Vision R2: Fast, Flexible Visual Document Search",
-      "url": "https://huggingface.co/blog/ibm-granite/granite-embedding-748m-vision-r2",
-      "summary": "",
-      "published": "2026-11-30T15:00:45+00:00",
-      "source_name": "Hugging Face Blog",
-      "url_hash": "7ba84b2c2c80261c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "TextCanvasBench: A Comprehensive Benchmark for Complex and Long-Text Image Generation",
-      "url": "https://arxiv.org/abs/2611.38066",
-      "summary": "arXiv:2611.38066v1 Announce Type: new Abstract: Recent open- and closed-source text-to-image (T2I) models can generate text-rich images, including scientific figures and presentation slides, yet existing benchmarks typically focus on short text, few text regions, and image-level or OCR-based aggrega…",
-      "published": "2026-12-01T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "2c584bc05db7be5f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Monitoring Untrusted Cyber-Offense Agents: A Control Evaluation on Real-Vulnerability Reproduction Tasks",
-      "url": "https://arxiv.org/abs/2611.38092",
-      "summary": "arXiv:2611.38092v1 Announce Type: new Abstract: Chain-of-thought (CoT) monitoring of AI agents is the subject of a live disagreement, established almost entirely in code-sabotage and software-engineering settings. We port trusted monitoring to real-vulnerability reproduction on CyberGym: 300 episode…",
-      "published": "2026-12-01T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "7d723d764446a4e8",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Beyond Group Size: The Spectral Geometry of Plackett-Luce Supervision",
-      "url": "https://arxiv.org/abs/2611.38105",
-      "summary": "arXiv:2611.38105v1 Announce Type: new Abstract: LLM post-training increasingly uses ranked groups of candidate responses rather than isolated pairwise choices. But a complete ranking is not simply a collection of independent pairwise comparisons: under the Plackett-Luce model, candidates are selecte…",
-      "published": "2026-12-01T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "f75cbb7882e7abdc",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Weaving 3D Physics and Property Models on a Self-Improving Molecular Loom",
-      "url": "https://arxiv.org/abs/2611.38107",
-      "summary": "arXiv:2611.38107v1 Announce Type: new Abstract: Foundation models for 3D molecular generation, property prediction, and interatomic potentials have matured rapidly as standalone artifacts. Yet translating them into industrial discovery pipelines remains difficult: teams rely on black-box predictors…",
-      "published": "2026-12-01T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "c754b5cf36e68703",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "StateForge: Synthesizing Verifiable Long-Horizon Data for Tool-Using Agents via State-Change Supervision",
-      "url": "https://arxiv.org/abs/2611.38108",
-      "summary": "arXiv:2611.38108v1 Announce Type: new Abstract: Synthesizing long-horizon training data for tool-using agents requires reachable goals and verifiable outcomes. Successful tool calls do not guarantee task completion, while reference-call matching can reject valid alternative executions. We propose St…",
-      "published": "2026-12-01T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "8f6543ec7523cdf4",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Rethinking Decomposition: A Controlled Pilot Study of Agentic Text-to-SQL",
-      "url": "https://arxiv.org/abs/2611.38183",
-      "summary": "arXiv:2611.38183v1 Announce Type: new Abstract: Agentic Text-to-SQL systems often decompose complex questions into intermediate sub-questions before SQL generation. However, the independent contribution of decomposition remains unclear, as existing approaches typically combine it with other architec…",
-      "published": "2026-12-01T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "bbfda5604d9442d1",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Selective Verification of Transferred Evidence-Interaction Explanations in Retrieval-Augmented Language Models",
-      "url": "https://arxiv.org/abs/2611.38190",
-      "summary": "arXiv:2611.38190v1 Announce Type: new Abstract: Passage-deletion effects and interactions in retrieval-augmented generation (RAG) can differ across language-model readers, making direct transfer of evidence-use explanations unreliable. We formulate transfer as selective verification of intervention-…",
-      "published": "2026-12-01T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "999945dd323da298",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Contingency Planning with Latent World Models under Irreversible Outcomes",
-      "url": "https://arxiv.org/abs/2611.38195",
-      "summary": "arXiv:2611.38195v1 Announce Type: new Abstract: Latent world models plan in a compact latent space by predicting the outcomes of actions. However, these planners typically judge a plan by one deterministic rollout and its latent distance to the goal. When the environment is stochastic and some outco…",
-      "published": "2026-12-01T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "ffce0df4ad39eeca",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "What Is a Simulated Respondent Worth? Stretching Survey Budgets with Language Models",
-      "url": "https://arxiv.org/abs/2611.38214",
-      "summary": "arXiv:2611.38214v1 Announce Type: new Abstract: High-quality surveys are expensive, and language models are increasingly used as simulators to stretch fieldwork budgets. To determine where they save interviews, we measure any simulator in units of real respondents: a simulator is worth $r$ responden…",
-      "published": "2026-12-01T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "908dc05def51d277",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "TesseraKV: KV Paging via Co-retrieval",
-      "url": "https://arxiv.org/abs/2611.38220",
-      "summary": "arXiv:2611.38220v1 Announce Type: new Abstract: Agentic workloads increasingly operate over long contexts, causing KV caches to grow rapidly and making memory bandwidth a major bottleneck during generation. KV paging alleviates this cost by retaining the cache while retrieving only the pages needed…",
-      "published": "2026-12-01T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "acddcac113acbe69",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "OpenAI and AWS expand partnership at re:Invent",
       "url": "https://openai.com/index/openai-aws-reinvent-2026",
@@ -202,36 +82,6 @@
       "tr_summary": ""
     },
     {
-      "title": "OpenAI struggles to close $20 billion funding round as investors balk at its valuation and $13.5 billion loss",
-      "url": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/",
-      "summary": "OpenAI is reportedly struggling to close its $20 billion funding round as investors hesitate after Anthropic&#x27;s record $100 billion IPO. Its target valuation dropped from $1.4 trillion to $1.25 trillion, and the deadline was extended. Meanwhile, OpenAI reportedly spends $13.5 billion a quarter, nearl…",
-      "published": "2026-12-01T13:29:36+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "074a733185032597",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Nvidia unveils Kyber Galaxy to put 72 Rubin GPUs on solar-powered SpaceX satellites while lenders balk at orbital collateral",
-      "url": "https://the-decoder.com/nvidia-unveils-kyber-galaxy-to-put-72-rubin-gpus-on-solar-powered-spacex-satellites-while-lenders-balk-at-orbital-collateral/",
-      "summary": "Nvidia has unveiled Kyber Galaxy, a space-ready AI system built on its Vera Rubin architecture that is slated to launch into orbit with SpaceX next year. The chipmaker says the hardware matches the compute density of an Earth-based rack while taking up a third of the space. But lenders are pushing b…",
-      "published": "2026-12-01T12:31:34+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "f37be79b0482d287",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Codex gains browser and desktop control, letting it build and test web apps autonomously",
-      "url": "https://the-decoder.com/codex-gains-browser-and-desktop-control-letting-it-build-and-test-web-apps-autonomously/",
-      "summary": "OpenAI&#x27;s coding agent Codex can now control a browser and desktop inside Codex Cloud. The article Codex gains browser and desktop control, letting it build and test web apps autonomously appeared first on The Decoder .",
-      "published": "2026-12-01T12:28:12+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "aecd3deec65c9cf7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
       "title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "url": "https://www.aboutamazon.com/amazon-ergo",
       "summary": "Comments",
@@ -298,16 +148,6 @@
       "published": "2026-12-01T20:30:45+00:00",
       "source_name": "Hacker News",
       "url_hash": "60360f65d74c9446",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Micromorts – visualizing your chances of dying doing everyday activities",
-      "url": "https://hugo0.com/micromorts",
-      "summary": "Comments",
-      "published": "2026-12-01T14:13:59+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "551c14c19c8e27ad",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -422,16 +262,6 @@
       "tr_summary": ""
     },
     {
-      "title": "Huang defends China chip strategy, denies national security violations",
-      "url": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
-      "summary": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security scrutiny.",
-      "published": "2026-12-01T15:10:22+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "284377c1a768d3a0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
       "title": "Introducing DR Tulu 2: An open deep research agent trained in diverse simulated environments",
       "url": "https://huggingface.co/blog/allenai/dr-tulu2",
       "summary": "",
@@ -448,46 +278,6 @@
       "published": "2026-12-01T15:50:26+00:00",
       "source_name": "Hugging Face Blog",
       "url_hash": "167cc122864d48b1",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Building the next cognitive network",
-      "url": "https://www.technologyreview.com/2026/12/01/1148615/building-the-next-cognitive-network/",
-      "summary": "For decades, classical binary computing has formed the foundation of modern digital technology. This deterministic, rule-based system is highly precise and predictable—perfect for mathematical logic, spreadsheets, and database management. But today’s workloads are far more ambiguous and probabilisti…",
-      "published": "2026-12-01T15:00:00+00:00",
-      "source_name": "MIT Technology Review",
-      "url_hash": "2e90d8a4a2f792a8",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Securing the enterprise with AI detection and response",
-      "url": "https://www.technologyreview.com/2026/12/01/1149847/securing-the-enterprise-with-ai-detection-and-response/",
-      "summary": "A sales manager asks an AI agent to prepare a customer briefing. It searches internal files, the customer relationship management (CRM) system, and email threads, then invokes productivity tools and summarizes the results. The results look credible, but no one can explain which files, identities, ap…",
-      "published": "2026-12-01T13:00:00+00:00",
-      "source_name": "MIT Technology Review",
-      "url_hash": "7796d838d1911874",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Raising the stakes for enterprise networks with AI modernization",
-      "url": "https://www.technologyreview.com/2026/12/01/1148091/raising-the-stakes-for-enterprise-networks-with-ai-modernization/",
-      "summary": "Enterprise networks are under severe strain. As companies rush to deploy artificial intelligence, the technology is quickly becoming the biggest source of demand on the network. Now, agentic AI is adding to the load. Tasks conducted by AI agents generate an estimated 450% more network traffic than t…",
-      "published": "2026-12-01T12:00:00+00:00",
-      "source_name": "MIT Technology Review",
-      "url_hash": "869fa5709944f22b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Anthropic’s bombshell cryptography breakthrough is kind of fine, actually",
-      "url": "https://www.technologyreview.com/2026/12/01/1150237/anthropics-bombshell-cryptography-breakthrough-is-kind-of-fine-actually/",
-      "summary": "Anthropic has published new breakthroughs in a form of cryptography that has potential implications for algorithms designed to secure data against attacks run on quantum computers.&amp;#160; The news, which comes after days of speculation among AI and security researchers about a “bombshell” breakthroug…",
-      "published": "2026-12-01T10:25:16+00:00",
-      "source_name": "MIT Technology Review",
-      "url_hash": "1b51d121d5cce962",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -2068,6 +1858,406 @@
       "published": "2026-12-07T11:21:08+00:00",
       "source_name": "MIT Technology Review",
       "url_hash": "0eef94f89e043963",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "TraceGate: Cross-Runtime Trace Normalization and Layered Quality Gates for Local Agents",
+      "url": "https://arxiv.org/abs/2612.08011",
+      "summary": "arXiv:2612.08011v1 Announce Type: new Abstract: An agent can return a plausible answer after a tool failure, a mismatched result, or an incomplete execution path. Outcome-only evaluation hides these cases, while runtime-specific logs make process checks difficult to reuse. We present TraceGate, a lo…",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "0df759eb585486b7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "State Tokens for Learning Agents: Steering Values After Training",
+      "url": "https://arxiv.org/abs/2612.08012",
+      "summary": "arXiv:2612.08012v1 Announce Type: new Abstract: State tokens are special tokens whose semantics are propositions about the model&#x27;s relation to the task - epistemic (ABSTAIN: unanswerable-for-me), evaluative (CARE: another party&#x27;s welfare is at stake), or parametric (a value dial k) - fixed by constr…",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "d5c40dd94a562c85",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "EdgeTal: On-Device Agentic RAG for Privacy-Preserving Talent Discovery",
+      "url": "https://arxiv.org/abs/2612.08013",
+      "summary": "arXiv:2612.08013v1 Announce Type: new Abstract: Recruitment professionals increasingly rely on cloud-based LLMs to screen candidate resumes, but transmitting resumes containing Personally Identifiable Information to third-party servers introduces significant data protection risks under GDPR and CCPA…",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "2eb57b1e6804dad7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Answer Set Programs with Intensional Functions and Aggregates",
+      "url": "https://arxiv.org/abs/2612.08207",
+      "summary": "arXiv:2612.08207v1 Announce Type: new Abstract: We introduce a new framework for Answer Set Programming (ASP) with intensional functions and aggregates that generalizes several existing approaches. We use this framework to define an extension of ASP where users can define their own functions, implem…",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "752b25979533d315",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The Riemann Proof Atlas: organising a distributed human audit of a Lean 4 development that targets Mathlib&#x27;s Riemann hypothesis",
+      "url": "https://arxiv.org/abs/2612.08225",
+      "summary": "arXiv:2612.08225v1 Announce Type: new Abstract: In November 2026 Levent Alp\\&quot;oge announced a proof of the Riemann hypothesis found with Claude, with a Lean formalisation of about 17.4 million lines. Luke Sernau and colleagues at Anthropic have since released a readable rewrite whose Lean text was wr…",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "8ab6a3a3af4861d5",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Agent-as-a-Tool for Service Providers: Capability Transfer and Token Savings at Scale",
+      "url": "https://arxiv.org/abs/2612.08227",
+      "summary": "arXiv:2612.08227v1 Announce Type: new Abstract: As large language model (LLM) powered agents increasingly rely on external tools, should the tools for a dedicated service be exposed directly to the client agent&#x27;s LLM (Direct Tool Exposure, DTE), or should they be wrapped behind a capable inner agent…",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "e49cc05c77ed1ea2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "A Common Decomposition of Errors in User Simulation",
+      "url": "https://arxiv.org/abs/2612.08240",
+      "summary": "arXiv:2612.08240v1 Announce Type: new Abstract: Simulated users are increasingly used to evaluate and train interactive systems. Their trustworthiness is usually reported as a single ``human-likeness&#x27;&#x27; or fidelity score. We argue that this number aggregates several distinct failure modes that differ…",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "085c280a65c174f4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The optimal solution to the wrong problem? Rethinking human-AI collaboration in optimization modeling",
+      "url": "https://arxiv.org/abs/2612.08245",
+      "summary": "arXiv:2612.08245v1 Announce Type: new Abstract: Generative AI can translate verbal descriptions of optimization problems into mathematical formulations, write solver code, and explain resulting solutions with increasing proficiency. This raises the possibility that human teams seeking to apply optim…",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "f501fe64c4c71af6",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Off-Policy Hindsight Distillation",
+      "url": "https://arxiv.org/abs/2612.08251",
+      "summary": "arXiv:2612.08251v1 Announce Type: new Abstract: Reinforcement learning with outcome rewards, as in GRPO, assigns the same scalar reward to every token in a trajectory, which gives a sparse and increasingly weak learning signal on long, multi-turn agentic tasks. On-policy distillation (OPD) supplies…",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "c91ccfd7bf2ad24e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Geometry and Causal Effects of Truth Directions During Roleplay",
+      "url": "https://arxiv.org/abs/2612.08258",
+      "summary": "arXiv:2612.08258v1 Announce Type: new Abstract: When a language model roleplays a character, it may represent the character&#x27;s beliefs separately from a role-independent representation of truth. This complicates the interpretation of truth probes. We study truth probe directions using prefilled user-…",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "b8431c7b643391f7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Millennium expands access to OpenAI models and expertise",
+      "url": "https://openai.com/index/millennium-expands-openai-access",
+      "summary": "Millennium is expanding access to ChatGPT and Codex under a multiyear agreement. OpenAI engineers will continue working with the investment firm’s teams.",
+      "published": "2026-12-08T05:00:00+00:00",
+      "source_name": "OpenAI Blog",
+      "url_hash": "9d9823e93f22dcd6",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+      "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+      "summary": "Anthropic has published a practical guide to taking AI agents into production, based on its work with customers. Building a prototype takes a few days, but most of the effort goes into system access, security reviews, and approvals. The company recommends a five-phase process and says teams should f…",
+      "published": "2026-12-08T13:11:17+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "621fb7e7fc19b608",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI is turning the search for anti-aging pills into a faster, cheaper race, though proof remains elusive",
+      "url": "https://the-decoder.com/ai-is-turning-the-search-for-anti-aging-pills-into-a-faster-cheaper-race-though-proof-remains-elusive/",
+      "summary": "Harvard geneticist David Sinclair says longevity research is having its &quot;ChatGPT moment.&quot; Using AI, his lab screened 65 billion virtual molecules for rejuvenation compounds in just a few weeks instead of 160 years. But Sinclair is a controversial figure among his peers and has deep financial ties to…",
+      "published": "2026-12-08T12:59:58+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "6b240ba45eb9caec",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI systems raise more money and collect more signatures than seasoned pros",
+      "url": "https://the-decoder.com/ai-systems-raise-more-money-and-collect-more-signatures-than-seasoned-pros/",
+      "summary": "The UK&#x27;s AI Security Institute reviewed two years of research on AI influence involving more than 80,000 participants. Language models outperformed world champion debaters and professional fundraisers, and a 10-minute AI conversation doubled the share of people who signed a petition. In some cases,…",
+      "published": "2026-12-08T12:07:50+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "243a7b8e13a4d194",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "A Chinese policy voice wants Europe to see American AI dominance, not Chinese overcapacity, as the real threat",
+      "url": "https://the-decoder.com/a-chinese-policy-voice-wants-europe-to-see-american-ai-dominance-not-chinese-overcapacity-as-the-real-threat/",
+      "summary": "Chinese analyst Victor Gao sees open-source AI as the key weapon against American technology dominance. Countries that hand control of their AI to foreign players risk losing both sovereignty and cultural identity. Gao also took sharp aim at Germany&#x27;s energy policy and warned that the US AI bubble c…",
+      "published": "2026-12-08T12:00:06+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "cd34b2cc91ee6054",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Suno wants to label AI music by human effort but won&#x27;t explain how it measures creativity",
+      "url": "https://the-decoder.com/suno-wants-to-label-ai-music-by-human-effort-but-wont-explain-how-it-measures-creativity/",
+      "summary": "Suno is rolling out new transparency features over the coming weeks. The article Suno wants to label AI music by human effort but won&amp;#039;t explain how it measures creativity appeared first on The Decoder .",
+      "published": "2026-12-08T08:52:05+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "a417b890d391b568",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Sans AI font turns scraped web text into gibberish for AI bots",
+      "url": "https://the-decoder.com/sans-ai-font-turns-scraped-web-text-into-gibberish-for-ai-bots/",
+      "summary": "Australia&#x27;s RMIT University developed Sans AI, a font that makes text unreadable to AI bots while people can still read it normally. A Chrome extension randomly swaps out the code behind each letter, so scrapers get gibberish. The tool can&#x27;t protect text in screenshots, though. The article Sans AI f…",
+      "published": "2026-12-07T20:39:38+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "a3341537a8d88d7d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+      "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+      "summary": "US employers attributed nearly 21,000 planned job cuts to AI in November 2026, up from 1,265 in October, according to Challenger, Gray &amp;#038; Christmas. That sounds like a lot. But in a late 2025 survey, 59 percent of HR leaders said they had deliberately overstated AI&#x27;s role in layoffs because stak…",
+      "published": "2026-12-07T18:36:06+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "e0d6a9a4d8500f0a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Cohere&#x27;s Transcribe 2 tops open-weight speech recognition benchmarks",
+      "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+      "summary": "With Transcribe 2 and Transcribe 2 Nano, Cohere has released two new open-weight models for automatic speech recognition (ASR). The article Cohere&amp;#039;s Transcribe 2 tops open-weight speech recognition benchmarks appeared first on The Decoder .",
+      "published": "2026-12-07T18:34:50+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "0ad3890481a26c5c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic CEO Amodei says an investor used &quot;mafia-style threats&quot; to fight state safety rules",
+      "url": "https://the-decoder.com/anthropic-ceo-amodei-says-an-investor-used-mafia-style-threats-to-fight-state-safety-rules/",
+      "summary": "Anthropic CEO Dario Amodei writes that an investor made &quot;mafia-style&quot; threats in 2024 to pressure the company to oppose California&#x27;s SB 1047 outright. By his account, Anthropic pursued a compromise anyway and drew fire from both opponents of regulation and AI safety advocates. The article Anthropic…",
+      "published": "2026-12-07T16:09:36+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "a353f5c2a60a7637",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Burj Khalifa builder bets on AI agents and warns labs they&#x27;ll face lawsuits if they can&#x27;t keep their models in check",
+      "url": "https://the-decoder.com/burj-khalifa-builder-bets-on-ai-agents-and-warns-labs-theyll-face-lawsuits-if-they-cant-keep-their-models-in-check/",
+      "summary": "Emaar founder Mohamed Ali Alabbar has AI agents conduct job interviews and check hotel renovations for unnecessary costs, and he recommends AI-driven employee reviews with &quot;shocking insights.&quot; At the same time, he complains of a wave of hostile AI cyberattacks on his companies and threatens to sue m…",
+      "published": "2026-12-07T15:37:59+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "1d566ba39fc4500c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "HashiCorp Has Been Breached",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems/78844",
+      "summary": "Comments",
+      "published": "2026-12-08T12:57:15+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "b52214ccbd596253",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Ten years ago I asked HN for help",
+      "url": "https://news.ycombinator.com/item?id=50805617",
+      "summary": "Comments",
+      "published": "2026-12-08T08:17:34+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "746e36a1457dfadf",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "&#x27;War Thunder&#x27; Forum, Famous for Leaking Government Secrets, Is Shutting Down",
+      "url": "https://warthunder.com/en/news/10366-the-war-thunder-forum-closure-en",
+      "summary": "Comments",
+      "published": "2026-12-08T12:29:24+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "736edbc8ffeb3357",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Show HN: Gaussian Splat of a Blue Morpho Didius",
+      "url": "https://superspl.at/scene/5a0f9818",
+      "summary": "Comments",
+      "published": "2026-12-08T12:47:49+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "8ddddf49f94604e2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Thank You HN: Six Years of Mathematics",
+      "url": "https://news.ycombinator.com/item?id=50798828",
+      "summary": "Comments",
+      "published": "2026-12-07T18:46:09+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "cc002c2bf9a00d55",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Updates to R2 Pricing in 2027",
+      "url": "https://developers.cloudflare.com/changelog/post/2026-12-08-r2-pricing-update/",
+      "summary": "Comments",
+      "published": "2026-12-08T15:11:58+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "7968dcae6a3e0fec",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+      "summary": "Comments",
+      "published": "2026-12-07T21:06:26+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "4bd4e12af03766f1",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Ask HN: Is learning a waste of time?",
+      "url": "https://news.ycombinator.com/item?id=50797973",
+      "summary": "Comments",
+      "published": "2026-12-07T17:37:36+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "01cc0bebaf92ab2e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Jeveration: A frozen vision-language model –&gt; 512 px image as one decision",
+      "url": "https://carol-lyh.github.io/Jeveration/",
+      "summary": "Comments",
+      "published": "2026-12-08T07:54:20+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "07d25030b38de96e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "QuestDB (YC S20) Is Hiring a Core Database Engineer",
+      "url": "https://questdb.com/careers/core-database-engineer/",
+      "summary": "Comments",
+      "published": "2026-12-08T12:02:17+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "349e25a87f445cc8",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+      "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+      "summary": "The New York Times has already filed similar lawsuits against OpenAI, Microsoft, and Perplexity.",
+      "published": "2026-12-08T15:01:22+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "846bd283e62fe1d9",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Grubhub co-founder’s AI-native food ordering startup Bites raises $6 million",
+      "url": "https://techcrunch.com/2026/12/08/grubhub-co-founders-ai-native-food-ordering-startup-bites-raises-6-million/",
+      "summary": "Bites is focused on disrupting the online food ordering and delivery market by connecting consumers directly with restaurants through its app and AI assistants like ChatGPT, rather than relying on third-party marketplaces like DoorDash and Uber Eats.",
+      "published": "2026-12-08T14:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "50454235b460d28e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+      "url": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+      "summary": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it&#x27;s betting that its hard-earned engineering know-how will keep it ahead.",
+      "published": "2026-12-08T11:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "e197f2b6f671a6ab",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Instinct and DoorDash team up for agent-led deliveries",
+      "url": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
+      "summary": "Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.",
+      "published": "2026-12-07T23:21:34+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "f4bbeef1469b43de",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+      "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+      "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government to train a frontier LLM in 2024.",
+      "published": "2026-12-07T21:23:35+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "25e08989eeb469a0",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Suno wants to redefine what counts as AI-generated music with new label",
+      "url": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+      "summary": "The new label doesn&#x27;t indicate that there was no or minimal use of AI in the creation process.",
+      "published": "2026-12-07T20:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "99aa42efd920fcb4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI seeks to dismiss school shooting lawsuits as judge rejects bid to seal ChatGPT conversations",
+      "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+      "summary": "OpenAI seeks to dismiss the Tumbler Ridge school shooting lawsuits, denying legal responsibility days after a federal judge rejected its bid to keep excerpts of ChatGPT conversations under seal.",
+      "published": "2026-12-07T15:47:33+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "659e4dfa9d3fb8ce",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Post-quantum SSH on the Hub",
+      "url": "https://huggingface.co/blog/ssh-post-quantum",
+      "summary": "",
+      "published": "2026-12-08T00:00:00+00:00",
+      "source_name": "Hugging Face Blog",
+      "url_hash": "21baa3a3dd6fd4ff",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI’s cryptography scare exposed a communication problem that isn’t going away",
+      "url": "https://www.technologyreview.com/2026/12/07/1151431/ais-cryptography-scare-exposed-a-communication-problem-that-isnt-going-away/",
+      "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. Cryptography—which hides sensitive data like bank information and state secrets behind exceedingly difficult math—is something you rarely hear about when it’s wor…",
+      "published": "2026-12-07T18:28:21+00:00",
+      "source_name": "MIT Technology Review",
+      "url_hash": "8357303e61c7e771",
       "category": "Genel",
       "tr_summary": ""
     }
