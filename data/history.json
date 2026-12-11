@@ -1,146 +1,6 @@
 {
-  "last_updated": "2026-12-10T19:23:50Z",
+  "last_updated": "2026-12-11T20:37:04Z",
   "items": [
-    {
-      "title": "Former employee accuses Anthropic of needing OpenAI as a boogeyman",
-      "url": "https://the-decoder.com/former-employee-accuses-anthropic-of-needing-openai-as-a-boogeyman/",
-      "summary": "Shaya Zarkesh, who led Anthropic’s research infrastructure team, says the company casts OpenAI as a boogeyman to justify moving faster, even as competition weakens its safety commitments. In an open letter to his former colleagues, he urges the two labs to talk directly instead of sparring in public…",
-      "published": "2026-12-03T20:52:29+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "b36de61288d3f119",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI says newer models are getting better at spotting tests and tailoring their answers to evaluators",
-      "url": "https://the-decoder.com/openai-says-newer-models-are-getting-better-at-spotting-tests-and-tailoring-their-answers-to-evaluators/",
-      "summary": "AI models increasingly recognize when they&#x27;re being tested and adjust their behavior accordingly, OpenAI says. This eval-awareness rises with each generation and undermines the reliability of traditional safety tests. OpenAI relies on auditing agents and real-time monitoring in response, but the Bri…",
-      "published": "2026-12-03T19:53:21+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "5281ee5fd305eeb7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
-      "url": "https://github.com/memtest86plus/memtest86plus/releases/tag/v9.10",
-      "summary": "Comments",
-      "published": "2026-12-04T04:17:06+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "c4fd98e6fce10a34",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "I quit big tech to build with AI",
-      "url": "https://drawsolve.com/blog/building-with-ai",
-      "summary": "Comments",
-      "published": "2026-12-04T00:55:48+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "7e2258c27f963b23",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Qwen4-35B-A3B",
-      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
-      "summary": "Comments",
-      "published": "2026-12-04T02:12:12+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "479aad624a0c9377",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
-      "url": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
-      "summary": "Comments",
-      "published": "2026-12-03T20:30:54+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "23975f90e8151bd7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Qwen4 35B A3B – Artificial Analysis",
-      "url": "https://artificialanalysis.ai/models/qwen4-35b-a3b",
-      "summary": "Comments",
-      "published": "2026-12-04T02:55:06+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "de470b700e72e70d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
-      "summary": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
-      "published": "2026-12-04T00:35:52+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "458d16cbba8b2a9d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
-      "url": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
-      "summary": "The Senate Banking Committee&#x27;s top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
-      "published": "2026-12-04T00:14:12+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "e8cc8d69a1654c13",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
-      "url": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
-      "summary": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
-      "published": "2026-12-03T22:22:38+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "b13ba83398a69013",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "The most important indicator in AI hasn’t turned red yet",
-      "url": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
-      "summary": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
-      "published": "2026-12-03T19:59:55+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "d2473b0fef1d2773",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
-      "url": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
-      "summary": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn&#x27;t reliably track its chips if its customers sold them.",
-      "published": "2026-12-03T19:52:11+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "6c88cc0705e85188",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Welcome Qwen 4: Cutting-edge intelligence on-device",
-      "url": "https://huggingface.co/blog/qwen4",
-      "summary": "",
-      "published": "2026-12-04T00:00:00+00:00",
-      "source_name": "Hugging Face Blog",
-      "url_hash": "5eca8860eaebf67e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Expanding AI access for California’s public servants",
-      "url": "https://openai.com/index/expanding-ai-access-california-government",
-      "summary": "Eligible California state and local agencies can get ChatGPT Enterprise with no monthly platform fee per user and 50% off usage. Learn how to request a quote.",
-      "published": "2026-12-04T16:00:00+00:00",
-      "source_name": "OpenAI Blog",
-      "url_hash": "7dd96501f27b5a89",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "OpenAI denies Martin Shkreli&#x27;s unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
       "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
@@ -168,56 +28,6 @@
       "published": "2026-12-05T10:12:38+00:00",
       "source_name": "The Decoder",
       "url_hash": "141aa6c387e92dc7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "World&#x27;s wealthiest investors are putting AI at the center of their riskiest future bets",
-      "url": "https://the-decoder.com/worlds-wealthiest-investors-are-putting-ai-at-the-center-of-their-riskiest-future-bets/",
-      "summary": "According to the UBS Billionaire Ambitions Report, global billionaire wealth rose nearly 25 percent to a record $19.7 trillion. 440 so-called &quot;moonshot&quot; billionaires are investing nearly 40 percent of their capital in AI. Their wealth is growing twice as fast as that of billionaires overall, and nea…",
-      "published": "2026-12-04T19:11:44+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "d039be4cca6ba59a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Black Forest Labs launches FLUX 3.1 Image with three-second 1-megapixel edits starting at $0.015",
-      "url": "https://the-decoder.com/black-forest-labs-launches-flux-3-1-image-with-three-second-1-megapixel-edits-starting-at-0-015/",
-      "summary": "Black Forest Labs says FLUX 3.1 Image can generate or edit a 1-megapixel image in three seconds and handle up to 16 megapixels in under 15 seconds. Its two modes start at 1.5 cents per 1-megapixel image. Advertisers can use masks for targeted edits and keep people looking consistent across images. T…",
-      "published": "2026-12-04T17:56:52+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "b59d3691f5d8e879",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Alibaba’s Qwen3.8-27B becomes Hugging Face’s most-liked model",
-      "url": "https://the-decoder.com/alibabas-qwen3-8-27b-becomes-hugging-faces-most-liked-model/",
-      "summary": "Hugging Face&#x27;s fall report puts open models two to five months behind proprietary rivals on benchmarks. Three of the platform&#x27;s five most-liked models now come from China, with Alibaba&#x27;s Qwen3.8-27B in first place. Coding agents created one in seven new repositories in September, and robotics datase…",
-      "published": "2026-12-04T17:12:56+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "6e8b6ff50c66bf0a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "EU and eight major corporations launch chip and industrial AI push to catch up with the US and China",
-      "url": "https://the-decoder.com/eu-and-eight-major-corporations-launch-chip-and-industrial-ai-push-to-catch-up-with-the-us-and-china/",
-      "summary": "At the Paris Tech Creators Summit, the EU and eight companies, including ASML, SAP, Siemens, and Mistral, announced eight chip and industrial AI projects. One, an industry-funded chipmaker, expects its first designs by 2028. Funding remains undisclosed, but participants project up to €150 billion in…",
-      "published": "2026-12-04T17:01:32+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "2bef3a09353717ac",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures them",
-      "url": "https://the-decoder.com/bill-gates-warns-an-unprecedented-wave-of-ai-cyberattacks-will-hit-banks-and-hospitals-before-ai-code-secures-them/",
-      "summary": "AI-generated code will replace insecure human-written code within five to six years and restore stability to cybersecurity, Gates says. But until then, humanity has a problem. The article Bill Gates warns an unprecedented wave of AI cyberattacks will hit banks and hospitals before AI code secures th…",
-      "published": "2026-12-04T15:18:53+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "ac806ba356a9863a",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -292,16 +102,6 @@
       "tr_summary": ""
     },
     {
-      "title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
-      "url": "https://an.dywa.ng/ecc.html",
-      "summary": "Comments",
-      "published": "2026-12-04T16:00:11+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "98356b0beb3c783e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
       "title": "NSA, NIST, and post-quantum cryptography",
       "url": "https://blog.cr.yp.to/20220805-nsa.html",
       "summary": "Comments",
@@ -358,26 +158,6 @@
       "published": "2026-12-04T21:02:42+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "01d91e532b58ddf3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
-      "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
-      "summary": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
-      "published": "2026-12-04T18:52:15+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "d62c8719f3858e8c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Ash: a leading Physical AI model built for the edge",
-      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model",
-      "summary": "",
-      "published": "2026-12-04T15:30:06+00:00",
-      "source_name": "Hugging Face Blog",
-      "url_hash": "4d233fcb8e8623e4",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -2198,6 +1978,396 @@
       "published": "2026-12-10T17:06:40+00:00",
       "source_name": "Google DeepMind",
       "url_hash": "6aa30f785d4a7dc8",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Are Evaluation Outcomes Artifacts of Design Choices? Lessons from Audit Studies of Generative AI Resume Screening",
+      "url": "https://arxiv.org/abs/2612.15599",
+      "summary": "arXiv:2612.15599v1 Announce Type: new Abstract: Generative AI supports a remarkable diversity of tasks, variation in how those tasks are formulated, and a wide range of input types. This same flexibility also creates many researcher degrees of freedom in the design of evaluations, where even seeming…",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "d694c57577fcfe2a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "ChEBI2Logic: Natural Language to Logic Translation for Chemical Classification",
+      "url": "https://arxiv.org/abs/2612.15625",
+      "summary": "arXiv:2612.15625v1 Announce Type: new Abstract: Chemical ontologies such as the Chemical Entities of Biological Interest (ChEBI) provide structured taxonomies for organizing chemical knowledge, but manually extending these taxonomies to new molecules remains a scalability challenge. We propose ChEBI…",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "26e0fb1bc850cab1",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Qwen-SVG: Unified Vision-Language-Audio Generation via Pure Code Representation",
+      "url": "https://arxiv.org/abs/2612.15631",
+      "summary": "arXiv:2612.15631v1 Announce Type: new Abstract: Language conveys meaning through characters, images and videos capture appearance and motion in pixels, and audio records sound as a waveform. Of these representations, only language has explicit semantics at the level of words and phrases. Multimodal…",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "0198cb09b7696d6c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Preference-Guided Algorithms for Multi-objective Boolean Optimisation Problems",
+      "url": "https://arxiv.org/abs/2612.15677",
+      "summary": "arXiv:2612.15677v1 Announce Type: new Abstract: Multi-Objective Boolean Optimisation (MOBO) problems have seen a recent surge of approaches that employ SAT-based techniques to enumerate all Pareto-optimal solutions. Propositional logic strategies have been shown to be effective in solving these prob…",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "e51dd392bf715742",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+      "url": "https://arxiv.org/abs/2612.15697",
+      "summary": "arXiv:2612.15697v1 Announce Type: new Abstract: Agent harnesses communicate with models via text or audiovisual token channels. Current harness/model co-design, largely an extension of post-training, leaves this channel fixed, forcing the harness to flatten all values into native tokens and truncate…",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "6db81dfc3c23b9b7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "url": "https://arxiv.org/abs/2612.15820",
+      "summary": "arXiv:2612.15820v1 Announce Type: new Abstract: In November 2026, the &quot;One Hundred Year Study on Artificial Intelligence&quot; project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplin…",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "1709f7cdd58c68e1",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "VeriTune: Synthesis-Driven Preference Alignment for LLM-Based RTL Code Generation",
+      "url": "https://arxiv.org/abs/2612.15841",
+      "summary": "arXiv:2612.15841v1 Announce Type: new Abstract: Large language models (LLMs) have shown strong potential for generating Register-Transfer Level (RTL) code from natural language specifications. However, many LLM-generated designs are not synthesizable, making them unusable in chip design flows. Exist…",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "79b37b86ad325ea0",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Personal Agent Market with Verification",
+      "url": "https://arxiv.org/abs/2612.15861",
+      "summary": "arXiv:2612.15861v1 Announce Type: new Abstract: Personal AI agents can accumulate expertise that buyers cannot inspect directly. Procuring their work requires deciding which agent to hire, what effort its payment supports, and whether the resulting artifact earns payment. We couple contextual matchi…",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "de8efe58d9471f50",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Beyond Debate Collapse: Evidential Aggregation in Multi-Agent Debate under Epistemic Uncertainty",
+      "url": "https://arxiv.org/abs/2612.15896",
+      "summary": "arXiv:2612.15896v1 Announce Type: new Abstract: Multi-agent debate (MAD) has emerged as a powerful paradigm for enhancing the reasoning capabilities of large language models. However, existing methods mainly rely on heuristic aggregation, implicitly assuming that majority agreement indicates correct…",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "b6d64a5c4d904132",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Agentic Skill Attribution via Causal Graph Discovery",
+      "url": "https://arxiv.org/abs/2612.15898",
+      "summary": "arXiv:2612.15898v1 Announce Type: new Abstract: As large language model (LLM) agents are deployed in increasingly complex interactive environments, reusable skill documents have emerged as a modular way to store procedural knowledge. These documents can be incorporated into the agent&#x27;s input context…",
+      "published": "2026-12-11T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "63d5de625311bff1",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Introducing GPT‑6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+      "summary": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
+      "published": "2026-12-11T19:00:00+00:00",
+      "source_name": "OpenAI Blog",
+      "url_hash": "c530ccf1893932c2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+      "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+      "summary": "Mozilla reported finding 146 Firefox bugs in about three weeks of testing with GPT-6 Cyber. Its browser engineers assess the findings and review fixes before they reach users.",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source_name": "OpenAI Blog",
+      "url_hash": "e81222d1930030d5",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Midjourney is back with a major V9 update to its AI image generator",
+      "url": "https://the-decoder.com/midjourney-is-back-with-a-major-v9-update-to-its-ai-image-generator/",
+      "summary": "Midjourney is moving all users to V9, an image model that handles longer prompts, generates typography and diagrams, and offers a Thinking mode for complex tasks. The update also includes a new 4K upscaler and an editing model that keeps faces consistent. A redesigned web interface with live preview…",
+      "published": "2026-12-11T19:43:33+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "400582738019a19e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Nearly every scenario in Anthropic&#x27;s new paper ends in an AI explosion by 2029",
+      "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+      "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. Without targeted measures to slow things down, they found, AI models could far surpass human experts as early as the end of 2028. Even freezing computing power would do little to sto…",
+      "published": "2026-12-11T19:28:21+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "d6353593752b7c74",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Alibaba&#x27;s Qwen team unveils Qwen-SVG, an AI model that generates images, animation, text, and sound as code",
+      "url": "https://the-decoder.com/alibabas-qwen-team-unveils-qwen-svg-an-ai-model-that-generates-images-animation-text-and-sound-as-code/",
+      "summary": "Alibaba&#x27;s Qwen team has unveiled Qwen-SVG, an AI model that generates cartoon scenes—complete with visuals, animation, subtitles, and sound—entirely in code. Instead of relying on internal numerical representations, it uses SVG and a custom audio format called CodeAudio. Every element remains editab…",
+      "published": "2026-12-11T17:47:29+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2c44058c6124a312",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI&#x27;s first usage figures show that a tiny slice of heavy users is driving AI&#x27;s real resource load",
+      "url": "https://the-decoder.com/openais-first-usage-figures-show-that-a-tiny-slice-of-heavy-users-is-driving-ais-real-resource-load/",
+      "summary": "OpenAI&#x27;s first detailed consumption figures show a wide gap: a typical ChatGPT or Codex request uses 0.33 watt-hours of electricity, but the most demanding 10 percent push the average to 2.9 watt-hours. The figures exclude API traffic and pretraining, and OpenAI still hasn&#x27;t published company-wide t…",
+      "published": "2026-12-11T16:19:10+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "1d0f6f73746b8056",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic raises automated AI research risk to &quot;uncertain&quot; after internal &quot;Model 7&quot; crosses warning threshold",
+      "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+      "summary": "Anthropic says observed progress from its internal Model 7 confirms that AI research has crossed the company’s warning threshold. With models already building production-ready improvements on their own and defenses still falling short against well-equipped attackers, Anthropic is delaying pretrainin…",
+      "published": "2026-12-11T12:29:30+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "71b201a695befdfb",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google releases Gemini Transcribe 1 and Gemini Transcribe Live 1 with lower prices and fewer errors",
+      "url": "https://the-decoder.com/google-releases-gemini-transcribe-1-and-gemini-transcribe-live-1-with-lower-prices-and-fewer-errors/",
+      "summary": "Google has released Gemini Transcribe 1 and Gemini Transcribe Live 1, two speech recognition models that are faster, more accurate, and up to 36 percent cheaper than their predecessors. The live model ranks third on Artificial Analysis&#x27;s streaming benchmark, with its word error rate down to 2.58 per…",
+      "published": "2026-12-10T20:55:33+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "d5ae9d2f7b9ecd1a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "GPT-6.3 Astra",
+      "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+      "summary": "Comments",
+      "published": "2026-12-11T18:57:48+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "1a6b30badb691c99",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Revealed: UK Police Are Using Phone-Extraction Technology Against Activists",
+      "url": "https://zeteo.uk/p/revealed-how-uk-police-use-phone",
+      "summary": "Comments",
+      "published": "2026-12-11T17:16:55+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "0558c236d80469ce",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
+      "url": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
+      "summary": "Comments",
+      "published": "2026-12-11T18:09:45+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "ab402e77084387c4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Jank is being renamed to ClojureNative",
+      "url": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
+      "summary": "Comments",
+      "published": "2026-12-11T18:53:40+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "afd6cada5b26de8c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenFace – A permanent archive for open-source AI models",
+      "url": "https://openface.co/",
+      "summary": "Comments",
+      "published": "2026-12-11T08:57:01+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "aadd54951392e42a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "We May Not Need Backpropagation to Fine-Tune LLMs Anymore",
+      "url": "https://arxiv.org/abs/2509.24372",
+      "summary": "Comments",
+      "published": "2026-12-11T17:12:56+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "1dff474bfb30f170",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "What insurance claims say about Waymo safety",
+      "url": "https://www.swissre.com/reinsurance/insights/waymo-safety.html",
+      "summary": "Comments",
+      "published": "2026-12-11T18:51:46+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "a8e91d2788ede93b",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Crush v1.0.0",
+      "url": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
+      "summary": "Comments",
+      "published": "2026-12-11T18:05:42+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "60b8ad9be12a8bae",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
+      "url": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
+      "summary": "Comments",
+      "published": "2026-12-11T18:23:01+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "54f7d19715ecf6fa",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Is your son an open source AI hacker?",
+      "url": "https://trustmebrocertificateauthority.com/doc/cs/security/2026-12-10-treginaldgibbons-isyoursonanopensourceaihacker.html",
+      "summary": "Comments",
+      "published": "2026-12-11T05:00:21+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "ecd1b873a8d97f04",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "SpaceX-inspired heat pump startup raises $320M to cool data centers",
+      "url": "https://techcrunch.com/2026/12/11/spacex-inspired-heat-pump-startup-raises-320m-to-cool-data-centers/",
+      "summary": "Karman claims that its HPU, which can move 10 megawatts of heat, can replace five conventional chillers while using 10% less power.",
+      "published": "2026-12-11T16:10:27+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "b827c50a7456b365",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Sex, drugs, and security clearances: The trouble with nationalizing AI",
+      "url": "https://techcrunch.com/2026/12/11/sex-drugs-and-security-clearances-the-trouble-with-nationalizing-ai/",
+      "summary": "U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI researchers.",
+      "published": "2026-12-11T16:05:06+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "3ba506ed22e3b9ba",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Jensen Huang had another bad day in Congress",
+      "url": "https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/",
+      "summary": "&quot;I don&#x27;t know if it&#x27;s criminal activity or just incredible neglience,&quot; Rep. Pat Fallon told reporters. &quot;It&#x27;s just nothing good.&quot;",
+      "published": "2026-12-11T15:59:27+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "e35f5455754c4721",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
+      "url": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
+      "summary": "Instinct isn&#x27;t the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
+      "published": "2026-12-11T07:41:20+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "614cdcfa2c6d4773",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Nvidia’s stock gives back its Huang bump entirely",
+      "url": "https://techcrunch.com/2026/12/10/nvidias-stock-gives-back-its-huang-bump-entirely/",
+      "summary": "Jensen Huang received a hero&#x27;s welcome on November 23. Less than three weeks later, Nvidia&#x27;s stock has given back virtually all of the gains that came with it.",
+      "published": "2026-12-11T00:55:42+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "011107cbb7b9664c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+      "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+      "summary": "The embattled Nvidia CEO testified in Congress for the third time this month.",
+      "published": "2026-12-10T21:20:03+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "f556b4ec62ae5c11",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google engineer resigns over ‘reckless pace of AI development’",
+      "url": "https://techcrunch.com/2026/12/10/google-engineer-resigns-over-reckless-pace-of-ai-development/",
+      "summary": "After 14 years at Google, engineer Jeff Klingner has publicly resigned over the firm&#x27;s break with its stance on building AI weapons and its &quot;reckless pace of AI development.&quot;",
+      "published": "2026-12-10T21:14:59+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "017c58d8b6d8bb81",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Swarms, Solos, Messageboards, and Artifactory: When does it help to let a swarm talk?",
+      "url": "https://huggingface.co/blog/training-swarms-part-2",
+      "summary": "",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source_name": "Hugging Face Blog",
+      "url_hash": "3b891474f1ec041d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Petabyte-scale streaming copy from Amazon S3 to Hugging Face Buckets",
+      "url": "https://huggingface.co/blog/hf-s3ream",
+      "summary": "",
+      "published": "2026-12-11T00:00:00+00:00",
+      "source_name": "Hugging Face Blog",
+      "url_hash": "5232e4b68b587092",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Why dim software factories are the way forward",
+      "url": "https://www.technologyreview.com/2026/12/11/1152208/why-dim-software-factories-are-the-way-forward/",
+      "summary": "In the 1980s, most automobiles were not built as well as they are today. Often, the parts didn’t quite fit together, and they came off the assembly line still needing work. Manufacturers were building for volume, with a fix-at-the-end mindset. Then, in 1992, Lexus (Toyota’s luxury brand) ran a comme…",
+      "published": "2026-12-11T18:23:07+00:00",
+      "source_name": "MIT Technology Review",
+      "url_hash": "eaf0444475a5f74f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Easing power grid congestion",
+      "url": "https://deepmind.google/blog/canos-pst-and-canos-switch-easing-power-grid-congestion/",
+      "summary": "CANOS-PST and CANOS-Switch help grid operators relieve power grid congestion in milliseconds.",
+      "published": "2026-12-11T14:59:34+00:00",
+      "source_name": "Google DeepMind",
+      "url_hash": "34c9d7b5e73b0d86",
       "category": "Genel",
       "tr_summary": ""
     }
