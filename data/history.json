@@ -1,166 +1,6 @@
 {
-  "last_updated": "2026-12-11T20:37:04Z",
+  "last_updated": "2026-12-12T19:24:04Z",
   "items": [
-    {
-      "title": "OpenAI denies Martin Shkreli&#x27;s unsupported claim of a P=BQP proof that could threaten RSA and Bitcoin encryption",
-      "url": "https://the-decoder.com/openai-denies-martin-shkrelis-unsupported-claim-of-a-pbqp-proof-that-could-threaten-rsa-and-bitcoin-encryption/",
-      "summary": "Martin Shkreli claims OpenAI reported a proof of P=BQP to US intelligence agencies, a result that could call the security of crypto markets into question. OpenAI researchers Dan Roberts and Mark Chen immediately denied the claim. The unsubstantiated rumors alone could put further pressure on an alre…",
-      "published": "2026-12-05T10:50:03+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "d264352b1299ff45",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI&#x27;s latest AI models can now break into a complex simulated network without any human help",
-      "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
-      "summary": "The UK AI Security Institute spent five months building its toughest simulated network yet. OpenAI’s GPT-6 Astra and GPT-6.2 Astra each breached it on the first try without human help. GPT-6.2 Astra succeeded in all 12 runs. Its fastest took just over five hours and cost about $50. GPT-5.6 Sol faile…",
-      "published": "2026-12-05T10:29:04+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "2e7a1bd958e3fc7b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
-      "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
-      "summary": "Anthropic refuses to give the UK Parliament an unredacted version of the METR safety report on AI acceleration, citing trade secrets that could benefit competitors. Committee chair Liam Byrne is requesting the report again on a confidential basis and sees the dispute as evidence that new AI safety l…",
-      "published": "2026-12-05T10:12:38+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "141aa6c387e92dc7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Attention Costs $100k",
-      "url": "https://tornikeo.com/your-attention-costs-100k/",
-      "summary": "Comments",
-      "published": "2026-12-05T10:41:53+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "b6aed71105f8cbd0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Google Play Integrity locks out alternative operating systems",
-      "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
-      "summary": "Comments",
-      "published": "2026-12-05T06:44:19+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "db4ff40ee9788d83",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "California to require businesses to provide customers with human support",
-      "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
-      "summary": "Comments",
-      "published": "2026-12-05T08:00:58+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "094af780ed817171",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "My OpenAI Dot made a discovery without me asking",
-      "url": "https://echo.ls/dots-cwc/",
-      "summary": "Comments",
-      "published": "2026-12-05T00:32:42+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "4454479886117956",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
-      "url": "https://bspicesim.com/",
-      "summary": "Comments",
-      "published": "2026-12-05T04:52:49+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "673653b7620c3e4e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "What broke when I enabled PQC for Git and SSH",
-      "url": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
-      "summary": "Comments",
-      "published": "2026-12-05T04:34:53+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "bd3b9d155bc14b20",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "My second-hand 5G router came with a Tailscale backdoor named after me",
-      "url": "https://blog.euhe.eu/posts/second-hand-router-backdoor/",
-      "summary": "Comments",
-      "published": "2026-12-05T10:43:18+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "0ae80a4bb91aafbd",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "NSA, NIST, and post-quantum cryptography",
-      "url": "https://blog.cr.yp.to/20220805-nsa.html",
-      "summary": "Comments",
-      "published": "2026-12-05T06:29:36+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "861a5a178218dba7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "FreeHand",
-      "url": "https://microsoft.github.io/FreeHand/",
-      "summary": "Comments",
-      "published": "2026-12-05T05:29:40+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "5c632b08e8dc8c90",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
-      "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
-      "summary": "Explaining why its quarterly report is late, the company pointed to a problem with the &quot;tone at the top.&quot;",
-      "published": "2026-12-05T01:29:08+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "39c310c23ba3fb01",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
-      "url": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
-      "summary": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
-      "published": "2026-12-05T00:14:47+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "8070e13f8298167d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
-      "url": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
-      "summary": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
-      "published": "2026-12-04T22:07:35+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "805c523ed4bf278e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
-      "url": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
-      "summary": "OpenAI&#x27;s pilot for hosting independent evaluators in its lab is already running into complaints.",
-      "published": "2026-12-04T21:02:42+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "01d91e532b58ddf3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "Clay Mathematics Institute calls the Riemann proof &quot;a moment of enormous historic significance&quot; but won&#x27;t pay until humans understand it",
       "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
@@ -232,36 +72,6 @@
       "tr_summary": ""
     },
     {
-      "title": "Chinese AI developers target Google&#x27;s Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
-      "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
-      "summary": "Chinese AI developers are increasingly targeting Google’s new Gemini 4 Carbon and Gemini 4 Neon models for distillation after OpenAI and Anthropic tightened safeguards on their latest models, The Information reports. The article Chinese AI developers target Google&amp;#039;s Gemini 4 for distillation af…",
-      "published": "2026-12-05T16:07:52+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "f6be26d8a26e0543",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
-      "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
-      "summary": "DoorDash has disclosed a breach in which hackers used AI tools to access user data in the US, Canada, Australia, and New Zealand. Names, email addresses, and delivery addresses were exposed, but payment data was not compromised, the company says. DoorDash plans to expand its own AI-driven vulnerabil…",
-      "published": "2026-12-05T15:36:48+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "7c306951c16ecf8b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "YouTube cuts &quot;fully AI&quot; songs from music subscription payouts and adds voice-mimicry detection for artists",
-      "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
-      "summary": "YouTube will exclude fully AI-generated songs from music subscription payouts going forward, so more money goes to human artists. A new tool also detects AI copies of participating artists&#x27; singing voices. Universal Music executive Michael Nash welcomes the move, saying fans buy subscriptions for th…",
-      "published": "2026-12-05T14:01:59+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "65da37fe7f233d6c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
       "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
       "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
       "summary": "Comments",
@@ -288,16 +98,6 @@
       "published": "2026-12-06T04:03:56+00:00",
       "source_name": "Hacker News",
       "url_hash": "6f962f2646f30c06",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
-      "url": "https://www.anthropic.com/news/joint-statement-cryptography",
-      "summary": "Comments",
-      "published": "2026-12-05T17:22:31+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "4dc1b7a8c0508de0",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -368,26 +168,6 @@
       "published": "2026-12-05T20:22:40+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "30dcb36e482c6904",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "YouTube says it’s cutting off ‘fully AI’ tracks from subscription payouts",
-      "url": "https://techcrunch.com/2026/12/05/youtube-says-its-cutting-off-fully-ai-tracks-from-subscription-payouts/",
-      "summary": "YouTube stopped short of removing or fully demonetizing AI-generated music.",
-      "published": "2026-12-05T18:51:03+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "5b5935909a686805",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Jensen Huang does not recall",
-      "url": "https://techcrunch.com/2026/12/05/jensen-huang-does-not-recall/",
-      "summary": "Nvidia CEO Jensen Huang said, “I do not recall” 138 times and “I don’t know” 122 times during his closed door congressional testimony.",
-      "published": "2026-12-05T16:45:11+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "d713d88d2fef15b8",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -2368,6 +2148,216 @@
       "published": "2026-12-11T14:59:34+00:00",
       "source_name": "Google DeepMind",
       "url_hash": "34c9d7b5e73b0d86",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI details Codex&#x27;s Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+      "summary": "OpenAI explains how Codex&#x27;s Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the &quot;Resting&quot; state. The trade-off: users may hit their usage limits…",
+      "published": "2026-12-12T18:41:18+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "6c202ecbcff206b9",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Britain&#x27;s AI safety watchdog laid out its first playbook for frontier models",
+      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+      "summary": "The UK&#x27;s AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following…",
+      "published": "2026-12-12T17:18:55+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "7e5b9afebc68ea72",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
+      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
+      "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows…",
+      "published": "2026-12-12T12:41:15+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "f633e4ac906669e8",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
+      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
+      "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing deve…",
+      "published": "2026-12-12T12:20:45+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2706b26c3db72914",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+      "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn&#x27;t land a customer, Claude made the most sales, and Gemini misrepresented an account holder&#x27;s id…",
+      "published": "2026-12-12T11:58:53+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "57195f687f25ed6f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+      "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it do…",
+      "published": "2026-12-12T11:01:38+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "6faad9e63812f0a2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+      "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+      "summary": "OpenAI is releasing GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly without relying on transcripts, and a new persistent mode lets it work on its own for more than a day. According to Artificial Analysis, Astra has an edge on cost per task but still narro…",
+      "published": "2026-12-11T20:45:53+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "912c401c7ff9c67a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI proves the abc conjecture [pdf]",
+      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
+      "summary": "Comments",
+      "published": "2026-12-12T18:11:14+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "02592788b837243f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
+      "url": "https://github.com/McFredward/TableTop-Beamer",
+      "summary": "Comments",
+      "published": "2026-12-12T17:02:50+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "072f3c385730ead7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
+      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
+      "summary": "Comments",
+      "published": "2026-12-12T17:42:47+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "92166f5e6b0d0983",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+      "summary": "Comments",
+      "published": "2026-12-12T10:14:16+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "4c1706b5e9bfc1f6",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Search smuggling: AI rigs its research to prove its point",
+      "url": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+      "summary": "Comments",
+      "published": "2026-12-12T06:09:21+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "3162cb18ba14548e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "QEMU is wasting your time",
+      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
+      "summary": "Comments",
+      "published": "2026-12-12T17:52:08+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "30b548169eeb9f9e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
+      "url": "https://github.com/dadanobel/ptolemy",
+      "summary": "Comments",
+      "published": "2026-12-12T14:46:13+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "beac06150c5c0f1d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Where We Live, and Where We Don&#x27;t",
+      "url": "https://wherewelive.bogachev.fr/",
+      "summary": "Comments",
+      "published": "2026-12-12T15:10:30+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "fd34f8bfe9f27847",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Show HN: Building a Peer to Peer &quot;Internet&quot;",
+      "url": "https://github.com/plainprince/pwb",
+      "summary": "Comments",
+      "published": "2026-12-12T10:35:10+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "1044326e96f96846",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Southern Ocean nears ominous shell-dissolving threshold",
+      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
+      "summary": "Comments",
+      "published": "2026-12-12T15:44:21+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "7b5de0c4e737fa97",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
+      "published": "2026-12-12T18:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "fc7346e1d133e05a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI reportedly sees major revenue slowdown",
+      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
+      "published": "2026-12-12T17:27:55+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "2137846223283e07",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Zoox co-founder’s newest project is a shape-shifting delivery robot",
+      "url": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+      "summary": "Hyprlabs, the company co-founded by Tim Kentley-Klay, says it&#x27;s committed to a business model that eliminates delivery fees for customers.",
+      "published": "2026-12-12T00:11:21+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "6913132630c2d337",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "SpaceX is building a 64-foot wall around its data center. Will it stop complaints?",
+      "url": "https://techcrunch.com/2026/12/11/spacex-is-building-a-64-foot-wall-around-its-data-centers-will-it-stop-complaints/",
+      "summary": "SpaceX&#x27;s Colossus data centers have been the target of lawsuits claiming they&#x27;re noise nuisances. Maybe a wall will fix things?",
+      "published": "2026-12-11T20:57:05+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "a2eb26cd40fb67a7",
       "category": "Genel",
       "tr_summary": ""
     }
