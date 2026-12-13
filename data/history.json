@@ -1,176 +1,6 @@
 {
-  "last_updated": "2026-12-12T19:24:04Z",
+  "last_updated": "2026-12-13T18:55:31Z",
   "items": [
-    {
-      "title": "Clay Mathematics Institute calls the Riemann proof &quot;a moment of enormous historic significance&quot; but won&#x27;t pay until humans understand it",
-      "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
-      "summary": "The Clay Mathematics Institute calls Anthropic researcher Levent Alpöge’s formally verified proof of the Riemann hypothesis historic but is holding off on awarding the $1 million prize. The institute says mathematicians must also understand and accept the proof. It describes the review process as ha…",
-      "published": "2026-12-06T13:00:23+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "cf2b1bc09bebf124",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Pangram&#x27;s own CEO says people trust the AI detector more than they should",
-      "url": "https://the-decoder.com/pangrams-own-ceo-says-people-trust-the-ai-detector-more-than-they-should/",
-      "summary": "Even Pangram CEO Max Spero says the detector isn&#x27;t perfectly accurate. Its weakest spot is mixed human-AI writing, where it got the classification right only 65 percent of the time in the company&#x27;s own tests. That&#x27;s a problem, because mixed writing is likely how most people use AI. The article Pangr…",
-      "published": "2026-12-06T11:44:43+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "27c39af346a168e8",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "AI models may be building Plato&#x27;s vision of one shared factual world",
-      "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
-      "summary": "Stanford researchers transferred internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another&#x27;s lookup keys and even regain access to facts it had stored. The findings support the hypothesis that all the model…",
-      "published": "2026-12-06T11:10:17+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "5f9917b93a1b7d53",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
-      "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
-      "summary": "An OpenAI AI model reportedly disproved the generalized Poincaré conjecture, another Millennium Prize Problem. One proof approach has already been verified in the formal language Lean. Anthropic researcher Levent Alpöge appears to have reached similar results. The article An OpenAI model could close…",
-      "published": "2026-12-06T09:57:43+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "f087e7a1b3883ec7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "A fake mini-internet built for under $20 can train AI research tools that outperform systems trained on the live web",
-      "url": "https://the-decoder.com/a-fake-mini-internet-built-for-under-20-can-train-ai-research-tools-that-outperform-systems-trained-on-the-live-web/",
-      "summary": "Ai2 trained its DR Tulu 2 research agent in a search environment that cost $17.52 to build instead of paying for a commercial search API. With just 4 billion parameters, the agent beat larger open rivals on nine of 10 tests and finished just behind Qwen3.5-397B, a model 100 times its size. The artic…",
-      "published": "2026-12-06T09:47:05+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "d054344946dc9b0b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
-      "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
-      "summary": "In a joint statement, OpenAI and Anthropic have officially confirmed for the first time that their unreleased models found vulnerabilities in parts of internet encryption. What&#x27;s new is a concrete deadline: both plan to transition their own systems to NIST post-quantum standards by mid-2027. Which a…",
-      "published": "2026-12-05T20:04:56+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "3092cde4127a4356",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "The &quot;Bitter Lesson&quot; lesson now applies to the software that runs AI agents",
-      "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
-      "summary": "Freehand gives language models a Bash shell and lets them manage their own memory. In tests with top models from OpenAI, Anthropic, and Google, it beat the developers’ own harnesses in all 11 comparisons at about half the average cost per task. Smaller models scored higher with fixed instructions. T…",
-      "published": "2026-12-05T20:00:14+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "bdc38530b81ab605",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
-      "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
-      "summary": "Comments",
-      "published": "2026-12-06T05:37:18+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "8716eaf93dc3ca3a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Intel confirms Hyper-Threading flaw in several CPUs",
-      "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
-      "summary": "Comments",
-      "published": "2026-12-06T07:53:47+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "2b62da49872c716e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
-      "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
-      "summary": "Comments",
-      "published": "2026-12-06T04:03:56+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "6f962f2646f30c06",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Minisign 2 Is Here",
-      "url": "https://00f.net/2026/12/04/minisign2/",
-      "summary": "Comments",
-      "published": "2026-12-06T06:49:14+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "2b02c0a5b70fda38",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Gaia unveils two-billion-star map of our galaxy and beyond",
-      "url": "https://www.esa.int/articles/about-us/directorates/science/gaia/gaia-unveils-two-billion-star-map-of-our-galaxy-and-beyond",
-      "summary": "Comments",
-      "published": "2026-12-06T02:14:12+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "0125f82617943e2f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "The bitter lesson for agent memory",
-      "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
-      "summary": "Comments",
-      "published": "2026-12-06T00:06:28+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "9d0b38f897316284",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenBridge, a modern standard for industrial UIs",
-      "url": "https://www.openbridge.no",
-      "summary": "Comments",
-      "published": "2026-12-05T21:31:51+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "3b7e52c6250a3ce2",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "I gave Claude a $100 drone and some instructions",
-      "url": "https://oleksgorpynich.com/blog/claude-drone",
-      "summary": "Comments",
-      "published": "2026-12-05T23:13:03+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "dcdb472b1120b108",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "The need for at least a third mobile OS option",
-      "url": "https://blog.ovalerio.net/archives/3359",
-      "summary": "Comments",
-      "published": "2026-12-05T19:30:07+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "e78807b5697078d3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
-      "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
-      "summary": "OpenAI and Anthropic released a joint statement discussing recent research that apparently set off alarms at federal security agencies.",
-      "published": "2026-12-05T20:22:40+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "30dcb36e482c6904",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "Why Personalized LLM Agents Fail at Implicit Preference Updates",
       "url": "https://arxiv.org/abs/2612.06323",
@@ -298,16 +128,6 @@
       "published": "2026-12-07T09:37:20+00:00",
       "source_name": "The Decoder",
       "url_hash": "c0c67f66913a8549",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Why you shouldn&#x27;t blindly trust AI predictions from Silicon Valley",
-      "url": "https://the-decoder.com/why-you-shouldnt-blindly-trust-ai-predictions-from-silicon-valley/",
-      "summary": "Geoffrey Hinton based his viral 2016 prediction that AI would replace radiologists on one former PhD student who spent most of his time looking at scans and didn&#x27;t talk to patients. His offhand remark went around the world. It&#x27;s a good example of why you shouldn&#x27;t take every prediction from Silicon…",
-      "published": "2026-12-06T17:34:57+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "99abf4bd06f9ceda",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -468,16 +288,6 @@
       "published": "2026-12-06T20:29:22+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "5a04c1dedaceb89b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Pangram CEO says we should ‘not pretend’ its AI detector is ‘infallible’",
-      "url": "https://techcrunch.com/2026/12/06/pangram-ceo-says-we-should-not-pretend-its-ai-detector-is-infallible/",
-      "summary": "Even Pangram CEO Max Spero thinks that it’s a mistake to treat the startup’s AI detection tool as “infallible.”",
-      "published": "2026-12-06T16:32:36+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "91ae6dc2d53c57a8",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -2358,6 +2168,186 @@
       "published": "2026-12-11T20:57:05+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "a2eb26cd40fb67a7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Nvidia&#x27;s Nanolize uses AI agents to rebuild bloated codebases from scratch",
+      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can&#x27;t game them. The co…",
+      "published": "2026-12-13T15:08:42+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "d6961be03430f5a6",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
+      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
+      "summary": "In a test by historian Mark Humphries, OpenAI&#x27;s GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in…",
+      "published": "2026-12-13T14:35:39+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "9683dbcd5e676ea6",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
+      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
+      "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems co…",
+      "published": "2026-12-13T13:22:12+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "aa0410bcd9541e14",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Math professor calls OpenAI&#x27;s new extended Riemann hypothesis proof &quot;a psychedelic dream conjured up by a superhuman AI&quot;",
+      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+      "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like &quot;a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.&quot; MIT…",
+      "published": "2026-12-13T11:22:52+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "277e05efeacd689e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "How decades of human management research could guide the design of AI agent teams",
+      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+      "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it als…",
+      "published": "2026-12-13T10:41:16+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "85cf02195141be80",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Apple&#x27;s password reset is offline with error 503",
+      "url": "https://iforgot.apple.com/",
+      "summary": "Comments",
+      "published": "2026-12-13T12:37:27+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "9f8f8d14f092e5b8",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
+      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
+      "summary": "Comments",
+      "published": "2026-12-13T14:14:38+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "6eee45bf3d50905c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
+      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
+      "summary": "Comments",
+      "published": "2026-12-13T14:26:20+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "43b88fb1576c0737",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "First Steps on a New Server",
+      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
+      "summary": "Comments",
+      "published": "2026-12-13T14:28:14+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "60426da06f1ff86e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
+      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
+      "summary": "Comments",
+      "published": "2026-12-13T11:30:43+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "bedf90e080a84620",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Ask HN: What are you optimistic about?",
+      "url": "https://news.ycombinator.com/item?id=50872798",
+      "summary": "Comments",
+      "published": "2026-12-13T04:16:47+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "625b4eef8d28f76d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Disappearing White Christmas",
+      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
+      "summary": "Comments",
+      "published": "2026-12-13T10:33:27+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "db35008352e0d055",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Rust Needs to Decentralize",
+      "url": "https://jyn.dev/rust-needs-to-decentralize/",
+      "summary": "Comments",
+      "published": "2026-12-13T15:46:35+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "895a7d965e81d044",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Ask HN: Best Podcasts of 2026?",
+      "url": "https://news.ycombinator.com/item?id=50876124",
+      "summary": "Comments",
+      "published": "2026-12-13T13:22:22+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "633b02f51097aa6f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "I found re-used images in Alzheimer&#x27;s papers",
+      "url": "https://science.caseyhandmer.com/alzheimers/",
+      "summary": "Comments",
+      "published": "2026-12-12T21:44:48+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "3e80f8f72468b186",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "There’s more to the AI viking slop that’s circulating the internet",
+      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
+      "published": "2026-12-13T16:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "5c4642ceada79070",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
+      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
+      "published": "2026-12-13T15:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "2cc31cfc78850576",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google may have paused its work with data labeling startup Mercor",
+      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
+      "summary": "The news is ostensibly unrelated to accusations about Mercor&#x27;s business in China.",
+      "published": "2026-12-12T20:50:56+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "448c1ad557ea839c",
       "category": "Genel",
       "tr_summary": ""
     }
