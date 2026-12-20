@@ -1,176 +1,6 @@
 {
-  "last_updated": "2026-12-19T09:55:47Z",
+  "last_updated": "2026-12-20T09:58:52Z",
   "items": [
-    {
-      "title": "OpenAI details Codex&#x27;s Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
-      "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
-      "summary": "OpenAI explains how Codex&#x27;s Persistent Mode is designed to let GPT-6.3 Astra tackle multistep projects without repeated prompts. From app migrations to 3D scenes, Codex keeps refining its work on its own and uses no tokens while in the &quot;Resting&quot; state. The trade-off: users may hit their usage limits…",
-      "published": "2026-12-12T18:41:18+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "6c202ecbcff206b9",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Britain&#x27;s AI safety watchdog laid out its first playbook for frontier models",
-      "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
-      "summary": "The UK&#x27;s AI Security Institute has released its first three technical guidelines, outlining how frontier AI developers should monitor their systems, report on their research, and document risks. Anthropic, Google Deepmind, and OpenAI gave feedback on earlier drafts, but the institute says following…",
-      "published": "2026-12-12T17:18:55+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "7e5b9afebc68ea72",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Molmo 3 brings open-source 3D spatial understanding to compact vision models",
-      "url": "https://the-decoder.com/molmo-3-brings-open-source-3d-spatial-understanding-to-compact-vision-models/",
-      "summary": "The Allen Institute for AI has released Molmo 3, an open vision model that estimates distances, tells which way surfaces face, and detects objects in 3D. Its 4-billion- and 8-billion-parameter versions beat much larger API models like Gemini 4 Argon and GPT-6 Astra at estimating depth. It also shows…",
-      "published": "2026-12-12T12:41:15+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "f633e4ac906669e8",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI, Google, and Anthropic rely on the same small group of data suppliers, study finds",
-      "url": "https://the-decoder.com/openai-google-and-anthropic-rely-on-the-same-small-group-of-data-suppliers-study-finds/",
-      "summary": "OpenAI, Google, and Anthropic get their training data from a surprisingly small group of shared suppliers, according to a study posted on arXiv. Researchers analyzed 1,950 supplier relationships and found that an outage or data tampering at a company like Scale AI could affect several competing deve…",
-      "published": "2026-12-12T12:20:45+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "2706b26c3db72914",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Real-world business test shows leading AI agents still cannot turn a profit",
-      "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
-      "summary": "Andon Labs gave three leading AI models—GPT-6.2 Astra, Claude Fable 5.2, and Gemini 4 Neon—$1,000 per venture to start real businesses. None of the 15 startups turned a profit. GPT cut spending but couldn&#x27;t land a customer, Claude made the most sales, and Gemini misrepresented an account holder&#x27;s id…",
-      "published": "2026-12-12T11:58:53+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "57195f687f25ed6f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
-      "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
-      "summary": "OpenAI missed nearly all its quarterly targets in November, falling 42 percent short in its enterprise business, according to The Wall Street Journal. The main reason was a weak launch for GPT-6.2 Astra. Still, the company is sticking to plans for an IPO in the first half of 2027. It has to if it do…",
-      "published": "2026-12-12T11:01:38+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "6faad9e63812f0a2",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI proves the abc conjecture [pdf]",
-      "url": "https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf",
-      "summary": "Comments",
-      "published": "2026-12-12T18:11:14+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "02592788b837243f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "TableTop-Beamer: Atmospheric projection mapping for tabletop board games",
-      "url": "https://github.com/McFredward/TableTop-Beamer",
-      "summary": "Comments",
-      "published": "2026-12-12T17:02:50+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "072f3c385730ead7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "MediaTek AP driver: WPA2/WPA3 auth bypass, SAE key recovery, pre-auth DoS, more",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/12/5",
-      "summary": "Comments",
-      "published": "2026-12-12T17:42:47+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "92166f5e6b0d0983",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
-      "url": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
-      "summary": "Comments",
-      "published": "2026-12-12T10:14:16+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "4c1706b5e9bfc1f6",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "QEMU is wasting your time",
-      "url": "https://fzakaria.com/2026/12/11/qemu-is-wasting-your-time",
-      "summary": "Comments",
-      "published": "2026-12-12T17:52:08+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "30b548169eeb9f9e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Ptolemy – A 3D-accelerated Mac OS 9 and X emulator for Apple Silicon",
-      "url": "https://github.com/dadanobel/ptolemy",
-      "summary": "Comments",
-      "published": "2026-12-12T14:46:13+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "beac06150c5c0f1d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Where We Live, and Where We Don&#x27;t",
-      "url": "https://wherewelive.bogachev.fr/",
-      "summary": "Comments",
-      "published": "2026-12-12T15:10:30+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "fd34f8bfe9f27847",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Show HN: Building a Peer to Peer &quot;Internet&quot;",
-      "url": "https://github.com/plainprince/pwb",
-      "summary": "Comments",
-      "published": "2026-12-12T10:35:10+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "1044326e96f96846",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Southern Ocean nears ominous shell-dissolving threshold",
-      "url": "https://www.science.org/content/article/southern-ocean-nears-ominous-shell-dissolving-threshold",
-      "summary": "Comments",
-      "published": "2026-12-12T15:44:21+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "7b5de0c4e737fa97",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
-      "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
-      "summary": "Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.",
-      "published": "2026-12-12T18:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "fc7346e1d133e05a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI reportedly sees major revenue slowdown",
-      "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
-      "summary": "OpenAI reportedly missed most of its revenue targets in November.",
-      "published": "2026-12-12T17:27:55+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "2137846223283e07",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "Nvidia&#x27;s Nanolize uses AI agents to rebuild bloated codebases from scratch",
       "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
@@ -272,16 +102,6 @@
       "tr_summary": ""
     },
     {
-      "title": "Ask HN: What are you optimistic about?",
-      "url": "https://news.ycombinator.com/item?id=50872798",
-      "summary": "Comments",
-      "published": "2026-12-13T04:16:47+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "625b4eef8d28f76d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
       "title": "Disappearing White Christmas",
       "url": "https://www.adriankrebs.ch/blog/white-christmas/",
       "summary": "Comments",
@@ -312,16 +132,6 @@
       "tr_summary": ""
     },
     {
-      "title": "I found re-used images in Alzheimer&#x27;s papers",
-      "url": "https://science.caseyhandmer.com/alzheimers/",
-      "summary": "Comments",
-      "published": "2026-12-12T21:44:48+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "3e80f8f72468b186",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
       "title": "There’s more to the AI viking slop that’s circulating the internet",
       "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
       "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
@@ -338,16 +148,6 @@
       "published": "2026-12-13T15:00:00+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "2cc31cfc78850576",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Google may have paused its work with data labeling startup Mercor",
-      "url": "https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/",
-      "summary": "The news is ostensibly unrelated to accusations about Mercor&#x27;s business in China.",
-      "published": "2026-12-12T20:50:56+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "448c1ad557ea839c",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -2578,6 +2378,206 @@
       "published": "2026-12-18T16:00:00+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "89e5ed66400dbe23",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI&#x27;s AI agents took on more research decisions while humans lost track",
+      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+      "summary": "OpenAI&#x27;s AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important…",
+      "published": "2026-12-19T18:46:58+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "f28af48889bffb4b",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
+      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
+      "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for produc…",
+      "published": "2026-12-19T14:17:14+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "02d6082623b157e4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+      "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped,…",
+      "published": "2026-12-19T12:48:12+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "8f0eebd96a17df31",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
+      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
+      "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never m…",
+      "published": "2026-12-19T12:41:16+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "18a468c4d4e08d53",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+      "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehav…",
+      "published": "2026-12-19T12:31:48+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "5284acfb0c208f6a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+      "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It&#x27;s already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic&#x27;s ow…",
+      "published": "2026-12-19T12:04:45+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "af676d1ac9dd1f58",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
+      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
+      "summary": "Neel Nanda, head of Google Deepmind&#x27;s interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He&#x27;s moving to METR and ca…",
+      "published": "2026-12-19T11:09:35+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "087d03619ff9878f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Meta&#x27;s Muse Glimmer 1.5 runs locally on a single graphics card with 24GB of memory",
+      "url": "https://the-decoder.com/metas-muse-glimmer-1-5-runs-locally-on-a-single-graphics-card-with-24gb-of-memory/",
+      "summary": "Meta has released Muse Glimmer 1.5, an open 30-billion-parameter model that runs locally on a single graphics card. According to Artificial Analysis, it outperforms every other open model with fewer than 50 billion parameters. Some of its biggest gains appear to be in agentic coding. The article Met…",
+      "published": "2026-12-19T10:00:53+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "d4019254175cf210",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "TypeScript&#x27;s new Content Mapper API is a big deal",
+      "url": "https://colinhacks.com/essays/typescript-content-mappers",
+      "summary": "Comments",
+      "published": "2026-12-20T07:48:49+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "49611ffbc6911667",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
+      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
+      "summary": "Comments",
+      "published": "2026-12-20T02:44:21+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "645af50809bccd5c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+      "url": "https://news.ycombinator.com/item?id=50968353",
+      "summary": "Comments",
+      "published": "2026-12-19T18:29:30+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "74ceec1c306f237a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
+      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
+      "summary": "Comments",
+      "published": "2026-12-20T00:59:15+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "e02888c435286b8e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Don&#x27;t pay Claude API rates",
+      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
+      "summary": "Comments",
+      "published": "2026-12-19T22:47:07+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "c26f7d3e6897d4dc",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "What code looks like when you&#x27;re blind",
+      "url": "https://quin.fyi/posts/what-code-looks-like.html",
+      "summary": "Comments",
+      "published": "2026-12-19T14:10:05+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "652ec890b5badd90",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AMD&#x27;s Venice SoC: Navigating the Data Canals",
+      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
+      "summary": "Comments",
+      "published": "2026-12-20T03:36:13+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "11b9e5682384cefc",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
+      "url": "https://github.com/gianklug/esp-dect",
+      "summary": "Comments",
+      "published": "2026-12-20T02:43:03+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "0c866cbd2d1d9d5a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
+      "url": "https://twitter.com/mark_k/status/2134189805395120497",
+      "summary": "Comments",
+      "published": "2026-12-19T14:06:24+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "5e63ddd64ea6a6dd",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "1Password to stop using Linux devices after fake job interview led to breach",
+      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+      "summary": "Comments",
+      "published": "2026-12-19T15:15:45+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "2134ee52dfd1c03f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
+      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
+      "published": "2026-12-19T20:43:28+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "eea2e5520836a5ec",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "summary": "Anthropic said, &quot;We expect this approach to be unpopular.&quot;",
+      "published": "2026-12-19T20:05:57+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "dee0a60b25195ed2",
       "category": "Genel",
       "tr_summary": ""
     }
