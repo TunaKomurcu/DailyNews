@@ -1,256 +1,6 @@
 {
-  "last_updated": "2026-12-20T09:58:52Z",
+  "last_updated": "2026-12-21T11:38:09Z",
   "items": [
-    {
-      "title": "Nvidia&#x27;s Nanolize uses AI agents to rebuild bloated codebases from scratch",
-      "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
-      "summary": "Nvidia Research has introduced Nanolize, a method that uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while retaining full functionality. A firewall keeps the agent writing the code separate from the one designing the tests so the AI can&#x27;t game them. The co…",
-      "published": "2026-12-13T15:08:42+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "d6961be03430f5a6",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "GPT-6.3 Astra learned to run a robotic microfilm scanner in 20 minutes",
-      "url": "https://the-decoder.com/gpt-6-3-astra-learned-to-run-a-robotic-microfilm-scanner-in-20-minutes/",
-      "summary": "In a test by historian Mark Humphries, OpenAI&#x27;s GPT-6.3 Astra learned to operate a microfilm scanner on its own using Computer Use, from adjusting focus and zoom to naming files. The system took 3.7 seconds per page and cost about 50 cents per reel. AI agents are starting to take on hands-on work in…",
-      "published": "2026-12-13T14:35:39+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "9683dbcd5e676ea6",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Messy, open-ended tasks might not be the permanent wall for AI that critics expect",
-      "url": "https://the-decoder.com/messy-open-ended-tasks-might-not-be-the-permanent-wall-for-ai-that-critics-expect/",
-      "summary": "AI is improving rapidly even on hard-to-evaluate tasks like philosophical reasoning and legal analysis. The gains just arrive later, Benjamin Todd argues in a wide-ranging analysis. Data from METR shows the length of tasks AI can handle doubles every two to five months, and Todd thinks AI systems co…",
-      "published": "2026-12-13T13:22:12+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "aa0410bcd9541e14",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Math professor calls OpenAI&#x27;s new extended Riemann hypothesis proof &quot;a psychedelic dream conjured up by a superhuman AI&quot;",
-      "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
-      "summary": "OpenAI has released 12 new math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha says the proof reads like &quot;a psychedelic dream conjured up by a superhuman AI, bearing little resemblance to recognisable human mathematics.&quot; MIT…",
-      "published": "2026-12-13T11:22:52+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "277e05efeacd689e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "How decades of human management research could guide the design of AI agent teams",
-      "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
-      "summary": "Stanford researchers want to apply decades of management research to AI agents. In early tests, an agent system designed around principles from organizational research solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working entirely on their own. But it als…",
-      "published": "2026-12-13T10:41:16+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "85cf02195141be80",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Apple&#x27;s password reset is offline with error 503",
-      "url": "https://iforgot.apple.com/",
-      "summary": "Comments",
-      "published": "2026-12-13T12:37:27+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "9f8f8d14f092e5b8",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "I turned my hometown into a 144 km² open world by talking to an old Echo Dot",
-      "url": "https://quesma.com/blog/i-talked-my-hometown-into-a-3d-game-with-an-old-echo-dot/",
-      "summary": "Comments",
-      "published": "2026-12-13T14:14:38+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "6eee45bf3d50905c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Deterministic BitTorrent Infohashes for Open-Weight Models",
-      "url": "https://github.com/pirateface/pirateface_cli/blob/main/docs/PACKING_SPEC.md",
-      "summary": "Comments",
-      "published": "2026-12-13T14:26:20+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "43b88fb1576c0737",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "First Steps on a New Server",
-      "url": "https://david.alvarezrosa.com/posts/first-steps-on-a-new-server/",
-      "summary": "Comments",
-      "published": "2026-12-13T14:28:14+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "60426da06f1ff86e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Engineered fabric cools skin by up to 12°C in extreme heat",
-      "url": "https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat",
-      "summary": "Comments",
-      "published": "2026-12-13T11:30:43+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "bedf90e080a84620",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Disappearing White Christmas",
-      "url": "https://www.adriankrebs.ch/blog/white-christmas/",
-      "summary": "Comments",
-      "published": "2026-12-13T10:33:27+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "db35008352e0d055",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Rust Needs to Decentralize",
-      "url": "https://jyn.dev/rust-needs-to-decentralize/",
-      "summary": "Comments",
-      "published": "2026-12-13T15:46:35+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "895a7d965e81d044",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Ask HN: Best Podcasts of 2026?",
-      "url": "https://news.ycombinator.com/item?id=50876124",
-      "summary": "Comments",
-      "published": "2026-12-13T13:22:22+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "633b02f51097aa6f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "There’s more to the AI viking slop that’s circulating the internet",
-      "url": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
-      "summary": "These videos echo Viking-inspired imagery that lingers around far-right political movements.",
-      "published": "2026-12-13T16:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "5c4642ceada79070",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Researchers found that video games like Tetris can hinder AI cyberattacks",
-      "url": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
-      "summary": "Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.",
-      "published": "2026-12-13T15:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "2cc31cfc78850576",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Auditing Semantic Fidelity in Autonomous Formalisation: Evidence from Anthropic&#x27;s Lean Mechanisation of Fermat&#x27;s Last Theorem",
-      "url": "https://arxiv.org/abs/2612.17398",
-      "summary": "arXiv:2612.17398v1 Announce Type: new Abstract: Large-scale autonomous formalisation raises an assurance question beyond proof correctness: whether intermediate formal objects represent the mathematics they are intended to capture. We present a semantic-fidelity audit of selected declarations from A…",
-      "published": "2026-12-14T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "24da5b9442e3033a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "LLMs as Automated Trading Strategy Generators",
-      "url": "https://arxiv.org/abs/2612.17405",
-      "summary": "arXiv:2612.17405v1 Announce Type: new Abstract: Many domains require transforming large datasets into solutions that are both executable and explainable, despite large design spaces and limited model context. Pure LLM prompting is often brittle, opaque and non-deterministic. We propose an agentic fr…",
-      "published": "2026-12-14T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "c04b97b00ec131f3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Disentangling Answer Correctness and Evidence Provenance in Retrieval-Augmented Generation for Engineering Standards",
-      "url": "https://arxiv.org/abs/2612.17422",
-      "summary": "arXiv:2612.17422v1 Announce Type: new Abstract: Retrieval-Augmented Generation (RAG) systems are commonly evaluated by retrieval performance and answer correctness, but a correct answer does not imply that a model can reliably produce citations that software can verify. In a 2x2 controlled experimen…",
-      "published": "2026-12-14T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "f7948475f7459c62",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Parasitic-Free Three-Frequency Laws for Positive Relaxation Ports",
-      "url": "https://arxiv.org/abs/2612.17425",
-      "summary": "arXiv:2612.17425v1 Announce Type: new Abstract: Before a machine learning model can identify physical relaxation dynamics from frequency response measurements, it must separate intrinsic dissipation from boundary parasitics. Interpreting impedance spectroscopy has long required choosing between hypo…",
-      "published": "2026-12-14T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "1eed34e89190ef89",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Proof-carrying hypothesis testing: certified statistical inference by AI",
-      "url": "https://arxiv.org/abs/2612.17446",
-      "summary": "arXiv:2612.17446v1 Announce Type: new Abstract: Progress in formalisation technology, such as Lean, has allowed advanced mathematical proofs to be confirmed mechanically by computers. As well as providing greater assurance around existing, human, mathematical proofs, an application of this technolog…",
-      "published": "2026-12-14T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "2438452aa6288d55",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Learning Reusable Partial-Order Skills from Agent Traces",
-      "url": "https://arxiv.org/abs/2612.17451",
-      "summary": "arXiv:2612.17451v1 Announce Type: new Abstract: Agent traces are sequential, but the procedures they record may allow alternative action orders, repetition, and repair. We introduce Reusable Partial-Order Skills (RPOS), a probabilistic model that jointly infers skill boundaries, assignments, and sha…",
-      "published": "2026-12-14T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "44d180b5ee48a808",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Who Said What? Decomposing Modality Information in Multimodal Chain of Thought",
-      "url": "https://arxiv.org/abs/2612.17452",
-      "summary": "arXiv:2612.17452v1 Announce Type: new Abstract: Multimodal large language models (MLLMs) exhibit strong reasoning capabilities, yet the relationship between their internal reasoning processes and explicit chains of thought remains unclear. In particular, it is difficult to determine whether a model&#x27;…",
-      "published": "2026-12-14T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "fcaa2bff0a6e5ca6",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OmniMemory: Towards Unified Omnimodal Memory for Long-Horizon Interactive Assistants",
-      "url": "https://arxiv.org/abs/2612.17453",
-      "summary": "arXiv:2612.17453v1 Announce Type: new Abstract: Long-horizon interactive assistants must repeatedly reason over audiovisual experiences that accumulate beyond finite context windows. Existing memory methods often prioritize visual observations and speech transcripts, underrepresenting richer auditor…",
-      "published": "2026-12-14T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "5540bad7f2956466",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "When Should Agents Build Reusable Tools?",
-      "url": "https://arxiv.org/abs/2612.17463",
-      "summary": "arXiv:2612.17463v1 Announce Type: new Abstract: Modern agents can improve over time by turning solved tasks into persistent reusable tools, but building such capabilities requires an upfront investment that may not pay off. We study when an online agent should build a new tool rather than patch the…",
-      "published": "2026-12-14T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "20b06783e8d75cf8",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "MetaEnv: Scaling World Complexity in Tool Environment Synthesis",
-      "url": "https://arxiv.org/abs/2612.17495",
-      "summary": "arXiv:2612.17495v1 Announce Type: new Abstract: Training tool-use agents built on large language models (LLMs) requires executable environments. Recent work scales the number of synthesized environments and tools but overlooks world complexity, the amount of state and rules in each environment. As a…",
-      "published": "2026-12-14T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "53d95ca57266d326",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "OpenAI and NORAD bring more holiday magic to “NORAD Tracks Santa”",
       "url": "https://openai.com/index/norad-tracks-santa-2026",
@@ -268,16 +18,6 @@
       "published": "2026-12-14T18:00:00+00:00",
       "source_name": "OpenAI Blog",
       "url_hash": "db0dc8bb8f489155",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "At CodeRabbit, a designer turns ideas into software with Codex",
-      "url": "https://openai.com/business/customer-stories/coderabbit-design-production-codex",
-      "summary": "From her first pull request to an animation that customers love, Isabella Wang uses Codex to take her designs all the way to production.",
-      "published": "2026-12-14T00:00:00+00:00",
-      "source_name": "OpenAI Blog",
-      "url_hash": "5410625b4f9dcddc",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -358,26 +98,6 @@
       "published": "2026-12-14T14:25:40+00:00",
       "source_name": "The Decoder",
       "url_hash": "18effd7ead71a35f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them",
-      "url": "https://the-decoder.com/video-game-traps-can-delay-autonomous-ai-hackers-though-newer-models-are-already-finding-ways-around-them/",
-      "summary": "Digital time sinks can slow down autonomous AI hackers, but stronger models can already get around some of these decoys. The article Video game traps can delay autonomous AI hackers, though newer models are already finding ways around them appeared first on The Decoder .",
-      "published": "2026-12-14T11:25:38+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "b4877f079bf6b05d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "What happened when Shanghai&#x27;s AI industry grew too fast for the party to keep up",
-      "url": "https://the-decoder.com/what-happened-when-shanghais-ai-industry-grew-too-fast-for-the-party-to-keep-up/",
-      "summary": "China&#x27;s leaders are putting political control first, unsettling the country&#x27;s AI companies by making it clear that they&#x27;re not free to grow unchecked. The article What happened when Shanghai&amp;#039;s AI industry grew too fast for the party to keep up appeared first on The Decoder .",
-      "published": "2026-12-14T10:25:27+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "e39bde815e2d2ece",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -512,32 +232,12 @@
       "tr_summary": ""
     },
     {
-      "title": "In 2027, Apple could launch smart glasses and so many iPhones",
-      "url": "https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/",
-      "summary": "Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.",
-      "published": "2026-12-13T21:51:05+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "7d9bd49f7a3238b9",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
       "title": "The AI clone economy",
       "url": "https://www.technologyreview.com/2026/12/14/1152838/the-ai-clone-economy/",
       "summary": "This story originally appeared in The Algorithm, our weekly newsletter on AI. To get stories like this in your inbox first, sign up here. In October, I had a lovely yet unsettling phone call with Brian Michel, a semi-retired nephrologist (that is, a doctor who works on kidneys), from his home in New…",
       "published": "2026-12-14T18:07:49+00:00",
       "source_name": "MIT Technology Review",
       "url_hash": "13c687123e33893b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Doctors are getting paid $500 an hour to create AI clones of themselves",
-      "url": "https://www.technologyreview.com/2026/12/14/1152751/doctors-are-getting-paid-500-an-hour-to-create-ai-clones-of-themselves/",
-      "summary": "Drug companies pay billions of dollars to doctors each year for market research, trying to understand why they prescribe the way they do, but a wave of startups is betting that they’ll try a cheaper and faster approach: paying to interview AI clones of those doctors instead of the real thing. The st…",
-      "published": "2026-12-14T10:00:00+00:00",
-      "source_name": "MIT Technology Review",
-      "url_hash": "833f860e6b5bed51",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -2578,6 +2278,336 @@
       "published": "2026-12-19T20:05:57+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "dee0a60b25195ed2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
+      "url": "https://arxiv.org/abs/2612.29581",
+      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "4db12deb192df48f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
+      "url": "https://arxiv.org/abs/2612.29645",
+      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user&#x27;s authority while it reads content that anyone may have writte…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "e6b31fe8b000c0a8",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
+      "url": "https://arxiv.org/abs/2612.29654",
+      "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curv…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "eb943fa3c8a3dc85",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
+      "url": "https://arxiv.org/abs/2612.29685",
+      "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models span…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "b2555c83e8b9b2f2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
+      "url": "https://arxiv.org/abs/2612.29693",
+      "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID l…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "b3b5bdbbd059fa9d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
+      "url": "https://arxiv.org/abs/2612.29697",
+      "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "ce5d0edeb0c0f198",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Encoding Move Recommendations using Hanabi Hints",
+      "url": "https://arxiv.org/abs/2612.29698",
+      "summary": "arXiv:2612.29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)&#x27;s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-off…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "709f3cc424c4d71a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
+      "url": "https://arxiv.org/abs/2612.29743",
+      "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-co…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "9a876fcbd75b234f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
+      "url": "https://arxiv.org/abs/2612.29747",
+      "summary": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "26867dc18cceb9dc",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
+      "url": "https://arxiv.org/abs/2612.29759",
+      "summary": "arXiv:2612.29759v1 Announce Type: new Abstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute usin…",
+      "published": "2026-12-21T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "8af9cbe1af575d7b",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google admits in deleted post that AI answers are breaking the web&#x27;s 25-year search contract",
+      "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
+      "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them. The article Google admits in deleted p…",
+      "published": "2026-12-21T10:52:47+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2f1babaa0685dbb0",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
+      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
+      "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, free…",
+      "published": "2026-12-20T16:38:16+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "91623eb69893f77a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
+      "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 202…",
+      "published": "2026-12-20T16:03:37+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "89ed259cf7fb7b31",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Tech companies are using terms of service to block independent AI tests",
+      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
+      "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software co…",
+      "published": "2026-12-20T15:54:23+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "3d3d000310d38ce9",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
+      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
+      "summary": "In 28 hours, OpenAI&#x27;s models wrote inference code for Etched chips whose architecture wasn&#x27;t in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustra…",
+      "published": "2026-12-20T13:58:05+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "eb1efbe096ed1b9b",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
+      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
+      "summary": "Meta&#x27;s new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta&#x27;s ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won&#x27;t start showing…",
+      "published": "2026-12-20T13:38:00+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "059e30c204431836",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Maybe your AI setup doesn&#x27;t need a whole team of agents after all",
+      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
+      "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and…",
+      "published": "2026-12-20T13:15:42+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2f5feafb650e9485",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Neil Lawrence says AI can now handle &quot;almost any abstract deductive thinking&quot; humans have done",
+      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
+      "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, La…",
+      "published": "2026-12-20T11:56:11+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "0c55a1aa168aee0b",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Working on Servo and improving the web platform for everyone",
+      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
+      "summary": "Comments",
+      "published": "2026-12-21T09:47:28+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "32597749e5121837",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "To Anthropic: &quot;Not a great way for paying back what you learned from others&quot;",
+      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
+      "summary": "Comments",
+      "published": "2026-12-21T09:32:34+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "965b4a0a426fcd68",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Japan&#x27;s smartphone act at one year: app fees fall, 4% switched browser or search",
+      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
+      "summary": "Comments",
+      "published": "2026-12-21T00:22:16+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "6ef090ea0c851934",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Ask HN: What are your predictions for 2027?",
+      "url": "https://news.ycombinator.com/item?id=50977627",
+      "summary": "Comments",
+      "published": "2026-12-20T15:06:01+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "fdee3fd67833330c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Unexpected goal drift during use of an internal model",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
+      "summary": "Comments",
+      "published": "2026-12-20T23:00:07+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "13bf1cf846f5b04c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
+      "url": "https://words.filippo.io/yubikey-agent-pqc/",
+      "summary": "Comments",
+      "published": "2026-12-21T01:59:29+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "b387314fee1592b9",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Mixture-of-Loops Transformer",
+      "url": "https://arxiv.org/abs/2611.34923",
+      "summary": "Comments",
+      "published": "2026-12-20T22:37:03+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "4768761055670047",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Epic Games Prohibits AI Models to Train on Their Content",
+      "url": "https://legal.epicgames.com/epicgames/tos/preview",
+      "summary": "Comments",
+      "published": "2026-12-21T09:38:13+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "5ffcbe0ba20220ae",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "A 17 year old macOS bug",
+      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
+      "summary": "Comments",
+      "published": "2026-12-20T18:11:16+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "99b4fe875c25f203",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "MIT IAP 2027",
+      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
+      "summary": "Comments",
+      "published": "2026-12-21T02:36:01+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "560c2baaa0bed3a5",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
+      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
+      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
+      "published": "2026-12-21T01:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "1502e7ab6d694745",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "‘Dune’ director says ‘there’s no AI in the film’",
+      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
+      "summary": "&quot;If it replaces human creativity, then there&#x27;s a problem.&quot;",
+      "published": "2026-12-20T21:48:42+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "3c8ab643b440952f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "US Senate passes new chip export controls",
+      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
+      "summary": "The House could take up the bill on Monday.",
+      "published": "2026-12-20T21:05:06+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "4792c1bb8f4a321a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
+      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
+      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
+      "published": "2026-12-20T17:26:34+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "3856b089fcb2acaa",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
+      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
+      "summary": "Martin Casado has gone so all-in on AI that he&#x27;s building a persistent world inspired by Westworld, and he&#x27;s turned his house over to Grokbot and letting it build a &quot;Weird Science&quot; home.",
+      "published": "2026-12-20T16:10:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "e31198c1f048eeac",
       "category": "Genel",
       "tr_summary": ""
     }
