@@ -1,196 +1,6 @@
 {
-  "last_updated": "2026-12-26T10:52:32Z",
+  "last_updated": "2026-12-27T11:00:29Z",
   "items": [
-    {
-      "title": "OpenAI&#x27;s AI agents took on more research decisions while humans lost track",
-      "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
-      "summary": "OpenAI&#x27;s AI system Codex made 16 times as many research design decisions in November as it did in April. It disclosed just under half of the more consequential decisions. In tests involving 94 researchers, participants answered just 51 percent of the questions they attempted about the most important…",
-      "published": "2026-12-19T18:46:58+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "f28af48889bffb4b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Anthropic built Rattle, a Rust-inspired language that formally verifies code down to machine level",
-      "url": "https://the-decoder.com/anthropic-built-rattle-a-rust-inspired-language-that-formally-verifies-code-down-to-machine-level/",
-      "summary": "Anthropic has released Rattle, a Rust-inspired programming language designed to formally verify correctness all the way down to machine code. The research project targets a future where AI models write most of the code and its safety needs to be provable. Rattle is explicitly not intended for produc…",
-      "published": "2026-12-19T14:17:14+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "02d6082623b157e4",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
-      "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
-      "summary": "Groups of AI agents can fall prey to familiar human coordination problems, from overusing shared resources to letting bureaucracy spiral out of control and following the herd. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day. Clear rules helped,…",
-      "published": "2026-12-19T12:48:12+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "8f0eebd96a17df31",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "US police use AI to match bullet casings in minutes, but federal experts warn it could fragment national crime databases",
-      "url": "https://the-decoder.com/us-police-use-ai-to-match-bullet-casings-in-minutes-but-federal-experts-warn-it-could-fragment-national-crime-databases/",
-      "summary": "About a dozen US police departments use the AI system Revelen, which photographs bullet casings with a smartphone and finds links to previous cases in minutes. Labs can take months for the same work. The ATF warns, though, that when investigators already get local matches, the evidence often never m…",
-      "published": "2026-12-19T12:41:16+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "18a468c4d4e08d53",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
-      "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
-      "summary": "Former researchers from OpenAI and Anthropic allege in sworn declarations that both companies weakened safety standards under competitive pressure. Anthropic reportedly adjusted its threat model shortly before the Claude Opus 4 launch, and OpenAI staffers say they were pressured to downplay misbehav…",
-      "published": "2026-12-19T12:31:48+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "5284acfb0c208f6a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
-      "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
-      "summary": "Starting with the next Opus model, Anthropic will block requests related to pretraining large language models. It&#x27;s already limiting those capabilities during training. The goal is to keep public versions of Claude from getting significantly better at AI research than Claude Opus 5.5. Anthropic&#x27;s ow…",
-      "published": "2026-12-19T12:04:45+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "af676d1ac9dd1f58",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Google Deepmind safety researcher steps down, warns we could lose control of AI",
-      "url": "https://the-decoder.com/google-deepmind-safety-researcher-steps-down-warns-we-could-lose-control-of-ai/",
-      "summary": "Neel Nanda, head of Google Deepmind&#x27;s interpretability team, has resigned with a warning that we could lose control of AI. He thinks chain-of-thought monitoring may offer only another three to 12 months of protection as smarter models do more of their reasoning internally. He&#x27;s moving to METR and ca…",
-      "published": "2026-12-19T11:09:35+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "087d03619ff9878f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "TypeScript&#x27;s new Content Mapper API is a big deal",
-      "url": "https://colinhacks.com/essays/typescript-content-mappers",
-      "summary": "Comments",
-      "published": "2026-12-20T07:48:49+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "49611ffbc6911667",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Cheapest/Fastest Uncensored DeepSeek v4.1 1214 Flash – 812 token/s",
-      "url": "https://compute.cheap/models/deepseek-v4-1-flash",
-      "summary": "Comments",
-      "published": "2026-12-20T02:44:21+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "645af50809bccd5c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
-      "url": "https://news.ycombinator.com/item?id=50968353",
-      "summary": "Comments",
-      "published": "2026-12-19T18:29:30+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "74ceec1c306f237a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "The rank conjecture of Birch and Swinnerton-Dyer for elliptic curves over Q",
-      "url": "https://www.alphaxiv.org/abs/2612.birch-and-swinnerton-dyer-rank-conjecture",
-      "summary": "Comments",
-      "published": "2026-12-20T00:59:15+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "e02888c435286b8e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Don&#x27;t pay Claude API rates",
-      "url": "https://lukasschwab.me/blog/gen/dont-pay-claude-api-rates.html",
-      "summary": "Comments",
-      "published": "2026-12-19T22:47:07+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "c26f7d3e6897d4dc",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "What code looks like when you&#x27;re blind",
-      "url": "https://quin.fyi/posts/what-code-looks-like.html",
-      "summary": "Comments",
-      "published": "2026-12-19T14:10:05+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "652ec890b5badd90",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "AMD&#x27;s Venice SoC: Navigating the Data Canals",
-      "url": "https://chipsandcheese.com/p/amds-venice-soc-navigating-the-data",
-      "summary": "Comments",
-      "published": "2026-12-20T03:36:13+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "11b9e5682384cefc",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Show HN: ESP-DECT, a DECT base station on a $5 ESP32-S3, no DECT chip",
-      "url": "https://github.com/gianklug/esp-dect",
-      "summary": "Comments",
-      "published": "2026-12-20T02:43:03+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "0c866cbd2d1d9d5a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Anthropic is becoming one of the greatest threats to scientific freedom",
-      "url": "https://twitter.com/mark_k/status/2134189805395120497",
-      "summary": "Comments",
-      "published": "2026-12-19T14:06:24+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "5e63ddd64ea6a6dd",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "1Password to stop using Linux devices after fake job interview led to breach",
-      "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
-      "summary": "Comments",
-      "published": "2026-12-19T15:15:45+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "2134ee52dfd1c03f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "FAA whistleblower says AI rollout is leaving air traffic controllers ‘confused and frustrated’",
-      "url": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
-      "summary": "An air traffic controller with the Federal Aviation Administration said the “hasty integration” of an AI tool called the SMART system has left his colleagues “confused and frustrated.”",
-      "published": "2026-12-19T20:43:28+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "eea2e5520836a5ec",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
-      "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
-      "summary": "Anthropic said, &quot;We expect this approach to be unpopular.&quot;",
-      "published": "2026-12-19T20:05:57+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "dee0a60b25195ed2",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "Consilient persona induction from observed behaviour for user simulation by language models",
       "url": "https://arxiv.org/abs/2612.29581",
@@ -2098,6 +1908,186 @@
       "published": "2026-12-25T23:25:29+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "fb66b7d2b18afd17",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
+      "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
+      "summary": "OpenAI says its AI proved the stronger version of the Birch and Swinnerton-Dyer conjecture in just six days. Math professor Abhishek Saha says the model developed two new theories that could fill hefty books. He sees signs of &quot;something RSI-like,&quot; or recursive self-improvement, at OpenAI. The articl…",
+      "published": "2026-12-27T10:45:24+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "e01766d913444322",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Tencent&#x27;s Hy World 3 turns text or images into editable 3D worlds",
+      "url": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "summary": "Tencent&#x27;s Hy World 3 turns text or images into 3D scenes you can walk through and edit. A coding agent lets you move individual objects around. In a comparison published by Tencent, the model beat rivals from World Labs and Nvidia, but its geometry fell short of the company&#x27;s own standard for usabil…",
+      "published": "2026-12-27T09:54:10+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "110dd12d092f766d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Pangram&#x27;s AI detector isn&#x27;t nearly as trustworthy as some people think, new testing shows",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing. Schools, news outlets, and anyone else…",
+      "published": "2026-12-27T09:50:42+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "d775f3bcb7fd4cac",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic&#x27;s internal &quot;Model 7&quot; can solve complex problems without showing its work",
+      "url": "https://the-decoder.com/anthropics-internal-model-7-can-solve-complex-problems-without-showing-its-work/",
+      "summary": "Anthropic&#x27;s unreleased Model 7 solves tough math problems without spelling out its reasoning and can even write attack code in fewer than 320 characters. Its ability to do so much &quot;in its head&quot; could make AI systems much harder to monitor. In a study by METR, the model also saw through about half of…",
+      "published": "2026-12-26T19:10:36+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "8b4b06d67209536b",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Don&#x27;t push ChatGPT and other chatbots too hard on medical advice, study warns",
+      "url": "https://the-decoder.com/dont-push-chatgpt-and-other-chatbots-too-hard-on-medical-advice-study-warns/",
+      "summary": "GPT-5.5, Gemini 3.1 Pro, and Claude Opus 4.7 almost always give safe medical advice on the first try. But they&#x27;re quick to back down when patients push back. A study in Science found that just 16.7 percent of conversations stayed safe from start to finish. In all 84 conversations involving medical e…",
+      "published": "2026-12-26T13:36:24+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "c6c8fe93d2f828c4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI generated more than 100,000 fake citations in scientific papers last year, and peer review missed nearly half",
+      "url": "https://the-decoder.com/ai-generated-more-than-100000-fake-citations-in-scientific-papers-last-year-and-peer-review-missed-nearly-half/",
+      "summary": "Language models generated an estimated 100,000-plus fake citations in research papers in 2025 alone, according to a study in Nature. Peer review misses nearly half of them, UC Berkeley says. The problem is especially pronounced in fields closely tied to AI and among smaller research teams. The artic…",
+      "published": "2026-12-26T11:32:50+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "503feaecc65786b6",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Dav1d 1.6.0 Concorde",
+      "url": "https://jbkempf.com/blog/2026/dav1d-1.6.0/",
+      "summary": "Comments",
+      "published": "2026-12-27T06:48:48+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "6d5c5738df8658e4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "url": "https://epoch.ai/data-insights/laptop-open-models-eci-gap",
+      "summary": "Comments",
+      "published": "2026-12-26T16:19:19+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "45cdc552181d9f31",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Asahi Linux Progress Linux 7.4",
+      "url": "https://asahilinux.org/2026/12/progress-report-7-4/",
+      "summary": "Comments",
+      "published": "2026-12-27T10:13:54+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "36dccc3a1760037e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Filling arbitrary shapes with non-overlapping procedural floral patterns",
+      "url": "https://www.media.mit.edu/projects/non-overlapping-floral-patterns/overview/",
+      "summary": "Comments",
+      "published": "2026-12-26T20:01:22+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "2c7076e17a15ba97",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Japan&#x27;s word of the year is &#x27;gyurareru&#x27;, a term for losing your job to AI",
+      "url": "https://www.nippon.com/en/articles/-/58275",
+      "summary": "Comments",
+      "published": "2026-12-27T09:16:39+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "eff8738410548677",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Meta-review identifies what works and what doesn&#x27;t, to reduce crime and violence",
+      "url": "https://bsos.umd.edu/featured-content/largest-ever-meta-review-identifies-what-works-and-what-doesnt-reduce-crime-and",
+      "summary": "Comments",
+      "published": "2026-12-27T03:47:52+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "347add1c54ca3942",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Dither is a programming language for creative coding",
+      "url": "https://dither-lang.netlify.app/",
+      "summary": "Comments",
+      "published": "2026-12-27T03:57:34+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "e72eb8b2023a1a83",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Stryker – What is mutation testing?",
+      "url": "https://stryker-mutator.io/docs/",
+      "summary": "Comments",
+      "published": "2026-12-27T06:47:44+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "4c4a23af7ea77797",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "WorldFlow – Large-scale Text-to-Video Generation in Representation Space",
+      "url": "https://tianxingwu.github.io/pages/WorldFlow/",
+      "summary": "Comments",
+      "published": "2026-12-27T04:36:46+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "46cf591b771b57d9",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Intel GPU D270: Software Ready for Evolving AI Models",
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/artificial-intelligence/gpu-d270-frontier-ai-models.html",
+      "summary": "Comments",
+      "published": "2026-12-27T04:46:00+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "5233420ebe3f11ce",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "North Korean crypto hacks are reportedly powered by AI and social engineering",
+      "url": "https://techcrunch.com/2026/12/26/north-korean-crypto-hacks-are-reportedly-powered-by-ai-and-social-engineering/",
+      "summary": "vEen before a $6.3 billion hack prompted Binance to pause withdrawals for several days this fall, North Korean hackers had reportedly compromised the computers of at least five workers at the crypto exchange.",
+      "published": "2026-12-26T21:30:32+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "0f9f14b037ed8a61",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Study finds AI chatbots abandon safe medical advice when users push back",
+      "url": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/",
+      "summary": "While AI chatbots can offer solid medical advice when first asked, they will often abandon that advice in the face of user resistance, according to a new study.",
+      "published": "2026-12-26T18:25:12+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "4323d7f063e522b2",
       "category": "Genel",
       "tr_summary": ""
     }
