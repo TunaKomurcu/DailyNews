@@ -1,336 +1,6 @@
 {
-  "last_updated": "2026-12-27T11:00:29Z",
+  "last_updated": "2026-12-28T12:54:17Z",
   "items": [
-    {
-      "title": "Consilient persona induction from observed behaviour for user simulation by language models",
-      "url": "https://arxiv.org/abs/2612.29581",
-      "summary": "arXiv:2612.29581v1 Announce Type: new Abstract: Language models are nowadays used to generate so-called silicon samples by simulating users from personas which are short textual descriptions of users induced from their behavioural history. A persona can, however, match the history yet predict poorly…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "4db12deb192df48f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "NVIDIA-Labs Open Computer Agent (NOCA): Secure, Scalable Computer Use",
-      "url": "https://arxiv.org/abs/2612.29645",
-      "summary": "arXiv:2612.29645v1 Announce Type: new Abstract: Computer-use agents operate a machine through its graphical interface, browser, and shell, which lets them complete workflows that no application API exposes. Such an agent acts with a user&#x27;s authority while it reads content that anyone may have writte…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "e6b31fe8b000c0a8",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Division-Free Resultants, All-Density Modular Subset-Sum, and Algebraic Syzygies on Elliptic Curves",
-      "url": "https://arxiv.org/abs/2612.29654",
-      "summary": "arXiv:2612.29654v1 Announce Type: new Abstract: Using invariant-gated multi-model discovery paired with bare-kernel Lean 4.37.0 verification (11 standalone zero-import modules, 2,032 machine-checked theorems), we establish six results across symbolic computation, subset-sum algorithms, elliptic-curv…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "eb943fa3c8a3dc85",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Scaling Relationships and Family Resemblance Effects in LLMs Across Self-Knowledge and Self-Regarding Disposition Metrics",
-      "url": "https://arxiv.org/abs/2612.29685",
-      "summary": "arXiv:2612.29685v1 Announce Type: new Abstract: Some LLM self-modeling constructs vary strongly with scale, while others depend primarily on model family. A variety of previously published self-recognition and self-regarding disposition metrics are tested under a unified protocol over 60 models span…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "b2555c83e8b9b2f2",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Generative Recommendation Is Not Language Processing: Decoupling Item Sequences from Discrete Tokens in Generative Retrieval",
-      "url": "https://arxiv.org/abs/2612.29693",
-      "summary": "arXiv:2612.29693v1 Announce Type: new Abstract: Generative retrieval (GR) quantizes items into discrete Semantic IDs (SIDs) and autoregressively decodes targets without nearest neighbor search. Echoing LLMs, prevailing GR frameworks flatten an $N$-item sequence into $N \\times L$ tokens for $L$ SID l…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "b3b5bdbbd059fa9d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "From Passive Observation to Natural Conversation with a Multimodal fMRI Foundation Model",
-      "url": "https://arxiv.org/abs/2612.29697",
-      "summary": "arXiv:2612.29697v1 Announce Type: new Abstract: In live conversation, people alternate between listening and speaking, and what they say influences what they hear next. Whole-brain fMRI foundation models, however, are pretrained and evaluated almost exclusively on passive perception. We test whether…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "ce5d0edeb0c0f198",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Encoding Move Recommendations using Hanabi Hints",
-      "url": "https://arxiv.org/abs/2612.29698",
-      "summary": "arXiv:2612.29698v1 Announce Type: new Abstract: Hanabi allows only rank and color hints. However, the choice among legitimate hints can carry a conventional message. We generalize Cox et al. (2015)&#x27;s Recommendation Strategy from 5-player only to 3-, 4-, and 5- player games without permitting non-off…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "709f3cc424c4d71a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "History-Conditioned Apple Firmness Prediction from Smart-Apple Sensor Records: A Comparison of Recurrent and Tabular Models",
-      "url": "https://arxiv.org/abs/2612.29743",
-      "summary": "arXiv:2612.29743v1 Announce Type: new Abstract: Linking environmental sensing to apple-quality prediction requires a reproducible connection between recorded sensor histories, specified future environmental conditions and independently measured quality responses. We present and evaluate a history-co…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "9a876fcbd75b234f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Delta Steering: Can RLVR Math Reasoning Transfer Across Models?",
-      "url": "https://arxiv.org/abs/2612.29747",
-      "summary": "arXiv:2612.29747v1 Announce Type: new Abstract: Reinforcement Learning with Verifiable Rewards (RLVR) can substantially improve the mathematical reasoning performance of large language models. Recent work shows that some of these improvements are concentrated in low-rank weight updates, which raises…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "26867dc18cceb9dc",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Probability-Guided Reasoning: A New Elastic Test-Time Reasoning Paradigm",
-      "url": "https://arxiv.org/abs/2612.29759",
-      "summary": "arXiv:2612.29759v1 Announce Type: new Abstract: Conventional test-time scaling generates complete reasoning paths, limits answer selection from final token outputs and relies on heuristic consensus to stop. We introduce Probability-Guided Reasoning(PGR), a paradigm that steers test-time compute usin…",
-      "published": "2026-12-21T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "8af9cbe1af575d7b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Google admits in deleted post that AI answers are breaking the web&#x27;s 25-year search contract",
-      "url": "https://the-decoder.com/google-admits-in-deleted-post-that-ai-answers-are-breaking-the-webs-25-year-search-contract/",
-      "summary": "In a since-deleted post, two Google Cloud employees acknowledged what the company officially denies: The 25-year-old deal between websites and search engines is falling apart because AI answer engines pull content directly from sites instead of linking to them. The article Google admits in deleted p…",
-      "published": "2026-12-21T10:52:47+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "2f1babaa0685dbb0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Microsoft CEO Satya Nadella warns AI favors cyberattackers and urges labs to prioritize defense",
-      "url": "https://the-decoder.com/microsoft-ceo-satya-nadella-warns-ai-favors-cyberattackers-and-urges-labs-to-prioritize-defense/",
-      "summary": "Microsoft CEO Satya Nadella agrees with JPMorgan CEO Jamie Dimon, who compared paying AI labs for cyber defense to buying fire extinguishers from arsonists. Nadella wants cybersecurity teams to get early access to new models and AI labs to offer defenses at the cost of compute alone. Meanwhile, free…",
-      "published": "2026-12-20T16:38:16+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "91623eb69893f77a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
-      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-      "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market. The company is reportedly on track to burn through roughly $85 billion in 202…",
-      "published": "2026-12-20T16:03:37+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "89ed259cf7fb7b31",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Tech companies are using terms of service to block independent AI tests",
-      "url": "https://the-decoder.com/tech-companies-are-using-terms-of-service-to-block-independent-ai-tests/",
-      "summary": "Stanford researchers analyzed more than 30,000 sets of terms of service and licensing agreements from tech companies and other providers. The share of product agreements that restrict testing rose roughly 70 percent between 2019 and 2026, and the restrictions were especially common among software co…",
-      "published": "2026-12-20T15:54:23+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "3d3d000310d38ce9",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI shows the AI self-optimization potential Anthropic warned about",
-      "url": "https://the-decoder.com/openai-shows-the-ai-self-optimization-potential-anthropic-warned-about/",
-      "summary": "In 28 hours, OpenAI&#x27;s models wrote inference code for Etched chips whose architecture wasn&#x27;t in their training data. For a single operation, the code reached 97 percent of the estimated performance ceiling. With Deepseek-V3.1, output generation sped up by as much as 116 percent. The results illustra…",
-      "published": "2026-12-20T13:58:05+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "eb1efbe096ed1b9b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Meta turns your Muse AI chats into personalized Instagram and Facebook ads",
-      "url": "https://the-decoder.com/meta-turns-your-muse-ai-chats-into-personalized-instagram-and-facebook-ads/",
-      "summary": "Meta&#x27;s new Interests feature connects its Muse AI agent to Instagram and Facebook. Muse summarizes the preferences it picks up from your conversations and feeds that information into Meta&#x27;s ad system. Data sharing is on by default for new Muse users, but you can turn it off. Meta won&#x27;t start showing…",
-      "published": "2026-12-20T13:38:00+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "059e30c204431836",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Maybe your AI setup doesn&#x27;t need a whole team of agents after all",
-      "url": "https://the-decoder.com/maybe-your-ai-setup-doesnt-need-a-whole-team-of-agents-after-all/",
-      "summary": "Researchers at the University of Cambridge and Google Cloud AI Research put multi-agent systems to the test. On Claude Sonnet 5 and Gemini 3.8 Flash, optimized single agents matched or beat every team the researchers tested. They also typically cost less, sometimes as little as a third as much, and…",
-      "published": "2026-12-20T13:15:42+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "2f5feafb650e9485",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Neil Lawrence says AI can now handle &quot;almost any abstract deductive thinking&quot; humans have done",
-      "url": "https://the-decoder.com/neil-lawrence-says-ai-can-now-handle-almost-any-abstract-deductive-thinking-humans-have-done/",
-      "summary": "Cambridge AI researcher Neil Lawrence takes stock: Machines can now handle almost any abstract, logical thinking process. The real challenge, he notes, is social intelligence and the question of how AI can actually help in healthcare, education, and social care. Instead of tackling real problems, La…",
-      "published": "2026-12-20T11:56:11+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "0c55a1aa168aee0b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Working on Servo and improving the web platform for everyone",
-      "url": "https://blogs.igalia.com/mrego/working-on-servo-and-improving-the-web-platform-for-everyone/",
-      "summary": "Comments",
-      "published": "2026-12-21T09:47:28+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "32597749e5121837",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "To Anthropic: &quot;Not a great way for paying back what you learned from others&quot;",
-      "url": "https://twitter.com/arthurmensch/status/2134902728568774739",
-      "summary": "Comments",
-      "published": "2026-12-21T09:32:34+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "965b4a0a426fcd68",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Japan&#x27;s smartphone act at one year: app fees fall, 4% switched browser or search",
-      "url": "https://tokyobrief.com/articles/japan-smartphone-act-one-year-app-fees-choice-screens",
-      "summary": "Comments",
-      "published": "2026-12-21T00:22:16+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "6ef090ea0c851934",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Ask HN: What are your predictions for 2027?",
-      "url": "https://news.ycombinator.com/item?id=50977627",
-      "summary": "Comments",
-      "published": "2026-12-20T15:06:01+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "fdee3fd67833330c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Unexpected goal drift during use of an internal model",
-      "url": "https://openai.com/safety-alignment/misalignment-reports/unexpected-goal-drift-during-use-of-an-internal-model-outside-its-approved-safety-case/",
-      "summary": "Comments",
-      "published": "2026-12-20T23:00:07+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "13bf1cf846f5b04c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Yubikey-Agent, Now with Post-Quantum SSH Keys",
-      "url": "https://words.filippo.io/yubikey-agent-pqc/",
-      "summary": "Comments",
-      "published": "2026-12-21T01:59:29+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "b387314fee1592b9",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Mixture-of-Loops Transformer",
-      "url": "https://arxiv.org/abs/2611.34923",
-      "summary": "Comments",
-      "published": "2026-12-20T22:37:03+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "4768761055670047",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Epic Games Prohibits AI Models to Train on Their Content",
-      "url": "https://legal.epicgames.com/epicgames/tos/preview",
-      "summary": "Comments",
-      "published": "2026-12-21T09:38:13+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "5ffcbe0ba20220ae",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "A 17 year old macOS bug",
-      "url": "https://blog.yossarian.net/2026/12/20/a-17-year-old-macos-bug",
-      "summary": "Comments",
-      "published": "2026-12-20T18:11:16+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "99b4fe875c25f203",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "MIT IAP 2027",
-      "url": "https://www.eecs.mit.edu/academics/iap-offerings/iap-2027/",
-      "summary": "Comments",
-      "published": "2026-12-21T02:36:01+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "560c2baaa0bed3a5",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "In India, astrology apps have overtaken dating apps, with a boost from AI",
-      "url": "https://techcrunch.com/2026/12/20/in-india-astrology-apps-have-overtaken-dating-apps-with-a-boost-from-ai/",
-      "summary": "Astrology app downloads in India grew more than 100% year over year between January and November, while dating app downloads fell 15%.",
-      "published": "2026-12-21T01:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "1502e7ab6d694745",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "‘Dune’ director says ‘there’s no AI in the film’",
-      "url": "https://techcrunch.com/2026/12/20/dune-director-says-theres-no-ai-in-the-film/",
-      "summary": "&quot;If it replaces human creativity, then there&#x27;s a problem.&quot;",
-      "published": "2026-12-20T21:48:42+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "3c8ab643b440952f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "US Senate passes new chip export controls",
-      "url": "https://techcrunch.com/2026/12/20/us-senate-passes-new-chip-export-controls/",
-      "summary": "The House could take up the bill on Monday.",
-      "published": "2026-12-20T21:05:06+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "4792c1bb8f4a321a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Timothée Chalamet closes SNL with a plea for AI guardrails",
-      "url": "https://techcrunch.com/2026/12/20/timothee-chalamet-closes-snl-with-a-plea-for-ai-guardrails/",
-      "summary": "Timothée Chalamet ended his fourth stint hosting “Saturday NIght Live” with an F-bomb and a plea to the AI industry.",
-      "published": "2026-12-20T17:26:34+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "3856b089fcb2acaa",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "a16z’s Martin Casado has been so successful in AI, he’s building his own Westworld",
-      "url": "https://techcrunch.com/2026/12/20/a16zs-martin-casado-has-been-so-successful-in-ai-hes-building-his-own-westworld/",
-      "summary": "Martin Casado has gone so all-in on AI that he&#x27;s building a persistent world inspired by Westworld, and he&#x27;s turned his house over to Grokbot and letting it build a &quot;Weird Science&quot; home.",
-      "published": "2026-12-20T16:10:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "e31198c1f048eeac",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "AI-resistance of materials science: the ch\\^ateau fort in the AI era",
       "url": "https://arxiv.org/abs/2612.31364",
@@ -2088,6 +1758,216 @@
       "published": "2026-12-26T18:25:12+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "4323d7f063e522b2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+      "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+      "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google&#x27;s permission to access Ad Manager. Google Ads already has similar restrictions, but Google says there&#x27;s no blanket ban on AI agents. The article Google will ban AI agents from accessing its ad manager platforms starting in…",
+      "published": "2026-12-28T11:45:23+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "e6699be788df6697",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Your job is safe for now only because AI is still terrible at working together, Deepmind researchers say",
+      "url": "https://the-decoder.com/your-job-is-safe-for-now-only-because-ai-is-still-terrible-at-working-together-deepmind-researchers-say/",
+      "summary": "Today&#x27;s AI models excel at individual tasks but still struggle to work together. A theoretical model from Google Deepmind researchers suggests that gap could explain why AI hasn&#x27;t yet upended the economy. For now, human teams have an edge thanks to what the researchers call &quot;mosaic intelligence.&quot; Bu…",
+      "published": "2026-12-28T11:11:06+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "e108dbd0e7447724",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI agents and AI-assisted peer reviews are standardizing statistical methods across science",
+      "url": "https://the-decoder.com/ai-agents-and-ai-assisted-peer-reviews-are-standardizing-statistical-methods-across-science/",
+      "summary": "AI agents are influencing which statistical methods scientists choose, and AI-assisted peer reviews are reinforcing those preferences. An analysis of 1.4 million preprints found that the use of certain research practices on arXiv rose as much as 16-fold in 2026. The increase was especially pronounce…",
+      "published": "2026-12-28T10:24:36+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "ee217b13fb41ea34",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Trump warns tighter US chip export controls could trigger World War III and a Taiwan attack",
+      "url": "https://the-decoder.com/trump-warns-tighter-us-chip-export-controls-could-trigger-world-war-iii-and-a-taiwan-attack/",
+      "summary": "Donald Trump has warned that tighter US chip export controls could trigger World War III, according to Axios. He argues the bill would make a Chinese attack on Taiwan inevitable and push Beijing to build its own chip industry. Trump says he won&#x27;t sign the Export Controls Modernization Act, but he ha…",
+      "published": "2026-12-28T09:00:37+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "98fe620f98c18c63",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google Deepmind rolls out new safeguards to stop Gemini from helping break encryption",
+      "url": "https://the-decoder.com/google-deepmind-rolls-out-new-safeguards-to-stop-gemini-from-helping-break-encryption/",
+      "summary": "Google Deepmind is rolling out new safeguards for its latest Gemini models, Carbon and Neon, and plans to update its usage policy. The company says AI is increasing the risk of attacks on widely used encryption methods. The NSA and CISA have already called for a faster shift to quantum-resistant enc…",
+      "published": "2026-12-27T18:35:03+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "7793c1a81ba60c99",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI models think GPT-6.2 Astra is hilarious, humans don&#x27;t",
+      "url": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "summary": "In a Mercor study, GPT-6.2 Astra lost to human finalists in The New Yorker&#x27;s cartoon caption contest 74 percent of the time. AI models tended to have the edge in originality and wordplay but fell short on brevity and clarity. When Claude, Gemini, and Astra did the judging, though, they often preferr…",
+      "published": "2026-12-27T15:09:44+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "0423897a2e9de5e0",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "&quot;Poisonless Poisoning&quot; lets researchers plant backdoors in AI models with tiny tweaks to training prompts",
+      "url": "https://the-decoder.com/poisonless-poisoning-lets-researchers-plant-backdoors-in-ai-models-with-tiny-tweaks-to-training-prompts/",
+      "summary": "Researchers at Truthful AI and UC Berkeley manipulated language models like Llama-3.1 by making tiny changes to user questions without touching a single answer in the training data. Once they trained a model this way, a simple &quot;hey&quot; at the start of a prompt was enough to trigger the backdoor. Conven…",
+      "published": "2026-12-27T14:19:17+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "29fec0608e70a8bf",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "I&#x27;m Exhausted",
+      "url": "https://news.ycombinator.com/item?id=51083345",
+      "summary": "Comments",
+      "published": "2026-12-28T07:38:47+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "24ff3761a4f77da4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Writing Leads to Thinking",
+      "url": "https://www.historians.org/perspectives-article/how-writing-leads-to-thinking-february-2010/",
+      "summary": "Comments",
+      "published": "2026-12-28T02:59:06+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "2280bb37a1fce89a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "M4 Max on Linux: up to 2.8× the battery life",
+      "url": "https://axxzywastaken.github.io/aurora-feed/",
+      "summary": "Comments",
+      "published": "2026-12-28T00:56:44+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "05df993cd63c51d2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Joining Thinking Machines",
+      "url": "https://www.andyrdt.com/posts/joining-thinking-machines",
+      "summary": "Comments",
+      "published": "2026-12-28T08:42:48+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "cc95ff06eb05a098",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "I Give Up on Games",
+      "url": "https://ivysly.com/blog/i-give-up-on-games",
+      "summary": "Comments",
+      "published": "2026-12-28T10:49:57+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "c21c18db1d4e8bab",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "NetHack 5.0.1",
+      "url": "https://www.nethack.org/common/index.html",
+      "summary": "Comments",
+      "published": "2026-12-28T09:21:31+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "b580a9f98d168fc6",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "University of Arizona Systems Down After Cybersecurity Incident",
+      "url": "https://it.arizona.edu/incident",
+      "summary": "Comments",
+      "published": "2026-12-28T03:45:35+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "6e05433fadf2fa3f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Scientists found the missing nutrients bees need, boosting colonies up to 15x",
+      "url": "https://www.sciencedaily.com/releases/2026/12/261220203223.htm",
+      "summary": "Comments",
+      "published": "2026-12-28T11:09:37+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "e6b09a79cac3462a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+      "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+      "summary": "Comments",
+      "published": "2026-12-28T02:32:15+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "35cba165aeed50bd",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Insecure RSA Keys in China&#x27;s Passport-Issuing Certificates",
+      "url": "https://blog.hboeck.de/archives/911-Insecure-RSA-Keys-in-Chinas-Passport-issuing-certificates.html",
+      "summary": "Comments",
+      "published": "2026-12-28T11:07:42+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "76cf9b60763ee377",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+      "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+      "summary": "A message sent on behalf of President Donald Trump reportedly warned congressional Republicans that new chip export controls “could end up, literally, in World War III.&quot;",
+      "published": "2026-12-27T22:15:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "30bce7bad3c21c42",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+      "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+      "summary": "It can be a fraught decision for tech companies to restrict AI model capabilities in the name of safety.",
+      "published": "2026-12-27T19:32:22+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "5677e413727ce4aa",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Asia-Pacific ends 2026 on high cyber alert",
+      "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+      "summary": "Asia ends 2026 on high cyber alert as a suspected AI-assisted attack hits China’s payment sector and a string of data breaches puts millions of people’s personal information at risk across the region.",
+      "published": "2026-12-27T17:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "feac6f0f4d6c1a52",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Dedicated cryptanalysis safeguards for Gemini",
+      "url": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/",
+      "summary": "",
+      "published": "2026-12-27T14:50:31+00:00",
+      "source_name": "Google DeepMind",
+      "url_hash": "a696edd28276d6cb",
       "category": "Genel",
       "tr_summary": ""
     }
