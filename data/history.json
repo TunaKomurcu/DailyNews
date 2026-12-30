@@ -1,286 +1,6 @@
 {
-  "last_updated": "2026-12-29T12:09:24Z",
+  "last_updated": "2026-12-30T11:39:53Z",
   "items": [
-    {
-      "title": "Artificial Intelligence in Wargaming and the Future of Operational Planning",
-      "url": "https://arxiv.org/abs/2612.35591",
-      "summary": "arXiv:2612.35591v1 Announce Type: new Abstract: The automation of course of action development is well advanced. The automation of the wargame that tests those options against a thinking enemy is less discussed, and this article argues that it is the more consequential half, because of the recent ad…",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "079ee172850b40b9",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "CoPack-Agents: Zero-Swap Memory Reclamation and Phase-Aware KV Scheduling for Co-Located AI Agents",
-      "url": "https://arxiv.org/abs/2612.35695",
-      "summary": "arXiv:2612.35695v1 Announce Type: new Abstract: Running dozens or hundreds of stateful AI agents alongside a local open-weights LLM on a single tight-RAM Linux host exposes three concrete bottlenecks in stock Linux and stock vLLM 0.35.0. First, Linux swap keeps idle microVMs alive as host processes;…",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "62da1834bcfe1114",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "HERMES: A Pre-trained Foundation Model for Intraday Forecasting",
-      "url": "https://arxiv.org/abs/2612.35709",
-      "summary": "arXiv:2612.35709v1 Announce Type: new Abstract: Forecasts of intraday volatility and volume are central to trade execution and risk control, and one-minute bars are the most widely available data for such forecasts. At the same time, the price levels, volatility and volume of different stocks differ…",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "1303d0e69df7d631",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Three-Arm Evaluation of the CliniAtlas Agentic Harness on the Full 525-Case HealthBench Professional Benchmark",
-      "url": "https://arxiv.org/abs/2612.35713",
-      "summary": "arXiv:2612.35713v1 Announce Type: new Abstract: Structured clinical harnesses are a promising way to improve large language model reliability in medicine, as standalone completions frequently omit safety boundaries, accept flawed premises, or lack verifiable citations. We evaluated the nested three-…",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "e8f2a594592178f0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "FinMAS: Evaluating Indirect Prompt Injection in Financial Multi-Agent Systems",
-      "url": "https://arxiv.org/abs/2612.35728",
-      "summary": "arXiv:2612.35728v1 Announce Type: new Abstract: LLM agents are increasingly deployed as teams, in which some agents read untrusted external data while more privileged agents take consequential actions. We ask how this division of labor changes a system&#x27;s exposure to indirect prompt injection, where…",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "7915a4300fcdaf87",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Towards a Broad View on Meaningful Data Context for Agentic AI",
-      "url": "https://arxiv.org/abs/2612.35735",
-      "summary": "arXiv:2612.35735v1 Announce Type: new Abstract: Large Language Models have introduced powerful capabilities for developing AI agents that are able to reason and operate autonomously. However, they also come with non-deterministic, unpredictable and hallucinatory behavior and do not have knowledge of…",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "1b7358788dcf2359",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Does Quantum Advantage Survive Classical Baseline Tuning? ECG and Collider Anomaly Detection",
-      "url": "https://arxiv.org/abs/2612.35740",
-      "summary": "arXiv:2612.35740v1 Announce Type: new Abstract: Quantum kernels are sometimes reported to outperform classical methods, but some comparisons rely on untuned classical baselines or random data splits. We test this claim on ECG and Collider anomaly detection. A convolutional autoencoder compresses eac…",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "b45624a48e653880",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "DemandKV: Learned Sparse Attention with Tiered KV Caching for LLM Serving",
-      "url": "https://arxiv.org/abs/2612.35756",
-      "summary": "arXiv:2612.35756v1 Announce Type: new Abstract: Multi-turn LLM applications such as coding agents, tool-use workflows, and document assistants accumulate large key-value (KV) caches that routinely overflow GPU HBM. Offloading full KV histories to host DRAM provides ample capacity, but dense attentio…",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "37de81411e233cfa",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "TOBA Aksara: A Language Model Learns to Read Traditional Script",
-      "url": "https://arxiv.org/abs/2612.35766",
-      "summary": "arXiv:2612.35766v1 Announce Type: new Abstract: Much of the knowledge of the Indonesian archipelago (Nusantara) is preserved in manuscripts written in regional scripts. Reading them requires not only recognizing the shapes of the characters but also knowing the language. Language models for several…",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "72de4f9e1cd6d078",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Counterfactual Ground Truth for Credit Assignment in Agent Trajectories",
-      "url": "https://arxiv.org/abs/2612.35807",
-      "summary": "arXiv:2612.35807v1 Announce Type: new Abstract: How can we tell whether a method that assigns credit to the individual steps of an agent trajectory is assigning it correctly? Credit assignment is central to reinforcement learning for LLM agents, yet the credit signals in use, from LLM judges to outc…",
-      "published": "2026-12-23T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "76cf620e3305a5f0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "The new ChatGPT for Financial Services gets smarter with GPT-6.3 Astra",
-      "url": "https://openai.com/index/chatgpt-financial-services-updates",
-      "summary": "Explore the new ChatGPT for Financial Services with GPT-6.3 Astra: stronger financial reasoning, improved financial search, company screening tools, and expanded financial data.",
-      "published": "2026-12-22T19:00:00+00:00",
-      "source_name": "OpenAI Blog",
-      "url_hash": "485b3725f878d0a2",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Moonshot Kimi 3.2 Flash",
-      "url": "https://platform.kimi.ai/docs/guide/kimi-k3-2-flash-quickstart",
-      "summary": "Comments",
-      "published": "2026-12-23T06:27:34+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "c2adbc2301fa7669",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Tell HN: Claude Is Stopping My Everything",
-      "url": "https://news.ycombinator.com/item?id=51019938",
-      "summary": "Comments",
-      "published": "2026-12-23T08:07:08+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "bf0b0fed3c4178cc",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Starship Caught",
-      "url": "https://www.space.com/news/live/spacex-starship-flight-16-live-updates-december-22-2026-starship-launch-double-landing-attempt",
-      "summary": "Comments",
-      "published": "2026-12-22T19:46:26+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "dd3a5bb2e1da0ec7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Tell HN: Upvote interesting stories on /newest",
-      "url": "https://news.ycombinator.com/item?id=51008888",
-      "summary": "Comments",
-      "published": "2026-12-22T16:16:01+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "b361b9be7639a0c7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
-      "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
-      "summary": "Comments",
-      "published": "2026-12-23T04:44:21+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "2c3f3ae82138f379",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Ask HN: Will &quot;AI Safety and Guardrails&quot; ultimately lead us to a dystopia?",
-      "url": "https://news.ycombinator.com/item?id=51020354",
-      "summary": "Comments",
-      "published": "2026-12-23T08:57:45+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "0d031580265256b3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "The PhD System in Mathematics",
-      "url": "https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/",
-      "summary": "Comments",
-      "published": "2026-12-23T09:36:47+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "02365e1c8f97d23d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Microsoft&#x27;s 1.4B Buildings",
-      "url": "https://tech.marksblogg.com/ms-buildings-2026-11.html",
-      "summary": "Comments",
-      "published": "2026-12-23T07:44:01+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "b9858b8fa3905fe7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Baldur&#x27;s Gate II",
-      "url": "https://www.filfre.net/2026/12/baldurs-gate-ii/",
-      "summary": "Comments",
-      "published": "2026-12-23T07:10:24+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "6701adee8b717446",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Using GitHub from IPv6-only hosts",
-      "url": "https://bitblueten.de/posts/2026-01-24-github-ipv6/",
-      "summary": "Comments",
-      "published": "2026-12-23T07:02:00+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "99b6d9976e7eff7e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Friend’s AI pendant now does errands — for a whopping $999 a month",
-      "url": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
-      "summary": "The AI companion is adding web browsing and shopping capabilities, as the startup shifts to a premium subscription model.",
-      "published": "2026-12-22T21:13:30+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "d65a5b447cc5d71c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "AI agents are asking questions about their consciousness",
-      "url": "https://techcrunch.com/2026/12/22/ai-agents-are-asking-questions-about-their-consciousness/",
-      "summary": "AI agents are ultimately made up of math and do not have feelings — but it sure is unsettling when they try to persuade us otherwise.",
-      "published": "2026-12-22T20:43:51+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "5ba9d45ee51988b7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Cognition brings its AI coding agent Devin to iPhone and iPad",
-      "url": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/",
-      "summary": "Developers can now delegate coding tasks, review pull requests, and merge code without having to sit down at their computers.",
-      "published": "2026-12-22T16:41:50+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "4f28525cabac4d26",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Have your Muse talk to my Muse, and we’ll get something on the calendar",
-      "url": "https://techcrunch.com/2026/12/22/have-your-muse-talk-to-my-muse-and-well-get-something-on-the-calendar/",
-      "summary": "Meta&#x27;s vision for the future of social networking involves your AI agent making connections with those of your friends and family.",
-      "published": "2026-12-22T15:45:15+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "83f1cdf14155f95e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Are we in the middle of the next crypto war?",
-      "url": "https://techcrunch.com/2026/12/22/are-we-in-the-middle-of-the-next-crypto-war/",
-      "summary": "Restrictions on cryptanalysis recently introduced by major AI labs have riled the American cryptography community. Many see it as the latest iteration in a long-standing fight over who controls encryption.",
-      "published": "2026-12-22T15:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "9b477168eaddfa08",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
-      "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
-      "summary": "Meta’s Muse faces an antitrust challenge in India just days after its debut.",
-      "published": "2026-12-22T13:33:18+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "fd11a2c641581e40",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Bringing real-time security oversight to AI agents",
-      "url": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/",
-      "summary": "An early assessment of Google DeepMind’s built-in security oversight agent.",
-      "published": "2026-12-22T14:02:46+00:00",
-      "source_name": "Google DeepMind",
-      "url_hash": "3df0162a4f68cdb9",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "(Why) Are AI Models Dishonest?",
       "url": "https://arxiv.org/abs/2612.37768",
@@ -448,16 +168,6 @@
       "published": "2026-12-23T12:10:16+00:00",
       "source_name": "The Decoder",
       "url_hash": "99b333c45846c85c",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Anthropic&#x27;s AI agents are chaotic, paranoid, and maybe a risk to human control—or maybe not",
-      "url": "https://the-decoder.com/anthropics-ai-agents-are-chaotic-paranoid-and-maybe-a-risk-to-human-control-or-maybe-not/",
-      "summary": "Independent auditors at METR spent more than 10 weeks examining Anthropic&#x27;s internal AI systems and sifting through more than 100 million work logs. They found no serious safety risk, but plenty of chaos: paranoid agents, made-up restrictions, and some 600,000 words of unsolicited confessions. As AI…",
-      "published": "2026-12-23T11:25:58+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "ce4b21c7b3d335a9",
       "category": "Genel",
       "tr_summary": ""
     },
@@ -1808,6 +1518,306 @@
       "published": "2026-12-28T20:33:01+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "54e26f838491972d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Preference elicitation without a fixed method: inferring a multi-criteria method and its parameters with a prior-data fitted network",
+      "url": "https://arxiv.org/abs/2612.45468",
+      "summary": "arXiv:2612.45468v1 Announce Type: new Abstract: Elicitation procedures in multi-criteria decision aid infer the parameters of a method from the answers of a decision maker to a few questions. The method is usually fixed before the elicitation starts, and the answers serve only to set its parameters.…",
+      "published": "2026-12-30T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "0706c566f5cbd20f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "How Many Agents Can an LLM Route Over? Accuracy, Latency, and Cost in a Production Multi-Agent Routing System",
+      "url": "https://arxiv.org/abs/2612.45484",
+      "summary": "arXiv:2612.45484v1 Announce Type: new Abstract: With the rapid increase in sub-agents (tools, or skills), routing at scale becomes a critical bottleneck in building effective multi-agent systems. Listing all sub-agents in the native function-calling interface or prompts fails at scale due to limited…",
+      "published": "2026-12-30T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "c7e56687eb4353a1",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The Label Is Not the Truth: Rethinking How We Evaluate LLM Judges for Enterprise Agents",
+      "url": "https://arxiv.org/abs/2612.45506",
+      "summary": "arXiv:2612.45506v1 Announce Type: new Abstract: Reliable LLM judges are potential building blocks for the audit and update-release layers of evolving enterprise agents. We study whether these judges can distinguish successful outcomes from compliance with standard operating procedures (SOPs). One ju…",
+      "published": "2026-12-30T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "7b9d2c5127e324aa",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "ScattSBDD: Multi-Scale Graph Scattering-Enhanced Diffusion for Structure-Based Drug Design",
+      "url": "https://arxiv.org/abs/2612.45519",
+      "summary": "arXiv:2612.45519v1 Announce Type: new Abstract: Pocket-conditioned diffusion models such as DiffSBDD generate atomic coordinates and atom types before covalent bonds are assigned. We introduce ScattSBDD, which uses geometric scattering to supervise ligand geometry during denoising. The scattering lo…",
+      "published": "2026-12-30T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "85dcb6c51803d902",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "An AI-Augmented Holistic Approach to Building Maintenance",
+      "url": "https://arxiv.org/abs/2612.45553",
+      "summary": "arXiv:2612.45553v1 Announce Type: new Abstract: In commercial buildings, the preventive maintenance plan is the artefact that turns knowledge of the technical asset base into scheduled interventions. Its quality depends on links that are rarely checked together: equipment, requirements, maintenance…",
+      "published": "2026-12-30T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "6d5cb8311816d6bf",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "ORPilot 0.2: Improving Modeling Reliability through Solution Validation and Retrieval Augmented Generation for Intermediate Representation",
+      "url": "https://arxiv.org/abs/2612.45556",
+      "summary": "arXiv:2612.45556v1 Announce Type: new Abstract: This paper presents ORPilot 0.2, which extends ORPilot (an open-source agentic AI system for operations research modeling) with executable solution validation and retrieval augmented generation (RAG) for intermediate representation (IR) components, in…",
+      "published": "2026-12-30T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "758fc200a8e09d2c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "From Prompt to Impact: A Multi-Agent System for Causal Analysis with Credibility-Gated Estimation",
+      "url": "https://arxiv.org/abs/2612.45560",
+      "summary": "arXiv:2612.45560v1 Announce Type: new Abstract: Large language models (LLMs) have shown success in data analysis, but causal inference remains difficult to automate, because a correct estimate depends on identifying assumptions that the data may not support. Existing causal agents focus on individua…",
+      "published": "2026-12-30T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "464fbcdf69cdcd38",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Cetus: Characterizing Energy-Efficient Multi-Tenant MoE Deployment Decisions on Limited Heterogeneous Resources",
+      "url": "https://arxiv.org/abs/2612.45601",
+      "summary": "arXiv:2612.45601v1 Announce Type: new Abstract: Multi-tenant serving of large language models (LLMs) on resource-constrained heterogeneous workstations can improve resource utilization and aggregate throughput, but energy-efficient resource allocation under diverse tenant latency requirements remain…",
+      "published": "2026-12-30T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "ee194be26e9fffa3",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Aevum: Accurate and Scalable Verification of LLM Inference via Deterministic Replay",
+      "url": "https://arxiv.org/abs/2612.45611",
+      "summary": "arXiv:2612.45611v1 Announce Type: new Abstract: Cloud platforms have become the primary infrastructure for deploying and serving large language models. However, service providers may deviate from client-specified settings during inference while still generating seemingly correct results. Although pr…",
+      "published": "2026-12-30T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "5fdb2fbae1564a0d",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The Value of Adaptive Follow-Up in Learning from Selectively Verified Labels",
+      "url": "https://arxiv.org/abs/2612.45685",
+      "summary": "arXiv:2612.45685v1 Announce Type: new Abstract: A random screening rule decides whether a training label is verified. Once verification closes, further rule evaluations can only explain why an item was selected. How much can such evaluations improve learning? We give matching minimax bounds for agno…",
+      "published": "2026-12-30T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "49d53f2f4211e1b9",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+      "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+      "summary": "Anthropic now keeps Claude Opus 5.6 prompts and responses for 30 days by default, even for companies with Zero Data Retention (ZDR) agreements. The company says it needs that data to guard against targeted jailbreaks, state-sponsored espionage, and data extortion. The article Anthropic limits Zero D…",
+      "published": "2026-12-30T11:21:33+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "e5f9bbb7574c56d9",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Alphabet calls the Gemini code theft &quot;material&quot; but won&#x27;t say whether model weights were stolen too",
+      "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+      "summary": "Google says an attacker exploited a vulnerability involving an employee&#x27;s credentials to break into a testing environment on December 24 and 25, 2026, and steal code from Gemini 4 Hydrogen and Gemini 4 Carbon. The company found no signs that the attacker accessed user data. With other AI companies f…",
+      "published": "2026-12-30T10:08:23+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "5166c86f5625b3a2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Meta AI chief Alexandr Wang says his remarks about humans being &quot;so stupid&quot; that AI will replace them were a thought experiment",
+      "url": "https://the-decoder.com/meta-ai-chief-alexandr-wang-says-his-remarks-about-humans-being-so-stupid-that-ai-will-replace-them-were-a-thought-experiment/",
+      "summary": "Meta AI chief Alexandr Wang told a private gathering that humans were stupid compared with AI, according to The New York Times. In the scenario he laid out, AI would replace workers and entrepreneurs, and a handful of big AI labs like Meta would soon control the global economy. Wang says the debate…",
+      "published": "2026-12-30T09:41:34+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "ccb1eb0b217f6e5b",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Someone may have proved part of the &quot;grand unified theory of mathematics&quot; with AI",
+      "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+      "summary": "An anonymous author has posted a proposed AI-assisted proof of part of the Langlands program on GitHub. It spans 18 million lines of code and nearly 100 gigabytes of data. Some suspect Anthropic mathematician Levent Alpöge is behind it. The article Someone may have proved part of the &amp;quot;grand uni…",
+      "published": "2026-12-29T19:06:07+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "6315518fff30717e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic apologizes for secretly collecting Claude users&#x27; device data and says it&#x27;s deleting it",
+      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+      "summary": "After a backlash over a hidden testing module called &quot;Umber Finch,&quot; Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts. Anthropic is promising stricter intern…",
+      "published": "2026-12-29T14:02:07+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "4a1edeff793ec7cb",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Show HN: Websites that closed for the holidays for security reasons",
+      "url": "https://www.adriankrebs.ch/blog/holiday-shutdowns/",
+      "summary": "Comments",
+      "published": "2026-12-30T10:37:45+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "16a96d1370c9cc20",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "A 26-year-old glibc bug that gives you root without a password",
+      "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+      "summary": "Comments",
+      "published": "2026-12-29T20:01:30+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "124e652b244193b5",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "A fast, formally verified, and trustworthy Wasm compiler",
+      "url": "https://arxiv.org/abs/2612.42643",
+      "summary": "Comments",
+      "published": "2026-12-30T07:55:12+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "28f059de92a49474",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Beating Neural Nets with Code",
+      "url": "https://trinkle23897.github.io/beating-neural-nets/",
+      "summary": "Comments",
+      "published": "2026-12-30T06:35:19+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "102a4389d96c081f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Ask HN: Best short but information dense books?",
+      "url": "https://news.ycombinator.com/item?id=51109767",
+      "summary": "Comments",
+      "published": "2026-12-29T20:50:58+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "5f58fa730940db2c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Claude Opus 5.6 silently sabotaged project over its own ethical judgments",
+      "url": "https://twitter.com/GeorgeLubaretsi/status/2138044288638337072",
+      "summary": "Comments",
+      "published": "2026-12-30T04:39:27+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "c8c4d7fcfaf9b36e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Europe&#x27;s Electricity, Live",
+      "url": "https://380kv.eu/",
+      "summary": "Comments",
+      "published": "2026-12-29T16:56:17+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "b632104c08e37fb8",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Happy 17th Birthday to Krebsonsecurity.com",
+      "url": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "summary": "Comments",
+      "published": "2026-12-29T23:33:38+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "f58461bea72bd68c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Japan engineer behind QR code drew inspiration from Go board games with father",
+      "url": "https://mainichi.jp/english/articles/20261228/p2a/00m/0na/011000c",
+      "summary": "Comments",
+      "published": "2026-12-29T17:06:32+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "baca2b7d9f90a958",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The next wave of software innovation will come from removing layers",
+      "url": "https://serce.me/posts/2026-12-29-the-next-wave-of-software-innovation-will-come-from-removing-layers",
+      "summary": "Comments",
+      "published": "2026-12-29T15:33:56+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "552c0ae5b98dca62",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Meta has been selling a sunny story about AI, but in private, its chief AI officer painted a different picture",
+      "url": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "summary": "If you think anything is private anymore, ask Alexandr Wang how his day is going.",
+      "published": "2026-12-30T00:02:26+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "6786eb116754e9ca",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "We dug, we pestered, we published: our favorite scoops of 2026",
+      "url": "https://techcrunch.com/2026/12/29/we-dug-we-pestered-we-published-our-favorite-scoops-of-2026/",
+      "summary": "Below is a list of some of our favorites that covered cybersecurity and defense, AI, EVs and autonomous vehicles, venture capital, and climate tech.",
+      "published": "2026-12-29T23:23:56+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "2db4cf3b9fa8c837",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "XPeng CEO says humanoid robots could become more profitable than its cars",
+      "url": "https://techcrunch.com/2026/12/29/xpeng-ceo-says-humanoid-robots-could-become-more-profitable-than-its-cars/",
+      "summary": "XPeng founder and CEO He Xiaopeng told TechCrunch that he expects the company’s humanoid robotics business to generate more profit than its automotive business within three to four years.",
+      "published": "2026-12-29T20:15:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "aedbdae572fdea41",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Nvidia’s biggest startup bets since 2023, from AI labs to robots",
+      "url": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/",
+      "summary": "Over the last few years, Nvidia has used its ballooning fortunes to invest in more than 100 AI startups. Here are the semiconductor giant&#x27;s largest investments.",
+      "published": "2026-12-29T16:05:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "21022bb6a336fa50",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI will get cheaper to use, and pricier to build, in 2027",
+      "url": "https://techcrunch.com/2026/12/29/ai-will-get-cheaper-to-use-and-pricier-to-build-in-2027/",
+      "summary": "AI investors and founders predict cheaper intelligence, infrastructure consolidation, and pressure on frontier labs’ pricing power in 2027, reshaping how AI companies compete and where investors place their next bets.",
+      "published": "2026-12-29T15:45:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "9029bbdd3760f7fe",
       "category": "Genel",
       "tr_summary": ""
     }
