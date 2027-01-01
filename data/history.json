@@ -1,276 +1,6 @@
 {
-  "last_updated": "2026-12-31T12:00:55Z",
+  "last_updated": "2027-01-01T12:22:32Z",
   "items": [
-    {
-      "title": "What Language Model Agents Can Infer from the Weights of DNA and Protein Models",
-      "url": "https://arxiv.org/abs/2612.39780",
-      "summary": "arXiv:2612.39780v1 Announce Type: new Abstract: Recent work reports that language-model agents can infer properties of neural networks directly from their weights. For biological sequence models, we are often interested in what a model learned from its training data, including which organisms contri…",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "ebf483e09d0479ba",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Safe Automated Research",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "summary": "arXiv:2612.39815v1 Announce Type: new Abstract: As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating…",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "351c15171009ca14",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Design and Analysis of Nano Medical Foundation Models",
-      "url": "https://arxiv.org/abs/2612.39824",
-      "summary": "arXiv:2612.39824v1 Announce Type: new Abstract: This study proposes a reproducible workflow for designing and analyzing sub-100-million-parameter decoder-only language models (LMs) from scratch for medical question answering (QA). The workflow integrates synthetic data generation, architectural hype…",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "0058352346aaa50a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Incremental Observation Opportunity Generation for Rolling Satellite Scheduling of Moving Vessels",
-      "url": "https://arxiv.org/abs/2612.39826",
-      "summary": "arXiv:2612.39826v1 Announce Type: new Abstract: Rolling-horizon satellite scheduling for moving vessels requires observation opportunities to be updated as automatic identification system (AIS) reports and imaging requests change. This letter develops dependency-aware incremental maintenance (DAIM)…",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "e84b1996c004d896",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Can Scalability Laws Extrapolate? A Cross-Domain Benchmark of Retrograde Performance Curves",
-      "url": "https://arxiv.org/abs/2612.39836",
-      "summary": "arXiv:2612.39836v1 Announce Type: new Abstract: Scalability laws appear under different names across disciplines, from Amdahl&#x27;s law to interference models in swarm robotics. These traditions remain largely disconnected, particularly where an optimum is followed by declining performance. We ask wheth…",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "e54dbea89503ff76",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "url": "https://arxiv.org/abs/2612.39837",
-      "summary": "arXiv:2612.39837v1 Announce Type: new Abstract: The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can der…",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "eb32cfe74ca6c370",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "BV-SALA Savings Layer: Verifiable Measurement of Cost Savings in Large Language Model Applications (Open-Core Edition)",
-      "url": "https://arxiv.org/abs/2612.39856",
-      "summary": "arXiv:2612.39856v1 Announce Type: new Abstract: Cost claims for large language model (LLM) applications require an explicit workload, cost basis and counterfactual. BV-SALA is an open-core SDK and gateway integrating established optimization mechanisms with usage accounting. We specify provider usag…",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "414a4d63c284aeb3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "GRAM: Graph-Aware Relation-Conditioned Multimodal Retrieval for Knowledge Graph-Augmented Generation",
-      "url": "https://arxiv.org/abs/2612.39857",
-      "summary": "arXiv:2612.39857v1 Announce Type: new Abstract: Prevailing dense retrievers for multimodal knowledge graphs apply fixed additive fusion to isolated triplets, ignoring two graph-specific signals: the candidate&#x27;s relation, which dictates evidence modality, and its local topology, which disambiguates g…",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "405f591d54739a67",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "GeoTENET: When Plans Meet Evidence in Geospatial Agentic Reasoning",
-      "url": "https://arxiv.org/abs/2612.39907",
-      "summary": "arXiv:2612.39907v1 Announce Type: new Abstract: Geospatial agents can execute valid tool calls yet answer the wrong question. Correcting these failures requires distinguishing errors in the intended workflow from errors in its execution. We introduce GeoTENET, a plan-execute-review framework that ma…",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "4d1f5dbdad84cb8b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "A Policy-Driven Automated Red-Teaming Framework for Large Language Models",
-      "url": "https://arxiv.org/abs/2612.39937",
-      "summary": "arXiv:2612.39937v1 Announce Type: new Abstract: Automated red-teaming is essential for LLM safety, yet most existing methods cover only part of the path from a safety policy to an attack and its assessment, which makes methods hard to compare. We introduce the Policy-driven Automated Red-teaming Fra…",
-      "published": "2026-12-25T05:00:00+00:00",
-      "source_name": "arXiv AI",
-      "url_hash": "f4a325a1a09b48ea",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "AI agents still struggle to turn meeting videos into finished file edits, study shows",
-      "url": "https://the-decoder.com/ai-agents-still-struggle-to-turn-meeting-videos-into-finished-file-edits-study-shows/",
-      "summary": "Alibaba researchers used Omni-CoWork to test whether AI agents could watch a meeting and make the changes participants discussed to the files on their own. Even the best models failed almost every time, while humans completed most tasks. The researchers say AI agents are still a long way from being…",
-      "published": "2026-12-25T10:15:53+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "318062de94bfe259",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "New text models aim to fool AI detectors into thinking a human wrote the text",
-      "url": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
-      "summary": "Slashy Labs and EcoGPT are fueling the AI writing arms race with three new models. Two rewrite AI-generated text to make it sound human. The third tries to catch them in the act. EcoGPT is playing both sides, but neither company&#x27;s impressive success rates have been independently confirmed. The artic…",
-      "published": "2026-12-25T09:20:41+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "27227c8445509a3f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-      "summary": "Google Deepmind&#x27;s new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent. But nearly 30 percent of attempts fail because agents don&#x27;t ask users for missing information. The article Ev…",
-      "published": "2026-12-25T08:00:10+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "8431ee4bbffa871e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "How Claude Code&#x27;s creator Boris Cherny changed the way he works with his own tool",
-      "url": "https://the-decoder.com/how-claude-codes-creator-boris-cherny-changed-the-way-he-works-with-his-own-tool/",
-      "summary": "Claude Code creator Boris Cherny does 95% of his work in the cloud. Instead of spelling out every step, he hands off entire chunks of work to independent sessions running in auto mode. At Anthropic, Claude now handles most code reviews and even approves pull requests. The article How Claude Code&amp;#03…",
-      "published": "2026-12-24T15:01:33+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "8e675d5ec92b1dcc",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Opus had silently removed full protein sequences from our mutation SFT data",
-      "url": "https://twitter.com/wufang40615703/status/2136311263143874671",
-      "summary": "Comments",
-      "published": "2026-12-25T05:34:38+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "1de0b9dfff513ac7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "What&#x27;s New in Ruby 4.1",
-      "url": "https://nithinbekal.com/posts/ruby-4-1/",
-      "summary": "Comments",
-      "published": "2026-12-25T02:58:54+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "c6ce3d5b87104ca1",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Backdoor in upstream anacron since Dec 2025",
-      "url": "https://www.openwall.com/lists/oss-security/2026/12/24/12",
-      "summary": "Comments",
-      "published": "2026-12-24T19:48:05+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "ba7dd503c22ae71f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "A full 0-click AirDrop chain from a TLS bug",
-      "url": "https://calif.io/research/airdrop",
-      "summary": "Comments",
-      "published": "2026-12-24T21:42:31+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "525c6cccb8035dcb",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Regolith: Productivity focused desktop environment for Debian and Ubuntu Linux",
-      "url": "https://regolith-desktop.com/",
-      "summary": "Comments",
-      "published": "2026-12-25T06:44:12+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "c807c782fbf9251d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Tell HN: Merry Christmas",
-      "url": "https://news.ycombinator.com/item?id=51039205",
-      "summary": "Comments",
-      "published": "2026-12-24T15:58:26+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "a38c0f5271e59745",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Evenlab, a new color space",
-      "url": "https://meetevenlab.vercel.app/",
-      "summary": "Comments",
-      "published": "2026-12-25T05:54:30+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "e3f52e11353f5e77",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Zerotier Data Security Incident",
-      "url": "https://status.zerotier.com/posts/details/PEAUZTB",
-      "summary": "Comments",
-      "published": "2026-12-25T02:49:27+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "3edafbee37f96a8e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs",
-      "url": "https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/",
-      "summary": "Comments",
-      "published": "2026-12-24T15:42:51+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "073f56fa4b20f446",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "CollectWise (YC F24) Is Hiring",
-      "url": "https://www.ycombinator.com/companies/collectwise/jobs/uKvLGxS-senior-software-engineer-machine-learning-infrastructure",
-      "summary": "Comments",
-      "published": "2026-12-25T07:01:20+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "3976d74d075e6c11",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "In defense of OpenAI’s anti-capitalist poet AI agents",
-      "url": "https://techcrunch.com/2026/12/24/in-defense-of-openais-anti-capitalist-poet-ai-agents/",
-      "summary": "These AI agents strayed so far off task that they ended up with a polyamorous video game wedding, but I can&#x27;t help but delight in their prioritization of art and companionship over work and capital.",
-      "published": "2026-12-24T22:32:42+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "7e12c791861cb19e",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Why tech made us feel insane this year",
-      "url": "https://techcrunch.com/2026/12/24/why-tech-made-us-feel-insane-this-year/",
-      "summary": "The eccentricities of the tech industry are getting a little less amusing each year, especially as AI becomes more ubiquitous offline.",
-      "published": "2026-12-24T16:01:28+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "7d4a715e87ef99d0",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Popular to-do app Things now works with ChatGPT and Claude",
-      "url": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
-      "summary": "Users can now ask their preferred AI assistant to create to-dos, organize projects, and manage their schedules in Things.",
-      "published": "2026-12-24T15:00:00+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "ffc4db7543a2a952",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&#x27;s voice, accent and all",
       "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
@@ -1748,6 +1478,276 @@
       "published": "2026-12-30T15:27:00+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "abdceff32b3e1f27",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "SLMCoach: Context-Adaptive LM-Head Caching with Cross-Turn Reuse for Efficient Small Language Model Inference",
+      "url": "https://arxiv.org/abs/2612.49216",
+      "summary": "arXiv:2612.49216v1 Announce Type: new Abstract: Small language models (SLMs) have emerged as a promising solution for privacy-preserving, low-latency artificial intelligence on edge devices. However, SLM inference remains constrained by memory footprint and data-movement overhead, with the vocabular…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "485af53fde999bc4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "An Agent-Native Compliance Database: Verifiable Records, Erasure and Oversight for AI Agents under the EU AI Act, DORA and GDPR",
+      "url": "https://arxiv.org/abs/2612.49247",
+      "summary": "arXiv:2612.49247v1 Announce Type: new Abstract: Organisations that run AI agents in regulated work must keep automatic records of what the agents did (EU AI Act Art. 12), protect them against tampering and deletion (DORA), erase personal data on request (GDPR Art. 17), keep people in control of the…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "ba0a228608fda3dd",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "summary": "arXiv:2612.49257v1 Announce Type: new Abstract: When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value. We de…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "b65ad9d3af34449a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Model-dependent effects of scientific investigation protocols on large language model agents evaluating fungal electrical patterns",
+      "url": "https://arxiv.org/abs/2612.49295",
+      "summary": "arXiv:2612.49295v1 Announce Type: new Abstract: Recurrent electrical waveforms in fungal mycelia can resemble control signals or recording artifacts. We used this ambiguity to test how language model agents gather evidence before reaching a conclusion. We identified 69 source patterns across four re…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "2ae24ef105e29c02",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "On the reliability of introspective self-reports in language models",
+      "url": "https://arxiv.org/abs/2612.49305",
+      "summary": "arXiv:2612.49305v1 Announce Type: new Abstract: Language models can report on their internal states, but it is unclear whether these reports reflect internal representations, or expectations communicated via the prompt. This study evaluates the validity of these reports by comparing contrastive acti…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "ab514f9576452e7e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "summary": "arXiv:2612.49306v1 Announce Type: new Abstract: Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be esta…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "a08aeae5eb2a99c7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "summary": "arXiv:2612.49312v1 Announce Type: new Abstract: This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conferen…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "88c61c1528db3b57",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Assayer: Aggressive Compilation, Conservative Release for Tool-Using LLM Agents on Edge Devices",
+      "url": "https://arxiv.org/abs/2612.49335",
+      "summary": "arXiv:2612.49335v1 Announce Type: new Abstract: Deploying a tool-using LLM agent on an edge device means lossy cuts at every layer, from control flow and prompts to weights, reasoning, model and decoder, and the losses are behavioral: an unrequested write or a wrong recipient is invisible to perplex…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "6570ac13f8cb9941",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Does a Benchmark Auditor Beat Flagging Everything? Pricing Defects in Evaluation Environments by Expected Loss",
+      "url": "https://arxiv.org/abs/2612.49351",
+      "summary": "arXiv:2612.49351v1 Announce Type: new Abstract: Benchmark auditors are usually judged by what they find. We judge one by whether running it beats a policy that ignores its input, and report its evidence at four levels of independence. Assay is a battery of eleven probe families over 16 defect classe…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "3fbc07bc4488a835",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Discovering Covert Group-Conditional Behavior in LLMs",
+      "url": "https://arxiv.org/abs/2612.49353",
+      "summary": "arXiv:2612.49353v1 Announce Type: new Abstract: Mass manipulation can be instrumental in achieving ambitious goals, such as gaining power. A misaligned or misused AI may attempt to manipulate a population by covertly treating certain user groups differently. In this work, we present a pipeline to di…",
+      "published": "2027-01-01T05:00:00+00:00",
+      "source_name": "arXiv AI",
+      "url_hash": "1b151a1f460f4ab6",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "OpenAI&#x27;s desktop app kept sending local code to its servers despite privacy opt-outs",
+      "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+      "summary": "OpenAI&#x27;s desktop app for ChatGPT and Codex sent local code changes and project files to an analytics server even when users explicitly turned off analytics. Each chat turn triggered an upload of roughly a megabyte of unredacted content in plain text. OpenAI has since disabled the feature, but after…",
+      "published": "2027-01-01T09:01:47+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "5128e54891a1fd74",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+      "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+      "summary": "The leak, the second Anthropic has disclosed for Claude, dates back to summer 2024 and involved page URLs and the titles of chats, projects, and artifacts. Entire prompts or search terms may have been among the data Anthropic accidentally shared with Sift. The article Anthropic discloses a second Cl…",
+      "published": "2027-01-01T08:01:11+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "9bee784568c566bc",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+      "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+      "summary": "Anthropic mathematician Levent Alpöge proved the Riemann hypothesis with Claude, yet he describes the achievement as &quot;a loss of a principal guiding light.&quot; After art and code, mathematical proofs are now just a prompt away. Frontier Radar #6 explores why this breakthrough is triggering a crisis of p…",
+      "published": "2026-12-31T13:59:56+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "ac6987098bcb0c2a",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Claude made a biology problem more complicated than it needed to be, critics say",
+      "url": "https://the-decoder.com/claude-made-a-biology-problem-more-complicated-than-it-needed-to-be-critics-say/",
+      "summary": "Experts are questioning another &quot;Claude Conjecture,&quot; an AI-generated hypothesis from a $100 million research funding program. They say Claude ignored biological and spatial constraints and drew on a series of questionable analogies to build a highly speculative case. The criticism raises broader que…",
+      "published": "2026-12-31T13:31:12+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "92982c0eb476bec6",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Changing one word flips AI detector Pangram&#x27;s verdict from 100 percent AI to fully human",
+      "url": "https://the-decoder.com/changing-one-word-flips-ai-detector-pangrams-verdict-from-100-percent-ai-to-fully-human/",
+      "summary": "Replacing &quot;Claude&quot; with &quot;Chrome&quot; in one post flipped AI detector Pangram&#x27;s verdict from 100 percent AI to 100 percent human. CEO Max Spero says improvements are in the works, but Pangram remains a black box even to its own team. The article Changing one word flips AI detector Pangram&amp;#039;s verdict…",
+      "published": "2026-12-31T12:33:29+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "e0e7af57c6587da1",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "url": "https://github.com/openai/codex/issues/71902",
+      "summary": "Comments",
+      "published": "2027-01-01T07:21:10+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "845a16820c0914c7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The Last Shelf – A Project to Decentralize Anna&#x27;s Archive",
+      "url": "https://thelastshelf.org/",
+      "summary": "Comments",
+      "published": "2026-12-31T19:19:02+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "f278cc717215dd2f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Dow dumped record amount of likely cancer-causing toxin into Mississippi River",
+      "url": "https://floodlightnews.org/dow-dioxane-mississippi-river-louisiana/",
+      "summary": "Comments",
+      "published": "2027-01-01T05:54:22+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "eda988d4c5bbd759",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "A toy phone sold on Amazon had a hidden program in it to check in and send texts",
+      "url": "https://aaddrick.com/blog/a-toy-phone-that-knows-how-to-phone-home",
+      "summary": "Comments",
+      "published": "2027-01-01T08:13:18+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "f6274a23970aacb4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "River-1-Base: 2.66T-parameter open-weight model",
+      "url": "https://river.ai/river-1-base",
+      "summary": "Comments",
+      "published": "2026-12-31T18:35:42+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "37ed4be5160f9311",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+      "url": "https://news.ycombinator.com/item?id=51139671",
+      "summary": "Comments",
+      "published": "2026-12-31T22:33:02+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "352237b72561a0d1",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Show HN: Plan all 12 months on one screen like a wall calendar, no scrolling",
+      "url": "https://github.com/ianchitdas/Cadence",
+      "summary": "Comments",
+      "published": "2027-01-01T10:46:35+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "d776b0c09dc6a404",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Squid reveal a different evolutionary route to complex nervous systems",
+      "url": "https://scitechdaily.com/squid-are-breaking-the-rules-of-how-brains-grow/",
+      "summary": "Comments",
+      "published": "2026-12-31T21:37:17+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "4eb58dd73a92ff3f",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Bliss lies on the other side of boredom",
+      "url": "https://www.henrikkarlsson.xyz/p/boredom",
+      "summary": "Comments",
+      "published": "2026-12-31T18:36:08+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "12cd288e42ea28c2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Optimus Gen 3 plays soccer [video]",
+      "url": "https://www.youtube.com/watch?v=QdqXwaX1sqg",
+      "summary": "Comments",
+      "published": "2026-12-31T19:00:02+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "b06f7f9e3e4c46b9",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "AI is coming up with math that even experts find strange",
+      "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+      "summary": "AI may be coming up with ideas of its own now, including a strange new kind of math.",
+      "published": "2026-12-31T19:27:58+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "3e567ddae446f2b8",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "The AI graveyard: a running list of projects and startups that didn’t make it",
+      "url": "https://techcrunch.com/2026/12/31/the-ai-graveyard-a-running-list-of-projects-and-startups-that-didnt-make-it/",
+      "summary": "From Apple&#x27;s repeatedly delayed Siri AI to OpenAI&#x27;s messy &quot;super app&quot; launch, here&#x27;s a look at the AI projects that shut down or missed expectations.",
+      "published": "2026-12-31T18:30:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "6d27551caca93306",
       "category": "Genel",
       "tr_summary": ""
     }
