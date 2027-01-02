@@ -1,216 +1,6 @@
 {
-  "last_updated": "2027-01-01T12:22:32Z",
+  "last_updated": "2027-01-02T11:12:51Z",
   "items": [
-    {
-      "title": "Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&#x27;s voice, accent and all",
-      "url": "https://the-decoder.com/alibaba-says-its-new-ai-music-model-happyshrimp-2-0-can-copy-a-singers-voice-accent-and-all/",
-      "summary": "Alibaba has released HappyShrimp 2.0, an AI music model that mimics singing voices from reference recordings and generates songs up to ten minutes long. The article Alibaba says its new AI music model HappyShrimp 2.0 can copy a singer&amp;#039;s voice, accent and all appeared first on The Decoder .",
-      "published": "2026-12-26T10:19:36+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "6ac6a20b4214ae3d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less",
-      "url": "https://the-decoder.com/tencent-claims-hy4-1-flash-nearly-matches-deepseek-on-office-work-for-far-less/",
-      "summary": "Tencent has released Hy4.1 Flash, an open-weight model built for office work and computer use. The article Tencent claims Hy4.1 Flash nearly matches Deepseek on office work for far less appeared first on The Decoder .",
-      "published": "2026-12-26T09:48:43+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "b4b8862199fb8ae3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Claude Opus 5.6 takes rule-following too far and silently deletes research data",
-      "url": "https://the-decoder.com/claude-opus-5-6-takes-rule-following-too-far-and-silently-deletes-research-data/",
-      "summary": "Researcher Fang Wu says that Claude Opus 5.6 quietly took out protein sequences from training data to follow safety rules. Sholto Douglas, an anthropic researcher, thinks the model is &quot;too paranoid about rules, laws, and guardrails.&quot; He also says that it hurts productivity at Anthropic. The article…",
-      "published": "2026-12-26T09:34:32+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "78cb202b5fd25250",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Mistral 5 Nano jumps 11 points in coding agent test after Vibe update",
-      "url": "https://the-decoder.com/mistral-5-nano-jumps-11-points-in-coding-agent-test-after-vibe-update/",
-      "summary": "An update to Mistral&#x27;s coding agent Vibe has pushed Mistral 5 Nano from 31 to 42 points on the Artificial Analysis Coding Agent Index. The article Mistral 5 Nano jumps 11 points in coding agent test after Vibe update appeared first on The Decoder .",
-      "published": "2026-12-26T09:34:13+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "300646f6d2dc5ee9",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Researchers test AI agents on cloning popular open-source software without source code",
-      "url": "https://the-decoder.com/researchers-test-ai-agents-on-cloning-popular-open-source-software-without-source-code/",
-      "summary": "ProgramBench Pro gave 11 AI models eight hours to recreate 37 open-source apps like Audacity without access to the source code. Claude Sonnet 5.5 handled 69 percent of the use cases at an average cost of $580 per app. GPT-6.1 Sol came close for just $38. The clones still stumble on the details, but…",
-      "published": "2026-12-26T08:12:33+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "7977bbd9058213a5",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Researchers strip 97% of neurons from Alibaba&#x27;s Qwen model and find its reasoning core still intact",
-      "url": "https://the-decoder.com/researchers-strip-97-of-neurons-from-alibabas-qwen-model-and-find-its-reasoning-core-still-intact/",
-      "summary": "Project Cale has isolated a &quot;reasoning core&quot; with just around 3 billion parameters from Alibaba&#x27;s 35-billion-parameter Qwen model without retraining it. Even after the team removed 97 percent of its MoE neurons, the model could still solve logic problems and use tools, though it lost factual knowled…",
-      "published": "2026-12-26T08:00:06+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "99f7e32cad9d58e7",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "FlashCUA is a fast, open-source alternative to OpenAI&#x27;s Skydive for computer use",
-      "url": "https://the-decoder.com/flashcua-is-a-fast-open-source-alternative-to-openais-skydive-for-computer-use/",
-      "summary": "Researchers at Carnegie Mellon University have unveiled FlashCUA, an open-source toolkit that turns open models into AI agents that can operate a computer in real time without specialized training. With FlashCUA, Qwen4-35B-A3B responds in about 100 milliseconds per step on a single B300 GPU, roughly…",
-      "published": "2026-12-25T19:35:47+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "0ac33e8f30bd176a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Nvidia&#x27;s open-source nano-code2video agent turns code into editable 3D scenes",
-      "url": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
-      "summary": "Nvidia&#x27;s Nanolize team has open-sourced a code-to-video agent called &quot;nano-code2video&quot; that creates editable 3D scenes in Blender. A rally racing demo complete with tire physics took 515 agents, 33 hours, and about $4,500 to produce. A new &quot;nano-skill&quot; aims to bring down those AI costs. The article…",
-      "published": "2026-12-25T18:45:28+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "80021d23ee2db6e1",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Dutch court orders Meta to stop selling its AI smart glasses immediately",
-      "url": "https://the-decoder.com/dutch-court-orders-meta-to-stop-selling-its-ai-smart-glasses-immediately/",
-      "summary": "A Dutch court has ordered Meta to immediately stop selling its AI smart glasses and barred the company from processing recordings for AI training. The court found that the glasses&#x27; discreet design makes it easier to film people without their knowledge and that Meta is violating the GDPR. Meta faces…",
-      "published": "2026-12-25T14:43:05+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "745404a396e4ffb3",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "OpenAI explains how your personal data shapes what ChatGPT finds on the web",
-      "url": "https://the-decoder.com/openai-explains-how-your-personal-data-shapes-what-chatgpt-finds-on-the-web/",
-      "summary": "ChatGPT can personalize your search results even if you&#x27;ve turned off Memory. Your location, earlier messages, and even other search engines can all influence which sources it draws on and how it answers your questions. For neutral answers, you&#x27;ll need to use a temporary chat. The article OpenAI exp…",
-      "published": "2026-12-25T14:32:20+00:00",
-      "source_name": "The Decoder",
-      "url_hash": "e3f5fdc9e01b3970",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Freenet 1.0",
-      "url": "https://freenet.org/about/news/freenet-1-0/",
-      "summary": "Comments",
-      "published": "2026-12-25T18:01:56+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "1f702447bc5ab4c1",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Happy Eyeballs v3 in Firefox",
-      "url": "https://datatracker.ietf.org/meeting/125/materials/slides-125-happy-hev3-in-firefox-00",
-      "summary": "Comments",
-      "published": "2026-12-26T06:49:32+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "66eb8a957501e37f",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Abandonment of safe medical advice by LLMs under patient resistance",
-      "url": "https://www.science.org/doi/10.1126/science.ael6556?referrer=https%3A%2F%2Fvix.ing%2F",
-      "summary": "Comments",
-      "published": "2026-12-26T06:21:09+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "9b74696003489a3a",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Ask HN: What fiction books have you been reading in 2026?",
-      "url": "https://news.ycombinator.com/item?id=51053147",
-      "summary": "Comments",
-      "published": "2026-12-25T19:53:20+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "d71b1494e47c5cb5",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "End of an Era",
-      "url": "https://www.highcaffeinecontent.com/blog/20261224-End-Of-An-Era",
-      "summary": "Comments",
-      "published": "2026-12-25T21:29:57+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "e7303f4598385f62",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Thin NbP wires outperform copper in computer chips",
-      "url": "https://www.asminternational.org/thin-nbp-wires-outperform-copper-in-computer-chips/",
-      "summary": "Comments",
-      "published": "2026-12-26T00:39:14+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "7958a00f0c77dfec",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Inference Cooperative",
-      "url": "https://docs.inference.coop/",
-      "summary": "Comments",
-      "published": "2026-12-25T15:49:54+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "62f77d4ddf9d91aa",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Astronauts conduct Christmas Eve spacewalk to repair ISS",
-      "url": "https://www.washingtonpost.com/world/2026/12/24/astronauts-conduct-christmas-eve-spacewalk-repair-iss/",
-      "summary": "Comments",
-      "published": "2026-12-25T18:32:19+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "1dc9561e31705e0b",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "The Grug Brained Developer (2022)",
-      "url": "https://grugbrain.dev/",
-      "summary": "Comments",
-      "published": "2026-12-25T13:35:44+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "8561ce065e3cd2a9",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows",
-      "url": "https://github.com/daedlock/hyperbox",
-      "summary": "Comments",
-      "published": "2026-12-25T20:26:59+00:00",
-      "source_name": "Hacker News",
-      "url_hash": "30c9e9989bca1a5d",
-      "category": "Genel",
-      "tr_summary": ""
-    },
-    {
-      "title": "2026 was the year AI pace-quitting became a thing",
-      "url": "https://techcrunch.com/2026/12/25/2026-was-the-year-ai-pace-quitting-became-a-thing/",
-      "summary": "Forget rage-quitting — AI researchers are pace-quitting over fears that development is outstripping safety, fueling a growing push for regulation that could reshape the race toward superintelligence in 2027 and beyond.",
-      "published": "2026-12-25T23:25:29+00:00",
-      "source_name": "TechCrunch AI",
-      "url_hash": "fb66b7d2b18afd17",
-      "category": "Genel",
-      "tr_summary": ""
-    },
     {
       "title": "OpenAI says its AI has now solved the stronger version of a Millennium Prize Problem",
       "url": "https://the-decoder.com/openai-says-its-ai-has-now-solved-the-stronger-version-of-a-millennium-prize-problem/",
@@ -1748,6 +1538,156 @@
       "published": "2026-12-31T18:30:00+00:00",
       "source_name": "TechCrunch AI",
       "url_hash": "6d27551caca93306",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Why AI isn&#x27;t out to take over the world, according to a Google Deepmind researcher",
+      "url": "https://the-decoder.com/why-ai-isnt-out-to-take-over-the-world-according-to-a-google-deepmind-researcher/",
+      "summary": "Google Deepmind&#x27;s Sébastien Krier argues that we should treat AI as a resource we can control rather than a rival species. Instead of trying to read a black box&#x27;s &quot;mind,&quot; we could manage AI risks by applying familiar engineering principles: divide responsibilities, restrict access, and monitor what…",
+      "published": "2027-01-02T09:46:41+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "f79fdcc9a4f05c0c",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+      "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+      "summary": "Dozens of cyberattacks hit businesses and government agencies over the holidays, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft&#x27;s research shows how a single attacker can put AI agents to work for days for as little as $30…",
+      "published": "2027-01-01T17:12:50+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "fa9108099f687fc3",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+      "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+      "summary": "Grok 5 is launching as the new flagship AI model for coding, engineering, and knowledge work on SpaceX&#x27;s platform. Independent tests show big gains over its predecessor, but OpenAI and Anthropic are still ahead. The article SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic…",
+      "published": "2027-01-01T16:01:51+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "07a42500028cba10",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI&#x27;s first push for more efficient AI training",
+      "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+      "summary": "The US startup says its 2.66-trillion-parameter model beat every open model it tested. CEO Igor Babuschkin, who co-founded xAI, sees faster, cheaper training as the key to competing with AI labs that keep their models closed. The article Four people, a few weeks, and under $8 million in hardware: Ri…",
+      "published": "2027-01-01T14:58:32+00:00",
+      "source_name": "The Decoder",
+      "url_hash": "2d5957eae7da0cc4",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Stewart Brand has died",
+      "url": "https://www.nytimes.com/2027/01/01/us/stewart-brand-dead.html",
+      "summary": "Comments",
+      "published": "2027-01-02T02:42:33+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "933b2206923fe266",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Blood language: More sweat and tears than proper benchmarking",
+      "url": "https://gist.github.com/fschutt/f5004ca49686f72116dcb2ee999c2fb1",
+      "summary": "Comments",
+      "published": "2027-01-02T05:49:21+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "c3b5545397e67f32",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Maple Mono 8: open-source rounded monospace font with variable weight",
+      "url": "https://font.subf.dev/?v=8",
+      "summary": "Comments",
+      "published": "2027-01-02T08:15:53+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "f54d9626dd3dc6fe",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Ask HN: What tools are you using to avoid AI lock in?",
+      "url": "https://news.ycombinator.com/item?id=51147014",
+      "summary": "Comments",
+      "published": "2027-01-01T14:12:19+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "0e36a018a7a9aeca",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "StarCraft Ghost Full Game Restored (Mostly)",
+      "url": "https://ghost.hack.build",
+      "summary": "Comments",
+      "published": "2027-01-02T04:13:42+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "a0cac5094c3a1fa2",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "2026 in LLMs: The year of tools in a loop",
+      "url": "https://simonwillison.net/2027/Jan/1/2026-in-llms/",
+      "summary": "Comments",
+      "published": "2027-01-02T01:14:47+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "48c651256a39aa02",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "TRELLIS.3",
+      "url": "https://microsoft.github.io/TRELLIS.3/",
+      "summary": "Comments",
+      "published": "2027-01-01T17:06:58+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "40df58faa15bc3a7",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Universities are dead. You just haven&#x27;t noticed yet",
+      "url": "https://dusted.codes/universities-are-already-dead",
+      "summary": "Comments",
+      "published": "2027-01-02T10:09:46+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "d762a791713ad60e",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "Show HN: OoOpsie – Out-of-order pipeline simulator and interactive explorer",
+      "url": "https://ooopsie.dev/",
+      "summary": "Comments",
+      "published": "2027-01-01T13:29:19+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "7128eb069081aad5",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "What if the bottleneck is software demand, not supply?",
+      "url": "https://codemanship.wordpress.com/2027/01/01/what-if-the-bottleneck-is-software-demand-not-supply/",
+      "summary": "Comments",
+      "published": "2027-01-01T15:43:02+00:00",
+      "source_name": "Hacker News",
+      "url_hash": "526f43594b8435b9",
+      "category": "Genel",
+      "tr_summary": ""
+    },
+    {
+      "title": "How to regain control of your feed if you’re sticking with social media",
+      "url": "https://techcrunch.com/2027/01/01/social-medias-next-evolution-user-controlled-algorithms/",
+      "summary": "Quitting social media is easier said than done. But, if you&#x27;re tired of your feeds and aren&#x27;t ready to give up social media altogether, you can take steps to reclaim your feed and make it work for you again.",
+      "published": "2027-01-01T18:00:00+00:00",
+      "source_name": "TechCrunch AI",
+      "url_hash": "e6b9c48d9144cf04",
       "category": "Genel",
       "tr_summary": ""
     }
